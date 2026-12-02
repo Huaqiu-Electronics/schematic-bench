@@ -33,7 +33,7 @@ uv run sch-bench generation evaluate --candidate examples/demo/reference.kicad_s
 uv run sch-bench reconstruction evaluate --candidate examples/demo/reference.kicad_sch --reference examples/demo/reference.kicad_sch --source-image examples/demo/source.png --out runs/demo-reconstruction
 ```
 
-Use a fresh output directory for each run. Generation writes `report.json`, `hard-checks.json`, and the exported netlists. It uses exit codes `0` for pass, `1` for a hard-check failure, and `2` for incomplete evaluation or a setup error. Reconstruction writes JSON, HTML and Markdown reports with rendered evidence. Its JSON contains the mandatory check results and the diagnostic score. An optional source image adds report context. The actual score compares the reference and candidate CAD files.
+Use a fresh output directory for each run. Generation writes JSON and HTML reports, `hard-checks.json`, and the exported netlists. It uses exit codes `0` for pass, `1` for a hard-check failure, and `2` for incomplete evaluation or a setup error. Reconstruction writes JSON, HTML and Markdown reports with rendered evidence. Its JSON contains the mandatory check results and the diagnostic score. An optional source image adds report context. The actual score compares the reference and candidate CAD files.
 
 ## Evaluate the historical cases
 
@@ -47,7 +47,7 @@ uv run sch-bench reconstruction batch --candidates cases/reconstruction --refere
 
 The preparation command downloads the upstream CAD and PNG assets, verifies their pinned SHA-256 hashes and prepares version-compatible reference copies. `--generation-inputs` also extracts per-case symbols, pin-level netlists and labels. If you have the original benchmark reference folder with the archived SHA-256 values, use `--local-references PATH` for byte-exact replay. The preparation report records which reference pairs match the historical archive byte-for-byte. The scorers themselves preserve input bytes.
 
-Both batch commands match each candidate filename to the same filename in the reference directory. The generation batch writes JSON and CSV summaries. The reconstruction batch also writes HTML summaries and per-case score breakdowns. A completed batch can return a nonzero exit code when candidates fail or references cannot be scored. Consult `summary.json` for the per-case statuses.
+Both batch commands match each candidate filename to the same filename in the reference directory. The generation batch writes JSON, CSV and HTML summaries. The reconstruction batch writes JSON and HTML summaries with per-case score breakdowns. A completed batch can return a nonzero exit code when candidates fail or references cannot be scored. Consult `summary.html` or `summary.json` for the per-case statuses.
 
 ## Readability review
 

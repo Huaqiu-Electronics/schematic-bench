@@ -2,12 +2,28 @@
 
 import csv
 import hashlib
+from html import escape
+import json
 from pathlib import Path
+from urllib.parse import quote
 
 from ..runtime import version, write_json
 from .check_schematic import run_checks
 from .kicad_sexpr import page_contents
 from .score_report import HARD_CHECK_IDS, read_json, validate_and_score
+
+
+def write_html(path: Path, title: str, content: str) -> None:
+    path.write_text(
+        '<!doctype html><html lang="en"><meta charset="utf-8">'
+        '<meta name="viewport" content="width=device-width, initial-scale=1">'
+        f'<title>{escape(title)}</title><style>'
+        'body{font:16px system-ui,sans-serif;margin:2rem auto;padding:0 1rem;max-width:66rem}'
+        'table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #ddd;'
+        'text-align:left;padding:.55rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}'
+        'summary{cursor:pointer}a{color:#0645ad}</style>'
+        f'<h1>{escape(title)}</h1>{content}</html>\n', encoding="utf-8"
+    )
 
 
 def evaluate(candidate: Path, reference: Path | None, out: Path, cli: str,
@@ -45,6 +61,20 @@ def evaluate(candidate: Path, reference: Path | None, out: Path, cli: str,
         result.update(review_status=verified["review_status"],
                       readability_score_100=verified["summary"]["score_100"])
     write_json(out / "report.json", result)
+    score = result["readability_score_100"]
+    score_label = f"{score:.2f} / 100" if score is not None else escape(result["review_status"])
+    rows = []
+    for name, check in checks.items():
+        evidence = escape(json.dumps(check, ensure_ascii=False, indent=2))
+        rows.append(f'<tr><th scope="row">{escape(name.replace("_", " "))}</th><td>{escape(check["status"])}</td>'
+                    f'<td><details><summary>Details</summary><pre>{evidence}</pre></details></td></tr>')
+    links = '<a href="report.json">JSON report</a>'
+    if review:
+        links += ' · <a href="verified-review.json">Verified readability review</a>'
+    write_html(out / "report.html", f"Generation evaluation · {candidate.name}",
+               f'<p>Task result <strong>{overall}</strong> · Readability {score_label}</p><p>{links}</p>'
+               '<table><thead><tr><th>Check</th><th>Status</th><th>Evidence</th></tr></thead>'
+               f'<tbody>{"".join(rows)}</tbody></table>')
     return result
 
 
@@ -66,7 +96,8 @@ def batch(candidates: Path, references: Path, out: Path, cli: str) -> dict:
         result = evaluate(path, references / path.name, out / report_dir, cli, cli_version=cli_version)
         rows.append({"candidate": relative.as_posix(), "overall_status": result["overall_status"],
                      **{name: result["hard_checks"][name]["status"] for name in HARD_CHECK_IDS},
-                     "report": (report_dir / "report.json").as_posix()})
+                     "report": (report_dir / "report.json").as_posix(),
+                     "report_html": (report_dir / "report.html").as_posix()})
     counts = {state: sum(row["overall_status"] == state for row in rows)
               for state in ("passed", "failed", "incomplete")}
     summary = {"total": len(rows), "kicad_cli_version": cli_version, **counts, "results": rows}
@@ -75,4 +106,11 @@ def batch(candidates: Path, references: Path, out: Path, cli: str) -> dict:
         writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
         writer.writeheader()
         writer.writerows(rows)
+    links = [f'<tr><td><a href="{escape(quote(row["report_html"]))}">{escape(row["candidate"])}</a></td>'
+             f'<td>{row["overall_status"]}</td></tr>' for row in rows]
+    write_html(out / "summary.html", "Generation batch",
+               f'<p>{counts["passed"]} passed · {counts["failed"]} failed · {counts["incomplete"]} incomplete</p>'
+               '<p><a href="summary.json">JSON summary</a> · <a href="summary.csv">CSV summary</a></p>'
+               '<table><thead><tr><th>Candidate</th><th>Status</th></tr></thead>'
+               f'<tbody>{"".join(links)}</tbody></table>')
     return summary

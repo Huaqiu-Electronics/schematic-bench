@@ -53,6 +53,7 @@ def test_deterministic_demo(track, candidate, exit_code, kicad, tmp_path):
                               "--reference", str(reference), "--out", str(out), "--kicad-cli", kicad])
     assert result.exit_code == exit_code, (result.output, result.exception)
     report = json.loads((out / "report.json").read_text(encoding="utf-8"))
+    assert (out / "report.html").is_file()
     assert reference.read_bytes() == before
     if track == "generation":
         assert report["hard_checks"]["netlist_equivalence"]["status"] == ("passed" if exit_code == 0 else "failed")
