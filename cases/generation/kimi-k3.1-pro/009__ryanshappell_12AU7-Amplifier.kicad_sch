@@ -1,0 +1,8888 @@
+(kicad_sch
+  (version 20251024)
+  (generator "eeschema")
+  (generator_version "10.0")
+  (uuid "ae3b029f-dcb3-4fd0-a8c1-985c031434f8")
+  (paper "A3")
+  (title_block
+    (title "12AU7 Stereo Amplifier — Electrical Reconstruction")
+    (date "2026-11-26")
+    (rev "Netlist restoration")
+    (company "kimi-k3.1-pro")
+    (comment 1 "Generated solely from the supplied pin-level netlist and symbol definitions."))
+  (lib_symbols
+    (symbol
+      "power:PWR_FLAG"
+      (power global)
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "#FLG01"
+        (at 0 1.905 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Value"
+        "PWR_FLAG"
+        (at 0 3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Footprint"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Datasheet"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_keywords"
+        "power-flag"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol
+        "PWR_FLAG_0_0"
+        (pin
+          power_out
+          line
+          (at 0 0 90)
+          (length 0)
+          (name
+            "pwr"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (symbol
+        "PWR_FLAG_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 1.27)
+            (xy -1.016 1.905)
+            (xy 0 2.54)
+            (xy 1.016 1.905)
+            (xy 0 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (embedded_fonts no))
+    (symbol
+      "power:GND"
+      (power global)
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "#PWR01"
+        (at 0 -6.35 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Value"
+        "GND"
+        (at 0 -3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Footprint"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Datasheet"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_keywords"
+        "power-flag"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol
+        "GND_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 -1.27)
+            (xy 1.27 -1.27)
+            (xy 0 -2.54)
+            (xy -1.27 -1.27)
+            (xy 0 -1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol
+        "GND_1_1"
+        (pin
+          power_in
+          line
+          (at 0 0 270)
+          (length 0)
+          (hide yes)
+          (name
+            "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol
+      "power:+12V"
+      (power global)
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "#PWR010"
+        (at 0 -3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Value"
+        "+12V"
+        (at 0 3.556 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Footprint"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Datasheet"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_keywords"
+        "power-flag"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol
+        "+12V_0_1"
+        (polyline
+          (pts
+            (xy -0.762 1.27)
+            (xy 0 2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0.762 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol
+        "+12V_1_1"
+        (pin
+          power_in
+          line
+          (at 0 0 90)
+          (length 0)
+          (hide yes)
+          (name
+            "+12V"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol
+      "Device:C"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0.254))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "C1"
+        (at 0.635 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property
+        "Value"
+        "2.2u"
+        (at 0.635 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property
+        "Footprint"
+        "Capacitor_THT:C_Rect_L18.0mm_W11.0mm_P15.00mm_FKS3_FKP3"
+        (at 0.9652 -3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Datasheet"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_keywords"
+        "cap capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_fp_filters"
+        "C_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol
+        "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none))))
+      (symbol
+        "C_1_1"
+        (pin
+          passive
+          line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name
+            ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          passive
+          line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name
+            ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol
+      "Device:C_Polarized"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0.254))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "C3"
+        (at 0.635 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property
+        "Value"
+        "10uF"
+        (at 0.635 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property
+        "Footprint"
+        "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
+        (at 0.9652 -3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Datasheet"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_keywords"
+        "cap capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_fp_filters"
+        "CP_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol
+        "C_Polarized_0_1"
+        (rectangle
+          (start -2.286 0.508)
+          (end 2.286 1.016)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.778 2.286)
+            (xy -0.762 2.286))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.27 2.794)
+            (xy -1.27 1.778))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start 2.286 -0.508)
+          (end -2.286 -1.016)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type outline))))
+      (symbol
+        "C_Polarized_1_1"
+        (pin
+          passive
+          line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name
+            ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          passive
+          line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name
+            ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol
+      "Device:LED"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 1.016)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "D1"
+        (at 0 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Value"
+        "LED"
+        (at 0 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Footprint"
+        "LED_THT:LED_D5.0mm_Horizontal_O1.27mm_Z3.0mm"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Datasheet"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_keywords"
+        "LED diode"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_fp_filters"
+        "LED* LED_SMD:* LED_THT:*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol
+        "LED_0_1"
+        (polyline
+          (pts
+            (xy -3.048 -0.762)
+            (xy -4.572 -2.286)
+            (xy -3.81 -2.286)
+            (xy -4.572 -2.286)
+            (xy -4.572 -1.524))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.778 -0.762)
+            (xy -3.302 -2.286)
+            (xy -2.54 -2.286)
+            (xy -3.302 -2.286)
+            (xy -3.302 -1.524))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.27 0)
+            (xy 1.27 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.27 -1.27)
+            (xy -1.27 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 -1.27)
+            (xy 1.27 1.27)
+            (xy -1.27 0)
+            (xy 1.27 -1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol
+        "LED_1_1"
+        (pin
+          passive
+          line
+          (at -3.81 0 0)
+          (length 2.54)
+          (name
+            "K"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          passive
+          line
+          (at 3.81 0 180)
+          (length 2.54)
+          (name
+            "A"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol
+      "12AU7-Amplifier:SJ-3523N"
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "J1"
+        (at 0 8.89 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Value"
+        "SJ1-3523N"
+        (at 0 6.35 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Footprint"
+        "12AU7-Amplifier:Headphone_Jack_3.5mm_SJ1-3523N"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Datasheet"
+        "https://www.cuidevices.com/product/resource/sj1-352xn.pdf"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_keywords"
+        "audio jack receptacle stereo headphones phones TRS connector"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_fp_filters"
+        "Jack*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol
+        "SJ-3523N_0_1"
+        (rectangle
+          (start -5.08 -5.08)
+          (end -6.35 -2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type outline)))
+        (polyline
+          (pts
+            (xy -1.905 -2.54)
+            (xy -1.27 -3.175)
+            (xy -0.635 -2.54)
+            (xy -0.635 0)
+            (xy 0 0))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy -2.54 2.54)
+            (xy -2.54 -2.54)
+            (xy -3.175 -3.175)
+            (xy -3.81 -2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 -2.54)
+            (xy 0.635 -3.175)
+            (xy 1.27 -2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start 2.54 3.81)
+          (end -5.08 -5.08)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol
+        "SJ-3523N_1_1"
+        (pin
+          passive
+          line
+          (at 5.08 2.54 180)
+          (length 2.54)
+          (name
+            "S"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          passive
+          line
+          (at 5.08 -2.54 180)
+          (length 2.54)
+          (name
+            "T"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          passive
+          line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name
+            "R"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "3"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol
+      "Connector:Barrel_Jack_Switch"
+      (pin_names
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "J2"
+        (at 0 5.334 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Value"
+        "Barrel_Jack"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Footprint"
+        "12AU7-Amplifier:BarrelJack_Horizontal"
+        (at 1.27 -1.016 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Datasheet"
+        ""
+        (at 1.27 -1.016 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_keywords"
+        "DC power barrel jack connector"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_fp_filters"
+        "BarrelJack*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol
+        "Barrel_Jack_Switch_0_1"
+        (rectangle
+          (start -5.08 3.81)
+          (end 5.08 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (polyline
+          (pts
+            (xy -3.81 -2.54)
+            (xy -2.54 -2.54)
+            (xy -1.27 -1.27)
+            (xy 0 -2.54)
+            (xy 2.54 -2.54)
+            (xy 5.08 -2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start -3.302 1.905)
+          (mid -3.9342 2.54)
+          (end -3.302 3.175)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start -3.302 1.905)
+          (mid -3.9342 2.54)
+          (end -3.302 3.175)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type outline)))
+        (polyline
+          (pts
+            (xy 1.27 -2.286)
+            (xy 1.905 -1.651))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start 3.683 3.175)
+          (end -3.302 1.905)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type outline)))
+        (polyline
+          (pts
+            (xy 5.08 2.54)
+            (xy 3.81 2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 5.08 0)
+            (xy 1.27 0)
+            (xy 1.27 -2.286)
+            (xy 0.635 -1.651))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol
+        "Barrel_Jack_Switch_1_1"
+        (pin
+          passive
+          line
+          (at 7.62 2.54 180)
+          (length 2.54)
+          (name
+            ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          passive
+          line
+          (at 7.62 -2.54 180)
+          (length 2.54)
+          (name
+            ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          passive
+          line
+          (at 7.62 0 180)
+          (length 2.54)
+          (name
+            ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "3"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol
+      "Transistor_FET:IRF540N"
+      (pin_names
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "Q1"
+        (at 6.35 1.905 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property
+        "Value"
+        "IRF510"
+        (at 6.35 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property
+        "Footprint"
+        "Package_TO_SOT_THT:TO-220-3_Vertical"
+        (at 6.35 -1.905 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+            (italic yes))
+          (justify left)))
+      (property
+        "Datasheet"
+        "http://www.irf.com/product-info/datasheets/data/irf540n.pdf"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_keywords"
+        "HEXFET N-Channel MOSFET"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_fp_filters"
+        "TO?220*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol
+        "IRF540N_0_1"
+        (polyline
+          (pts
+            (xy 0.254 1.905)
+            (xy 0.254 -1.905))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.254 0)
+            (xy -2.54 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.762 2.286)
+            (xy 0.762 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.762 0.508)
+            (xy 0.762 -0.508))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.762 -1.27)
+            (xy 0.762 -2.286))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.762 -1.778)
+            (xy 3.302 -1.778)
+            (xy 3.302 1.778)
+            (xy 0.762 1.778))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.016 0)
+            (xy 2.032 0.381)
+            (xy 2.032 -0.381)
+            (xy 1.016 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type outline)))
+        (circle
+          (center 1.651 0)
+          (radius 2.794)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 2.54)
+            (xy 2.54 1.778))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (circle
+          (center 2.54 1.778)
+          (radius 0.254)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type outline)))
+        (circle
+          (center 2.54 -1.778)
+          (radius 0.254)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type outline)))
+        (polyline
+          (pts
+            (xy 2.54 -2.54)
+            (xy 2.54 0)
+            (xy 0.762 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.794 0.508)
+            (xy 2.921 0.381)
+            (xy 3.683 0.381)
+            (xy 3.81 0.254))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 3.302 0.381)
+            (xy 2.921 -0.254)
+            (xy 3.683 -0.254)
+            (xy 3.302 0.381))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol
+        "IRF540N_1_1"
+        (pin
+          input
+          line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name
+            "G"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          passive
+          line
+          (at 2.54 5.08 270)
+          (length 2.54)
+          (name
+            "D"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          passive
+          line
+          (at 2.54 -5.08 90)
+          (length 2.54)
+          (name
+            "S"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "3"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol
+      "Device:R"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "R1"
+        (at 2.032 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Value"
+        "100k"
+        (at 0 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Footprint"
+        "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+        (at -1.778 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Datasheet"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_keywords"
+        "R res resistor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_fp_filters"
+        "R_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol
+        "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol
+        "R_1_1"
+        (pin
+          passive
+          line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name
+            ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          passive
+          line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name
+            ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol
+      "Device:R_Potentiometer_Dual"
+      (pin_names
+        (offset 1.016)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "RV1"
+        (at 0 3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Value"
+        "100k"
+        (at 0 1.905 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Footprint"
+        "12AU7-Amplifier:Alps_100KAX2"
+        (at 6.35 -1.905 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Datasheet"
+        ""
+        (at 6.35 -1.905 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_keywords"
+        "resistor variable"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_fp_filters"
+        "Potentiometer*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol
+        "R_Potentiometer_Dual_0_1"
+        (rectangle
+          (start -8.89 -1.524)
+          (end -3.81 -3.556)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -6.35 0)
+            (xy -6.35 -1.016))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -6.35 0)
+            (xy -6.35 -1.016))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -6.35 0)
+            (xy -5.842 0.508))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -6.35 -1.397)
+            (xy -6.858 -0.254)
+            (xy -5.842 -0.254)
+            (xy -6.35 -1.397))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type outline)))
+        (polyline
+          (pts
+            (xy -5.588 0.508)
+            (xy -5.08 0.508))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -4.572 0.508)
+            (xy -4.064 0.508))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -3.556 0.508)
+            (xy -3.048 0.508))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.54 0.508)
+            (xy -2.032 0.508))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.524 0.508)
+            (xy -1.016 0.508))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -0.508 0.508)
+            (xy 0 0.508))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.508 0.508)
+            (xy 1.016 0.508))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.524 0.508)
+            (xy 2.032 0.508))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 0.508)
+            (xy 3.048 0.508))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 3.556 0.508)
+            (xy 4.064 0.508))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start 3.81 -1.524)
+          (end 8.89 -3.556)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 4.572 0.508)
+            (xy 5.08 0.508))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 5.588 0.508)
+            (xy 6.096 0.508))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 6.35 0)
+            (xy 6.35 -1.016))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 6.35 0)
+            (xy 6.35 -1.016))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 6.35 -1.397)
+            (xy 5.842 -0.254)
+            (xy 6.858 -0.254)
+            (xy 6.35 -1.397))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type outline)))
+        (polyline
+          (pts
+            (xy 6.604 0.508)
+            (xy 6.858 0.508)
+            (xy 6.35 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol
+        "R_Potentiometer_Dual_1_1"
+        (pin
+          passive
+          line
+          (at -10.16 -2.54 0)
+          (length 1.27)
+          (name
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          passive
+          line
+          (at -6.35 2.54 270)
+          (length 2.54)
+          (name
+            "2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          passive
+          line
+          (at -2.54 -2.54 180)
+          (length 1.27)
+          (name
+            "3"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          passive
+          line
+          (at 2.54 -2.54 0)
+          (length 1.27)
+          (name
+            "4"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          passive
+          line
+          (at 6.35 2.54 270)
+          (length 2.54)
+          (name
+            "5"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          passive
+          line
+          (at 10.16 -2.54 180)
+          (length 1.27)
+          (name
+            "6"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "6"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol
+      "Device:R_Potentiometer"
+      (pin_names
+        (offset 1.016)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "RV2"
+        (at -4.445 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Value"
+        "10k"
+        (at -2.54 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Footprint"
+        "12AU7-Amplifier:CT6EP103"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Datasheet"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_keywords"
+        "resistor variable"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_fp_filters"
+        "Potentiometer*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol
+        "R_Potentiometer_0_1"
+        (rectangle
+          (start 1.016 2.54)
+          (end -1.016 -2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.143 0)
+            (xy 2.286 0.508)
+            (xy 2.286 -0.508)
+            (xy 1.143 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type outline)))
+        (polyline
+          (pts
+            (xy 2.54 0)
+            (xy 1.524 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol
+        "R_Potentiometer_1_1"
+        (pin
+          passive
+          line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          passive
+          line
+          (at 3.81 0 180)
+          (length 1.27)
+          (name
+            "2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          passive
+          line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name
+            "3"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "3"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol
+      "Switch:SW_SPDT"
+      (pin_names
+        (offset 0)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "SW1"
+        (at 0 4.318 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Value"
+        "100SP1T2B4M7QE"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Footprint"
+        "12AU7-Amplifier:100SP1T2B4M7QE"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Datasheet"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_keywords"
+        "switch single-pole double-throw spdt ON-ON"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol
+        "SW_SPDT_0_0"
+        (circle
+          (center -2.032 0)
+          (radius 0.508)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (circle
+          (center 2.032 -2.54)
+          (radius 0.508)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol
+        "SW_SPDT_0_1"
+        (polyline
+          (pts
+            (xy -1.524 0.254)
+            (xy 1.651 2.286))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (circle
+          (center 2.032 2.54)
+          (radius 0.508)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol
+        "SW_SPDT_1_1"
+        (pin
+          passive
+          line
+          (at 5.08 2.54 180)
+          (length 2.54)
+          (name
+            "A"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          passive
+          line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name
+            "B"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          passive
+          line
+          (at 5.08 -2.54 180)
+          (length 2.54)
+          (name
+            "C"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "3"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol
+      "Connector:TestPoint"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0.762)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "TP1"
+        (at 0 6.858 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Value"
+        "TestPoint"
+        (at 0 5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Footprint"
+        "TestPoint:TestPoint_THTPad_2.0x2.0mm_Drill1.0mm"
+        (at 5.08 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Datasheet"
+        ""
+        (at 5.08 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_keywords"
+        "test point tp"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_fp_filters"
+        "Pin* Test*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol
+        "TestPoint_0_1"
+        (circle
+          (center 0 3.302)
+          (radius 0.762)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol
+        "TestPoint_1_1"
+        (pin
+          passive
+          line
+          (at 0 0 90)
+          (length 2.54)
+          (name
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol
+      "Valve:ECC81"
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "U1"
+        (at 3.302 7.874 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Value"
+        "12AU7"
+        (at 8.89 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Footprint"
+        "Valve:Valve_Noval_P"
+        (at 6.858 -10.16 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Datasheet"
+        "http://www.r-type.org/pdfs/ecc81.pdf"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_locked"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_keywords"
+        "triode valve"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_fp_filters"
+        "VALVE*NOVAL*P*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol
+        "ECC81_0_1"
+        (polyline
+          (pts
+            (xy -5.08 2.54)
+            (xy -5.08 -2.54)
+            (xy -5.08 -2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start -5.08 2.54)
+          (mid 0 7.5978)
+          (end 5.08 2.54)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start 5.08 -2.54)
+          (mid 0 -7.5978)
+          (end -5.08 -2.54)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 5.08 2.54)
+            (xy 5.08 -2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol
+        "ECC81_1_0"
+        (polyline
+          (pts
+            (xy -2.54 -5.08)
+            (xy -2.54 -7.62))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 5.08)
+            (xy 0 7.62))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol
+        "ECC81_1_1"
+        (polyline
+          (pts
+            (xy -5.08 0)
+            (xy -3.175 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.54 5.08)
+            (xy 2.794 5.08)
+            (xy 2.794 5.08))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.905 0)
+            (xy -3.175 0))
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -0.635 0)
+            (xy 0.635 0))
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start -2.54 -5.08)
+          (mid 0 -3.0968)
+          (end 2.54 -5.08)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.905 0)
+            (xy 3.175 0))
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (pin
+          output
+          line
+          (at 0 10.16 270)
+          (length 2.54)
+          (name
+            "A"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "6"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          input
+          line
+          (at -7.62 0 0)
+          (length 2.54)
+          (name
+            "G"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "7"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          bidirectional
+          line
+          (at -2.54 -10.16 90)
+          (length 2.54)
+          (name
+            "K"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "8"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (symbol
+        "ECC81_2_0"
+        (polyline
+          (pts
+            (xy -2.54 -5.08)
+            (xy -2.54 -7.62))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 5.08)
+            (xy 0 7.62))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol
+        "ECC81_2_1"
+        (polyline
+          (pts
+            (xy -5.08 0)
+            (xy -3.175 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.54 5.08)
+            (xy 2.794 5.08)
+            (xy 2.794 5.08))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.905 0)
+            (xy -3.175 0))
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -0.635 0)
+            (xy 0.635 0))
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start -2.54 -5.08)
+          (mid 0 -3.0968)
+          (end 2.54 -5.08)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.905 0)
+            (xy 3.175 0))
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (pin
+          output
+          line
+          (at 0 10.16 270)
+          (length 2.54)
+          (name
+            "A"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          input
+          line
+          (at -7.62 0 0)
+          (length 2.54)
+          (name
+            "G"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          bidirectional
+          line
+          (at -2.54 -10.16 90)
+          (length 2.54)
+          (name
+            "K"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "3"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (symbol
+        "ECC81_3_1"
+        (arc
+          (start -2.54 -6.35)
+          (mid -1.27 -5.5651)
+          (end 0 -6.35)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start 0 -6.35)
+          (mid 1.27 -5.5651)
+          (end 2.54 -6.35)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (pin
+          power_in
+          line
+          (at -2.54 -11.43 90)
+          (length 5.08)
+          (name
+            "F1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          power_in
+          line
+          (at 2.54 -11.43 90)
+          (length 5.08)
+          (name
+            "F1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          power_in
+          line
+          (at 0 -11.43 90)
+          (length 5.08)
+          (name
+            "F2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "9"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol
+      "Regulator_Linear:LM317_TO-220"
+      (pin_names
+        (offset 0.254))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "U2"
+        (at -3.81 3.175 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Value"
+        "LM317_TO-220"
+        (at 0 3.175 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property
+        "Footprint"
+        "Package_TO_SOT_THT:TO-220-3_Vertical"
+        (at 0 6.35 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+            (italic yes))))
+      (property
+        "Datasheet"
+        "http://www.ti.com/lit/ds/symlink/lm317.pdf"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_keywords"
+        "Adjustable Voltage Regulator 1A Positive"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_fp_filters"
+        "TO?220*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol
+        "LM317_TO-220_0_1"
+        (rectangle
+          (start -5.08 1.905)
+          (end 5.08 -5.08)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol
+        "LM317_TO-220_1_1"
+        (pin
+          input
+          line
+          (at 0 -7.62 90)
+          (length 2.54)
+          (name
+            "ADJ"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          power_out
+          line
+          (at 7.62 0 180)
+          (length 2.54)
+          (name
+            "VO"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          power_in
+          line
+          (at -7.62 0 0)
+          (length 2.54)
+          (name
+            "VI"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "3"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no)))
+  (junction
+    (at 37.62 37.54)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "f4b237c5-13aa-539e-8a8d-b01a3d0b39e4"))
+  (junction
+    (at 70 32.46)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "cfea0cab-b189-5772-96e4-68b7db5081d3"))
+  (junction
+    (at 75 32.46)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "e5c5b7b5-ea46-54b4-a4a3-6c5bbdbcd4fb"))
+  (junction
+    (at 82 32.46)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "2a403879-fb50-5545-bd47-767ce1b47a73"))
+  (junction
+    (at 90 32.46)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "e7835d8d-7c53-576e-8cd1-7236bac8f6c2"))
+  (junction
+    (at 100 32.46)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "4043ffd3-57ed-5b0f-aa3b-d91f5fbbdce9"))
+  (junction
+    (at 64.84 155.08)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "5b8dec77-ec03-5d65-a689-e10663a27c7a"))
+  (junction
+    (at 77.54 155.08)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "9a51a382-9abd-5233-94c5-ff3df1333a37"))
+  (junction
+    (at 71.19 155.08)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "5b024305-213e-58ee-abb5-11940e7d89ff"))
+  (junction
+    (at 143 100)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "37bba421-e492-5cfb-8dfa-cd253b8aadff"))
+  (junction
+    (at 225 100)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "edaffb22-6b9e-5b3a-bf8d-2343830b145c"))
+  (junction
+    (at 213 100)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "8174194c-233e-5cf8-9156-44ac1f0046d0"))
+  (junction
+    (at 160 133.19)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "08bf22d8-e394-5237-956e-99d8a3077351"))
+  (junction
+    (at 172.5 133.19)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "5a7e67ad-8c1d-5600-a43f-c8c1cd788c40"))
+  (junction
+    (at 185 133.19)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "594b60ae-0009-5c15-8842-bd453151158b"))
+  (junction
+    (at 160 145)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "d65fb88d-f8c6-5b64-b803-a16f497eb0cf"))
+  (junction
+    (at 172.5 145)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "9ffa9343-e930-5624-82a9-53985f15998c"))
+  (junction
+    (at 185 145)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "2dcf9ba9-e7cc-50cb-8961-1ad708d27cbc"))
+  (junction
+    (at 255 105.08)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "e50b0de1-c10e-56f8-989d-d0aba81ff4dc"))
+  (junction
+    (at 252 105.08)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "e0840b0d-1f79-5c19-8fc4-867fe1360efd"))
+  (junction
+    (at 307 125)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "643616e7-158e-5224-9ecc-aef92cbb2354"))
+  (junction
+    (at 322 125)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "c354784f-d742-57cb-b5d2-74ba76daafee"))
+  (junction
+    (at 307 138.81)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "e3d94b12-0cd9-5b3e-b93b-8ceb3e55fe70"))
+  (junction
+    (at 322 138.81)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "ccca8bb8-9a58-5d4e-b989-60ead830ce7d"))
+  (junction
+    (at 343 138.81)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "035b53f0-8ecb-5b83-bace-b614c8243429"))
+  (junction
+    (at 143 180)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "bfce3724-f4c1-5e66-b235-e91541a64e8d"))
+  (junction
+    (at 225 180)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "94d9e56a-6e2f-5386-9a0c-eaf64880389b"))
+  (junction
+    (at 213 180)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "d4b95c1f-4ef5-5c36-8c64-7443a9b863ac"))
+  (junction
+    (at 160 213.19)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "d66035ac-af84-58d8-844b-baffb558ec17"))
+  (junction
+    (at 172.5 213.19)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "1f1d629b-9ab4-5548-8c0b-36922cf86a69"))
+  (junction
+    (at 185 213.19)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "edd251bb-75da-52a0-ae25-bb6d197011b9"))
+  (junction
+    (at 160 225)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "66dce02e-97a5-5f14-aafa-2e1e6fc20148"))
+  (junction
+    (at 172.5 225)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "af151f49-6f48-5b44-a7be-80a2fddc4f4c"))
+  (junction
+    (at 185 225)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "831ed92b-5677-5e70-8efe-d855557a94ab"))
+  (junction
+    (at 255 185.08)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "a13ff3dd-b522-51a1-886f-d2ed714e2879"))
+  (junction
+    (at 252 185.08)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "2d70de61-5eaa-5ceb-8711-ea08dfae9bf7"))
+  (junction
+    (at 307 205)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "b80956c8-abd7-5335-96b3-720e6bac33ab"))
+  (junction
+    (at 322 205)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "9fec434f-3b3d-5229-b3c0-e41546ff1c18"))
+  (junction
+    (at 307 218.81)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "641f6d3c-437b-500f-bed0-0ddaefbd2962"))
+  (junction
+    (at 322 218.81)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "96cfa2e3-92e0-58df-922a-900dcf27f2e8"))
+  (junction
+    (at 343 218.81)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "eb3ae686-7f49-5682-8d6b-768d4859b99c"))
+  (junction
+    (at 379.92 157.62)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid "9345ccc0-7364-51e9-95d7-17ebd82243f4"))
+  (no_connect
+    (at 60.08 37.54)
+    (uuid "a89d6649-12ad-52b5-93f5-1c1dace47368"))
+  (wire
+    (pts
+      (xy 32.62 32.46)
+      (xy 42 32.46))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "14d34861-e270-5040-8edd-5f32f399f10a"))
+  (wire
+    (pts
+      (xy 42 32.46)
+      (xy 42 35))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ee44b0d2-8bd6-5b2d-8c0b-833e07336ad3"))
+  (wire
+    (pts
+      (xy 42 35)
+      (xy 49.92 35))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9310301d-0123-57de-bfdf-e66d1d82a09e"))
+  (wire
+    (pts
+      (xy 32.62 35)
+      (xy 37.62 35))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "57c5ee40-a794-5d21-b165-b8bee29ae0c7"))
+  (wire
+    (pts
+      (xy 37.62 35)
+      (xy 37.62 40.08))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5a63abe2-97be-53e9-a49f-26b7cf2c22d0"))
+  (wire
+    (pts
+      (xy 32.62 37.54)
+      (xy 44 37.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d8c7f296-c8b1-567f-a837-4c5280d76c8c"))
+  (wire
+    (pts
+      (xy 60.08 32.46)
+      (xy 100 32.46))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5d290088-a49a-574b-a327-6ba7825769b7"))
+  (wire
+    (pts
+      (xy 82 32.46)
+      (xy 82 41.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a3aae3f9-7a77-55e7-935b-68633979e689"))
+  (wire
+    (pts
+      (xy 100 32.46)
+      (xy 100 41.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c81f233b-b2e6-5e93-8630-faaec3c696c6"))
+  (wire
+    (pts
+      (xy 242.54 94.92)
+      (xy 242.54 89.84))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "be6eaea6-a4b7-5f1c-bfd4-b060d2409b88"))
+  (wire
+    (pts
+      (xy 242.54 174.92)
+      (xy 242.54 169.84))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f1d9763a-21bb-53bc-b5fe-81a2bd78ba31"))
+  (wire
+    (pts
+      (xy 100 48.81)
+      (xy 100 54.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ed63369d-a996-5003-b36e-c98feb0a3666"))
+  (wire
+    (pts
+      (xy 100 61.81)
+      (xy 100 65.62))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f5a00e1c-0314-570f-af4e-939c2af2cd21"))
+  (wire
+    (pts
+      (xy 120 55)
+      (xy 120 59.08))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "09c16003-3107-5508-bf88-2db750adc3ee"))
+  (wire
+    (pts
+      (xy 40.08 142.46)
+      (xy 47.62 142.46))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "684e606e-7cdc-5bfd-a3ca-2ae0d69d8742"))
+  (wire
+    (pts
+      (xy 47.62 142.46)
+      (xy 47.62 137.38))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e736355f-5eb6-5c2f-9d23-2d6341cab6d9"))
+  (wire
+    (pts
+      (xy 40.08 147.54)
+      (xy 48 147.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f2546f57-9934-532a-bdd7-a87f8352e57c"))
+  (wire
+    (pts
+      (xy 40.08 145)
+      (xy 48 145))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ca169ae4-82af-58ee-8342-f6f9ad43a83b"))
+  (wire
+    (pts
+      (xy 72.46 147.54)
+      (xy 74 147.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "56002b68-7ab9-55eb-aed9-aa6d4b064dd3"))
+  (wire
+    (pts
+      (xy 74 147.54)
+      (xy 74 133))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "073c56e0-dbcf-597e-bc9d-04a32850d489"))
+  (wire
+    (pts
+      (xy 85.16 147.54)
+      (xy 88.16 147.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b161280b-2e2a-5a73-ad36-94b02ed84bb0"))
+  (wire
+    (pts
+      (xy 68.65 142.46)
+      (xy 68.65 100))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7c47d197-ed70-5a9b-975f-e7aeb4e80f10"))
+  (wire
+    (pts
+      (xy 68.65 100)
+      (xy 121.19 100))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "bb27b727-3ee2-5e74-acdc-c14148122168"))
+  (wire
+    (pts
+      (xy 81.35 142.46)
+      (xy 81.35 180))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0de98319-45a3-5185-b9b2-09c03ad816b0"))
+  (wire
+    (pts
+      (xy 81.35 180)
+      (xy 121.19 180))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b1f55460-6846-5717-af09-77b7a895176a"))
+  (wire
+    (pts
+      (xy 64.84 147.54)
+      (xy 64.84 155.08))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9d3115e8-6b7b-59e2-9b62-7500a63f25f7"))
+  (wire
+    (pts
+      (xy 64.84 155.08)
+      (xy 77.54 155.08))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "22428cf1-cf72-554e-b789-efa4356b7aed"))
+  (wire
+    (pts
+      (xy 77.54 155.08)
+      (xy 77.54 147.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "56512e99-54b6-5774-baa9-e291346112aa"))
+  (wire
+    (pts
+      (xy 71.19 155.08)
+      (xy 71.19 157.62))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f099a938-3677-5dfe-a0e3-5b16ee159747"))
+  (wire
+    (pts
+      (xy 30 170)
+      (xy 30 175.08))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7847c253-634b-592b-a277-f5885ad37826"))
+  (wire
+    (pts
+      (xy 128.81 100)
+      (xy 152.38 100))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a8490c14-f0be-55aa-ad53-7a9c7a4499c2"))
+  (wire
+    (pts
+      (xy 143 112.19)
+      (xy 143 100))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d82e5852-1222-5e96-933b-787398dc2c52"))
+  (wire
+    (pts
+      (xy 160 89.84)
+      (xy 160 82.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9d601e62-d13a-53bc-9279-c4f2802ff247"))
+  (wire
+    (pts
+      (xy 160 82.54)
+      (xy 225 82.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "bd5e7814-a443-5d30-98ce-70b7166607c6"))
+  (wire
+    (pts
+      (xy 225 82.54)
+      (xy 225 100))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8bf7d783-f455-5f48-ad63-a3dcc53ad721"))
+  (wire
+    (pts
+      (xy 225 100)
+      (xy 234.92 100))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c87e6eb6-d9b7-590c-9546-f79c04ae6d4e"))
+  (wire
+    (pts
+      (xy 208.81 100)
+      (xy 225 100))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c91f4af3-ec2a-5bdb-81c9-1977395cb7ce"))
+  (wire
+    (pts
+      (xy 205 103.81)
+      (xy 213 103.81))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cc07d529-09bc-5987-ad74-b8577b291b18"))
+  (wire
+    (pts
+      (xy 213 103.81)
+      (xy 213 100))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8e0a8f15-59cf-5784-b88f-22a141a88fc4"))
+  (wire
+    (pts
+      (xy 157.46 110.16)
+      (xy 157.46 133.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2f79a294-152b-5f1d-b44e-90cc56475728"))
+  (wire
+    (pts
+      (xy 157.46 133.19)
+      (xy 185 133.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a388cb0e-7963-5558-a8a5-ca4d0799bae1"))
+  (wire
+    (pts
+      (xy 160 140.81)
+      (xy 160 145))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "be4990c7-39e0-5e7c-88b6-3749987a77e8"))
+  (wire
+    (pts
+      (xy 160 145)
+      (xy 185 145))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "96656c3d-1cbd-561d-b0d2-2002c3c7caa9"))
+  (wire
+    (pts
+      (xy 172.5 140.81)
+      (xy 172.5 145))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6e4b030b-26df-578b-a628-d12fcb865288"))
+  (wire
+    (pts
+      (xy 185 140.81)
+      (xy 185 145))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2b410770-9f26-52d2-a4b7-40b9327c15b5"))
+  (wire
+    (pts
+      (xy 172.5 145)
+      (xy 172.5 147.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8b5ea8f0-ca55-5a74-89be-d067d3bb135d"))
+  (wire
+    (pts
+      (xy 242.54 105.08)
+      (xy 262.38 105.08))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "158f7006-e2d6-58b3-8a6f-641003e0fb27"))
+  (wire
+    (pts
+      (xy 255 105.08)
+      (xy 255 125))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "367d4161-8f77-5436-a164-1c21f402c2a4"))
+  (wire
+    (pts
+      (xy 255 125)
+      (xy 322 125))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f67d866c-3da8-5002-928b-5f09aba5ad93"))
+  (wire
+    (pts
+      (xy 307 125)
+      (xy 307 131.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "bacb3bf9-c497-5029-bd0c-f600db2dea96"))
+  (wire
+    (pts
+      (xy 322 125)
+      (xy 322 131.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f13058cf-8d9e-5394-8b5f-28dd1a75ae9d"))
+  (wire
+    (pts
+      (xy 277.62 105.08)
+      (xy 288 105.08))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1e778963-362e-53dd-ba82-297dc107e24e"))
+  (wire
+    (pts
+      (xy 288 105.08)
+      (xy 288 110.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c6303f4c-6118-5a54-8fef-8e6479896db8"))
+  (wire
+    (pts
+      (xy 307 138.81)
+      (xy 350 138.81))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2222bf6c-3bb2-5ae9-97aa-37b16757eefe"))
+  (wire
+    (pts
+      (xy 322 138.81)
+      (xy 307 138.81))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d98563ce-93c3-58be-9f84-ee024bd3a6e1"))
+  (wire
+    (pts
+      (xy 343 138.81)
+      (xy 343 145.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e8184549-24b3-5842-b5c1-3faf17add612"))
+  (wire
+    (pts
+      (xy 128.81 180)
+      (xy 152.38 180))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9963ee69-ad7c-519e-8477-d6158bb75ca8"))
+  (wire
+    (pts
+      (xy 143 192.19)
+      (xy 143 180))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "28a199f5-1523-57f8-ba6c-ec3469c8fdaa"))
+  (wire
+    (pts
+      (xy 160 169.84)
+      (xy 160 162.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2aacde8a-d5d4-5cec-9491-d69b49c345d6"))
+  (wire
+    (pts
+      (xy 160 162.54)
+      (xy 225 162.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "69904768-5563-58ec-a0fc-10e8eaea2aa1"))
+  (wire
+    (pts
+      (xy 225 162.54)
+      (xy 225 180))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8c7980e6-1a9a-5b3c-a221-2f2bc6e87e8d"))
+  (wire
+    (pts
+      (xy 225 180)
+      (xy 234.92 180))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3850b2c5-3f58-55e0-9a61-2bbba001fff2"))
+  (wire
+    (pts
+      (xy 208.81 180)
+      (xy 225 180))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "45e0c632-63f2-5387-9135-426de6c2ed0b"))
+  (wire
+    (pts
+      (xy 205 183.81)
+      (xy 213 183.81))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3fb86dc6-5b3c-51e3-9418-a34bc391238d"))
+  (wire
+    (pts
+      (xy 213 183.81)
+      (xy 213 180))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6cb010a9-39c4-589f-a2f9-df488d08bd03"))
+  (wire
+    (pts
+      (xy 157.46 190.16)
+      (xy 157.46 213.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ca060be2-e35a-5ef8-a51e-1a0f546fe46b"))
+  (wire
+    (pts
+      (xy 157.46 213.19)
+      (xy 185 213.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ed80dcc1-db42-5668-84cf-2366d2bfd12e"))
+  (wire
+    (pts
+      (xy 160 220.81)
+      (xy 160 225))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ff340a6f-589e-5a69-be46-211c980c01e8"))
+  (wire
+    (pts
+      (xy 160 225)
+      (xy 185 225))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8791b268-2c7a-5c48-95f4-b18084263ed5"))
+  (wire
+    (pts
+      (xy 172.5 220.81)
+      (xy 172.5 225))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "83578f2e-8428-5806-8c72-4a741c9178a7"))
+  (wire
+    (pts
+      (xy 185 220.81)
+      (xy 185 225))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "26f6fa25-3ae7-539f-a9e3-21b14f3a6eb6"))
+  (wire
+    (pts
+      (xy 172.5 225)
+      (xy 172.5 227.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "10a3e4bb-f097-56e8-a918-efc3c2bd99da"))
+  (wire
+    (pts
+      (xy 242.54 185.08)
+      (xy 262.38 185.08))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5d2dcf0d-add8-512d-83a2-5da3c6a6148f"))
+  (wire
+    (pts
+      (xy 255 185.08)
+      (xy 255 205))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e93dc93b-9b61-51d2-a802-48b6b4b00b82"))
+  (wire
+    (pts
+      (xy 255 205)
+      (xy 322 205))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "760e64b7-0eb0-5e5f-b1fc-02b985b32d55"))
+  (wire
+    (pts
+      (xy 307 205)
+      (xy 307 211.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6c40194d-ad41-55a1-a768-f7e1b31e5dd0"))
+  (wire
+    (pts
+      (xy 322 205)
+      (xy 322 211.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "19993681-ad62-5b8f-978e-9986d5c8d1dc"))
+  (wire
+    (pts
+      (xy 277.62 185.08)
+      (xy 288 185.08))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "901c01ac-a0cf-530a-8612-aafd27053df3"))
+  (wire
+    (pts
+      (xy 288 185.08)
+      (xy 288 190.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "486af666-f3c6-51f4-a14a-1c8bb24d3bfa"))
+  (wire
+    (pts
+      (xy 307 218.81)
+      (xy 350 218.81))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9d1917d4-3754-54a8-9a68-38736c267b8d"))
+  (wire
+    (pts
+      (xy 322 218.81)
+      (xy 307 218.81))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8b854dcb-8bb2-5aaa-bd49-3d706c31f546"))
+  (wire
+    (pts
+      (xy 343 218.81)
+      (xy 343 225.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "fc6f673c-9504-5fd8-8d6c-2c759389ad7a"))
+  (wire
+    (pts
+      (xy 45 246.43)
+      (xy 45 252.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a4934a9e-9eb7-546b-850f-2f69dc6466b9"))
+  (wire
+    (pts
+      (xy 374.92 147.46)
+      (xy 379.92 147.46))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1afe3b44-cb87-5442-b60c-f267511e95ea"))
+  (wire
+    (pts
+      (xy 374.92 150)
+      (xy 379.92 150))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ed44149f-8d7c-5498-ab70-41b5781b6ab3"))
+  (wire
+    (pts
+      (xy 379.92 152.54)
+      (xy 379.92 157.62))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "30f7dc6b-578d-5ba6-a369-20f86baeff3c"))
+  (wire
+    (pts
+      (xy 379.92 157.62)
+      (xy 400 157.62))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0c8981c2-a017-584f-8555-7e99c3153eef"))
+  (label
+    "J1_T"
+    (at 48 147.54 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "cce229f5-b32a-5d5e-be42-3089ddff1b9f"))
+  (label
+    "J1_R"
+    (at 48 145 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "0767df35-c7d0-5f8b-ad87-d7dd58e5ad2f"))
+  (label
+    "J1_T"
+    (at 74 133 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "073d64c4-6674-53ef-ba1b-5a76aa831d5c"))
+  (label
+    "J1_R"
+    (at 88.16 147.54 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "78668d21-4cba-542b-90dc-4fe999fabe42"))
+  (label
+    "J3_T"
+    (at 350 138.81 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "572e9d0a-14b7-5086-b8f4-139edbd98dbd"))
+  (label
+    "J3_R"
+    (at 350 218.81 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "0e1d1125-2ce6-583c-930f-fa05c3bd5aa7"))
+  (label
+    "J3_T"
+    (at 374.92 147.46 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "593de203-9c5f-598e-8752-bdde60b06d6e"))
+  (label
+    "J3_R"
+    (at 374.92 150 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "75663372-94be-57bb-aed7-7e8bf79225f3"))
+  (text
+    "1  DC INPUT & +12 V DISTRIBUTION"
+    (exclude_from_sim no)
+    (at 20 14 0)
+    (effects
+      (font
+        (size 2.1 2.1)
+        (bold yes))
+      (justify left bottom))
+    (uuid "ba5d957b-2bf1-5143-9948-cafb8dccb197"))
+  (text
+    "2  INPUT & DUAL VOLUME"
+    (exclude_from_sim no)
+    (at 20 77 0)
+    (effects
+      (font
+        (size 2.1 2.1)
+        (bold yes))
+      (justify left bottom))
+    (uuid "41f8d33c-c739-5b17-a858-6f414827e7ca"))
+  (text
+    "3  LEFT CHANNEL — U1B / Q1"
+    (exclude_from_sim no)
+    (at 112 77 0)
+    (effects
+      (font
+        (size 2.1 2.1)
+        (bold yes))
+      (justify left bottom))
+    (uuid "2f4d535f-9e8f-596d-8a1d-d8d338deba6b"))
+  (text
+    "4  FOLLOWER & REGULATOR"
+    (exclude_from_sim no)
+    (at 235 77 0)
+    (effects
+      (font
+        (size 2.1 2.1)
+        (bold yes))
+      (justify left bottom))
+    (uuid "9d8ca676-cc52-530a-8317-3ff0856c18a6"))
+  (text
+    "5  OUTPUT NETWORK"
+    (exclude_from_sim no)
+    (at 302 77 0)
+    (effects
+      (font
+        (size 2.1 2.1)
+        (bold yes))
+      (justify left bottom))
+    (uuid "c39ed543-7149-550f-ac36-57c51261484b"))
+  (text
+    "RIGHT CHANNEL — U1A / Q2"
+    (exclude_from_sim no)
+    (at 112 157 0)
+    (effects
+      (font
+        (size 1.8 1.8)
+        (bold yes))
+      (justify left bottom))
+    (uuid "014c15fa-b151-5e45-99e2-1eabef625f41"))
+  (text
+    "6  HEATER SUPPLY"
+    (exclude_from_sim no)
+    (at 20 218 0)
+    (effects
+      (font
+        (size 2.1 2.1)
+        (bold yes))
+      (justify left bottom))
+    (uuid "7a73a086-abf2-5ef2-ab37-f18df26fe8b5"))
+  (text
+    "U1 units 1 / 2 / 3 are kept explicit"
+    (exclude_from_sim no)
+    (at 90 245 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "1a9600a3-a79c-556f-961d-9e5a6b39da61"))
+  (text
+    "J1 / J3 labels preserve the stereo connector signal pairing"
+    (exclude_from_sim no)
+    (at 90 249 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "8ab08796-8615-5e6c-a499-960e3909c6b6"))
+  (text
+    "Only SW1.3 is marked No Connect"
+    (exclude_from_sim no)
+    (at 90 253 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "f436d173-767d-5f83-a1f6-e6f01ef86211"))
+  (symbol
+    (lib_id "power:PWR_FLAG")
+    (at 44 37.54 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "5e41ae48-aaa0-55bf-a0d2-e4d9ff1a45c5")
+    (property
+      "Reference"
+      "#FLG01"
+      (at 47 36.04 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "PWR_FLAG"
+      (at 49 36.04 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property
+      "Footprint"
+      ""
+      (at 44 37.54 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 44 37.54 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 44 37.54 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "51712199-ea19-53db-b513-4712821bf595"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#FLG01")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:PWR_FLAG")
+    (at 75 32.46 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "0cbbe610-a905-5900-946b-f52497183188")
+    (property
+      "Reference"
+      "#FLG02"
+      (at 78 30.96 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "PWR_FLAG"
+      (at 80 33.96 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property
+      "Footprint"
+      ""
+      (at 75 32.46 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 75 32.46 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 75 32.46 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "2b307d82-70b4-5c73-9830-233dab6c4d59"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#FLG02")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 82 48.81 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "1fcb7ba6-0c54-5a43-945f-d582e25a91b5")
+    (property
+      "Reference"
+      "#PWR01"
+      (at 85 47.31 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "GND"
+      (at 82 52.62 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 82 48.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 82 48.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 82 48.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "a100ec84-4504-5aee-a129-88e47b8efd3f"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR01")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 100 65.62 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "ca9c44e9-d0eb-507d-924f-3a4bee93afda")
+    (property
+      "Reference"
+      "#PWR02"
+      (at 103 64.12 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "GND"
+      (at 100 69.43 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 100 65.62 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 100 65.62 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 100 65.62 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "9dc483da-35e3-594e-a582-868a58db646f"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR02")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 37.62 40.08 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "659fc3b2-1099-53f5-970c-07a68d1fc012")
+    (property
+      "Reference"
+      "#PWR03"
+      (at 40.62 38.58 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "GND"
+      (at 37.62 43.89 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 37.62 40.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 37.62 40.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 37.62 40.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "b42177f4-3ccb-5afd-bf3d-fbe77693c007"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR03")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 120 59.08 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "542fc3c2-efad-5fcb-a2e4-2356e958b257")
+    (property
+      "Reference"
+      "#PWR04"
+      (at 123 57.58 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "GND"
+      (at 120 62.89 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 120 59.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 120 59.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 120 59.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "5a5f00e8-fc88-545f-9545-dbc4ff649c94"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR04")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 30 175.08 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "e279a73f-446f-5475-b92c-40c86880d7c2")
+    (property
+      "Reference"
+      "#PWR05"
+      (at 33 173.58 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "GND"
+      (at 30 178.89 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 30 175.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 30 175.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 30 175.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "cb55c221-8049-5764-94ab-a869f1cc2537"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR05")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 47.62 137.38 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "920b8080-041f-553c-a536-da0c47c74a68")
+    (property
+      "Reference"
+      "#PWR06"
+      (at 50.62 135.88 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "GND"
+      (at 47.62 141.19 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 47.62 137.38 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 47.62 137.38 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 47.62 137.38 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "daf89358-05fd-5197-93ef-bb489e73222e"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR06")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 71.19 157.62 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "09f4e1bb-011d-5263-9602-fffc22805aae")
+    (property
+      "Reference"
+      "#PWR07"
+      (at 74.19 156.12 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "GND"
+      (at 71.19 161.43 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 71.19 157.62 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 71.19 157.62 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 71.19 157.62 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "b26bd922-05cd-5879-91c4-4ff9494ae3f9"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR07")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 143 119.81 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "a3dc96c5-01df-541f-aa22-7f05855619fa")
+    (property
+      "Reference"
+      "#PWR08"
+      (at 146 118.31 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "GND"
+      (at 143 123.62 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 143 119.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 143 119.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 143 119.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "67eef8d6-9cf0-5cef-906b-f07327892d54"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR08")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 172.5 147.54 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "74fd8ee6-6719-519b-bcbe-6b750523e9a0")
+    (property
+      "Reference"
+      "#PWR09"
+      (at 175.5 146.04 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "GND"
+      (at 172.5 151.35 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 172.5 147.54 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 172.5 147.54 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 172.5 147.54 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "8dcd3650-c702-544b-b9d1-9e1da758779e"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR09")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:+12V")
+    (at 70 32.46 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "0f6dff9a-9120-59b5-8b17-e921bd90336a")
+    (property
+      "Reference"
+      "#PWR010"
+      (at 73 30.96 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "+12V"
+      (at 70 29.06 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 70 32.46 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 70 32.46 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 70 32.46 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "7abbe6e4-8276-57b0-8a3f-ae0957389498"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR010")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 143 199.81 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "2338246e-f104-5fb4-91a0-26ab7c5e29e5")
+    (property
+      "Reference"
+      "#PWR011"
+      (at 146 198.31 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "GND"
+      (at 143 203.62 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 143 199.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 143 199.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 143 199.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "0ea88ebd-0c03-5442-9dc2-a50bd066e054"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR011")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 172.5 227.54 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "fca8ce22-4bd3-5e97-bf1b-2adbae9f53ff")
+    (property
+      "Reference"
+      "#PWR012"
+      (at 175.5 226.04 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "GND"
+      (at 172.5 231.35 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 172.5 227.54 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 172.5 227.54 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 172.5 227.54 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "182d8cc3-7170-5c97-8fd0-4f4241d8c720"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR012")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:+12V")
+    (at 42.46 246.43 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "f08ae621-8f75-5485-a42c-d275918d189c")
+    (property
+      "Reference"
+      "#PWR013"
+      (at 45.46 244.93 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "+12V"
+      (at 38.96 248.43 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right)))
+    (property
+      "Footprint"
+      ""
+      (at 42.46 246.43 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 42.46 246.43 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 42.46 246.43 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "79cbb142-4acb-5132-abea-126f36d13c17"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR013")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:+12V")
+    (at 47.54 246.43 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "4576f773-b9c0-5cea-9d2b-c6d05626a86a")
+    (property
+      "Reference"
+      "#PWR014"
+      (at 50.54 244.93 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "+12V"
+      (at 52.04 248.43 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property
+      "Footprint"
+      ""
+      (at 47.54 246.43 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 47.54 246.43 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 47.54 246.43 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "3023ebec-11f8-58a4-b13e-cf1239a4b5e5"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR014")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:+12V")
+    (at 242.54 89.84 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "a3928b46-22a7-5945-9e69-1bba65c6c223")
+    (property
+      "Reference"
+      "#PWR015"
+      (at 245.54 88.34 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "+12V"
+      (at 242.54 86.44 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 242.54 89.84 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 242.54 89.84 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 242.54 89.84 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "9860595e-b883-531b-abc9-c8cb503e11cc"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR015")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:+12V")
+    (at 205 96.19 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "cfd28422-2e32-5fdf-ac61-e3643ed8ac16")
+    (property
+      "Reference"
+      "#PWR016"
+      (at 208 94.69 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "+12V"
+      (at 205 92.79 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 205 96.19 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 205 96.19 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 205 96.19 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "2fdf4d1b-90cd-5a9f-aea5-36f2f9af4177"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR016")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:+12V")
+    (at 205 176.19 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "8561a7bc-a7bd-5ea5-93f8-79dc4612cb0d")
+    (property
+      "Reference"
+      "#PWR017"
+      (at 208 174.69 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "+12V"
+      (at 205 172.79 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 205 176.19 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 205 176.19 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 205 176.19 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "050c0bcd-68ed-535a-aa4b-5926488d2cea"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR017")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 45 252.54 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "1d8c71bb-a0a7-5bbe-99aa-506665cbd1f9")
+    (property
+      "Reference"
+      "#PWR018"
+      (at 48 251.04 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "GND"
+      (at 45 256.35 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 45 252.54 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 45 252.54 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 45 252.54 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "7edee008-30fa-5af7-aa9c-1f2516453f2c"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR018")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 270 112.7 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "148322cb-255e-512b-b1b2-9c63ebd59682")
+    (property
+      "Reference"
+      "#PWR019"
+      (at 273 111.2 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "GND"
+      (at 270 116.51 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 270 112.7 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 270 112.7 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 270 112.7 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "4769f891-d824-5616-900c-e875136f514f"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR019")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 288 117.81 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "15ff804e-8715-58d5-835b-1fc68052ed59")
+    (property
+      "Reference"
+      "#PWR020"
+      (at 291 116.31 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "GND"
+      (at 288 121.62 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 288 117.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 288 117.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 288 117.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "9ac0f443-a74e-50ef-a093-26f2f269840f"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR020")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 343 152.81 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "e6732786-d204-5032-b414-aa2b6580601b")
+    (property
+      "Reference"
+      "#PWR021"
+      (at 346 151.31 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "GND"
+      (at 343 156.62 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 343 152.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 343 152.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 343 152.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "9de4b303-a3b2-509f-b0d9-477240b75186"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR021")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 270 192.7 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "f7d39b07-720f-5001-a236-e457d11b77bb")
+    (property
+      "Reference"
+      "#PWR022"
+      (at 273 191.2 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "GND"
+      (at 270 196.51 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 270 192.7 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 270 192.7 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 270 192.7 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "70f0e5f5-60a3-541d-b688-6e1762eac7ec"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR022")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 288 197.81 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "88da72ac-2685-58b4-90cb-546113e706e6")
+    (property
+      "Reference"
+      "#PWR023"
+      (at 291 196.31 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "GND"
+      (at 288 201.62 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 288 197.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 288 197.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 288 197.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "54b3aec7-9fcb-58fb-ac93-460264254c25"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR023")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:+12V")
+    (at 242.54 169.84 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "0735dd00-ad86-54e0-b3f0-5d0274c1c737")
+    (property
+      "Reference"
+      "#PWR024"
+      (at 245.54 168.34 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "+12V"
+      (at 242.54 166.44 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 242.54 169.84 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 242.54 169.84 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 242.54 169.84 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "bff5f72e-c922-518e-9e78-577173c3bc09"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR024")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 343 232.81 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "e9e41904-dd63-55a3-af14-5f9c24697710")
+    (property
+      "Reference"
+      "#PWR025"
+      (at 346 231.31 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "GND"
+      (at 343 236.62 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 343 232.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 343 232.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 343 232.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "8f476a40-fd0e-50f2-8c93-da0ddbf0306b"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR025")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 379.92 157.62 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "040cbd72-e6f8-58dd-b5d7-b7b03dcf1570")
+    (property
+      "Reference"
+      "#PWR026"
+      (at 382.92 156.12 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "GND"
+      (at 379.92 161.43 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      ""
+      (at 379.92 157.62 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 379.92 157.62 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 379.92 157.62 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "4da6fed3-4023-552a-88a6-4dfb95639fae"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "#PWR026")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 125 100 270)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "02403f95-764a-549b-a66a-93e76c449cea")
+    (property
+      "Reference"
+      "C1"
+      (at 125 95 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "2.2u"
+      (at 125 105 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "Capacitor_THT:C_Rect_L18.0mm_W11.0mm_P15.00mm_FKS3_FKP3"
+      (at 125 100 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 125 100 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 125 100 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "dcac0a33-1a73-5100-9f11-b9cec2469854"))
+    (pin
+      "2"
+      (uuid "fc32b813-9874-530b-996c-0aebaf308248"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "C1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 125 180 270)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "cda7ec55-4b83-551c-ace5-272f052bada8")
+    (property
+      "Reference"
+      "C2"
+      (at 125 175 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "2.2u"
+      (at 125 185 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "Capacitor_THT:C_Rect_L18.0mm_W11.0mm_P15.00mm_FKS3_FKP3"
+      (at 125 180 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 125 180 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 125 180 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "4679db8c-f03d-5a1e-a6a3-71c682bbfc62"))
+    (pin
+      "2"
+      (uuid "1a53b2aa-df01-5fb3-9964-ea625478d4f4"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "C2")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C_Polarized")
+    (at 82 45 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "5c8d9360-888d-57b2-92f1-57fd7a4c3178")
+    (property
+      "Reference"
+      "C3"
+      (at 85 43.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "10uF"
+      (at 85 46 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
+      (at 82 45 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 82 45 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 82 45 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "47a79f9e-d530-5c54-a07a-6dcfdf907d5a"))
+    (pin
+      "2"
+      (uuid "392cb9e0-baff-5ee8-876c-6095a0e4e63b"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "C3")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C_Polarized")
+    (at 172.5 137 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "5b64c602-55d3-5154-a54e-ef0e65209b1d")
+    (property
+      "Reference"
+      "C4"
+      (at 175.5 135.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "100u"
+      (at 175.5 138 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
+      (at 172.5 137 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 172.5 137 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 172.5 137 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "c367cb8d-700a-55e7-b9e3-dd06e6c1fc56"))
+    (pin
+      "2"
+      (uuid "4df2fe4e-c3bb-5fec-b50c-c21709e50749"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "C4")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C_Polarized")
+    (at 172.5 217 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "d987d8f7-09e4-50b8-9755-d00072b96874")
+    (property
+      "Reference"
+      "C5"
+      (at 175.5 215.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "100u"
+      (at 175.5 218 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
+      (at 172.5 217 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 172.5 217 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 172.5 217 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "533723c2-9779-5498-b46d-1a91ee44ec24"))
+    (pin
+      "2"
+      (uuid "01f8a58e-7b13-50c2-a257-1771b553f5b3"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "C5")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 185 137 180)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "b3e56c62-6239-5ecc-aef5-900f5519d54a")
+    (property
+      "Reference"
+      "C6"
+      (at 188 135.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "1u"
+      (at 188 138 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "Capacitor_THT:C_Rect_L18.0mm_W8.0mm_P15.00mm_FKS3_FKP3"
+      (at 185 137 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 185 137 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 185 137 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "35c47590-f23a-5f87-96a9-2e707f85f391"))
+    (pin
+      "2"
+      (uuid "80fb300c-01d7-546f-906c-dc79e1bec12f"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "C6")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 185 217 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "717f9e7b-b27c-5c61-ab51-dd3adf5e3389")
+    (property
+      "Reference"
+      "C7"
+      (at 188 215.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "1u"
+      (at 188 218 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "Capacitor_THT:C_Rect_L18.0mm_W8.0mm_P15.00mm_FKS3_FKP3"
+      (at 185 217 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 185 217 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 185 217 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "3d45b080-617d-57fd-b041-938fe056d71b"))
+    (pin
+      "2"
+      (uuid "d10d7747-642a-5d48-a5ff-bdf5e4827ea5"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "C7")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C_Polarized")
+    (at 307 135 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "f6436619-13ab-5741-aa5b-0913a186aeb9")
+    (property
+      "Reference"
+      "C8"
+      (at 310 133.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "470u"
+      (at 310 136 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
+      (at 307 135 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 307 135 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 307 135 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "cd821434-e98e-504e-b4bf-269024f6642f"))
+    (pin
+      "2"
+      (uuid "41a43a4b-e2b9-5e8d-9b21-171eab5be204"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "C8")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 322 135 180)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "f25e1308-69d5-56e5-a639-a89e9b755d84")
+    (property
+      "Reference"
+      "C9"
+      (at 325 133.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "1u"
+      (at 325 136 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "Capacitor_THT:C_Rect_L18.0mm_W8.0mm_P15.00mm_FKS3_FKP3"
+      (at 322 135 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 322 135 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 322 135 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "7b090ab5-9ca4-588f-8f95-f257016de6ed"))
+    (pin
+      "2"
+      (uuid "eaba7053-e796-577a-9504-1a129f5974c2"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "C9")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 307 215 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "b704bbdc-508d-51b0-81e4-d87a5bd280d1")
+    (property
+      "Reference"
+      "C10"
+      (at 310 213.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "1u"
+      (at 310 216 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "Capacitor_THT:C_Rect_L18.0mm_W8.0mm_P15.00mm_FKS3_FKP3"
+      (at 307 215 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 307 215 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 307 215 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "18e07a86-bb2b-55cb-a025-9018e5b08574"))
+    (pin
+      "2"
+      (uuid "e19c7ca5-b84e-5724-9892-83b6cdf29b36"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "C10")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C_Polarized")
+    (at 322 215 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "6de0582d-1905-5286-8c74-98bec2e1a248")
+    (property
+      "Reference"
+      "C11"
+      (at 325 213.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "470u"
+      (at 325 216 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
+      (at 322 215 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 322 215 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 322 215 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "dee639cf-34fd-51b0-af9d-faaafd5880af"))
+    (pin
+      "2"
+      (uuid "65beaf5d-0404-5bca-acf4-ca38b9ce9d5b"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "C11")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:LED")
+    (at 100 58 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "446ddb22-e9fe-5feb-acba-ee7523791077")
+    (property
+      "Reference"
+      "D1"
+      (at 107 56.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "LED"
+      (at 107 58.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "LED_THT:LED_D5.0mm_Horizontal_O1.27mm_Z3.0mm"
+      (at 100 58 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 100 58 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 100 58 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "a88eea59-9cda-5dc8-8192-11d5cfc60b80"))
+    (pin
+      "2"
+      (uuid "a9763e26-c641-5386-b60d-c567a43266a7"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "D1")
+          (unit 1)))))
+  (symbol
+    (lib_id "12AU7-Amplifier:SJ-3523N")
+    (at 35 145 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "bb5e8fa2-bdf9-59e1-94ff-eec1f8c92cc7")
+    (property
+      "Reference"
+      "J1"
+      (at 35 135 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "SJ1-3523N"
+      (at 35 137.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "12AU7-Amplifier:Headphone_Jack_3.5mm_SJ1-3523N"
+      (at 35 145 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      "https://www.cuidevices.com/product/resource/sj1-352xn.pdf"
+      (at 35 145 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 35 145 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "2474576b-4251-5a87-a154-fc889dee05e1"))
+    (pin
+      "2"
+      (uuid "63cc8487-89ee-51bf-ba0d-585a48fe1f6b"))
+    (pin
+      "3"
+      (uuid "c55fdc82-84f1-5e4b-b889-0ed29f89b845"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "J1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Connector:Barrel_Jack_Switch")
+    (at 25 35 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "ac8bf8c3-4066-57ea-9e11-192fca73417f")
+    (property
+      "Reference"
+      "J2"
+      (at 19 27 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "Barrel_Jack"
+      (at 19 29 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "12AU7-Amplifier:BarrelJack_Horizontal"
+      (at 25 35 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 25 35 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 25 35 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "35733041-71ea-5d72-93dd-eac886d847d6"))
+    (pin
+      "2"
+      (uuid "fa2853f2-d571-5e13-bdf2-0ccd1c3a7147"))
+    (pin
+      "3"
+      (uuid "9a72b739-0293-5a17-a127-5c269064f605"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "J2")
+          (unit 1)))))
+  (symbol
+    (lib_id "12AU7-Amplifier:SJ-3523N")
+    (at 385 150 180)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "1987f6c9-6110-59ed-a5d0-72c4fa5bda9f")
+    (property
+      "Reference"
+      "J3"
+      (at 393 140 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property
+      "Value"
+      "SJ1-3523N"
+      (at 393 142.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property
+      "Footprint"
+      "12AU7-Amplifier:Headphone_Jack_3.5mm_SJ1-3523N"
+      (at 385 150 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      "https://www.cuidevices.com/product/resource/sj1-352xn.pdf"
+      (at 385 150 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 385 150 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "99198d6c-92dc-58a4-adc6-f0d3c78f972d"))
+    (pin
+      "2"
+      (uuid "0ef958c3-6cf3-5179-9170-be17a563a02c"))
+    (pin
+      "3"
+      (uuid "a290fcbe-0a18-5a5a-b963-bebb7b6edbec"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "J3")
+          (unit 1)))))
+  (symbol
+    (lib_id "Transistor_FET:IRF540N")
+    (at 240 100 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "2be541d5-34c5-5783-bb54-981c4f9156ca")
+    (property
+      "Reference"
+      "Q1"
+      (at 247 98 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property
+      "Value"
+      "IRF510"
+      (at 247 100.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property
+      "Footprint"
+      "Package_TO_SOT_THT:TO-220-3_Vertical"
+      (at 240 100 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      "http://www.irf.com/product-info/datasheets/data/irf540n.pdf"
+      (at 240 100 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 240 100 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "df2e9df3-22e7-5c46-b585-1a66ad270d97"))
+    (pin
+      "2"
+      (uuid "9d85a636-3aa2-51b8-9f2e-2140016905b7"))
+    (pin
+      "3"
+      (uuid "6852d6f9-7272-58b8-b630-ba48a53302ae"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "Q1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Transistor_FET:IRF540N")
+    (at 240 180 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "b331505b-007a-5440-8f1e-32ea554d4329")
+    (property
+      "Reference"
+      "Q2"
+      (at 247 178 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property
+      "Value"
+      "IRF510"
+      (at 247 180.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property
+      "Footprint"
+      "Package_TO_SOT_THT:TO-220-3_Vertical"
+      (at 240 180 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      "http://www.irf.com/product-info/datasheets/data/irf540n.pdf"
+      (at 240 180 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 240 180 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "c330dabc-3e27-5b12-980f-197a46e109f0"))
+    (pin
+      "2"
+      (uuid "6f2e14a4-c680-5766-82e5-4b6415c13621"))
+    (pin
+      "3"
+      (uuid "cbc35936-847b-5177-a08f-03b1acc64568"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "Q2")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 143 116 180)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "b1a7e249-0ca6-5ce2-9371-155d99197c1c")
+    (property
+      "Reference"
+      "R1"
+      (at 146 114.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "100k"
+      (at 146 117 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+      (at 143 116 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 143 116 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 143 116 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "21dd2868-c354-5a86-a891-0b0610572969"))
+    (pin
+      "2"
+      (uuid "b2ba29b2-62cb-5141-849b-95430d449e46"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "R1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 143 196 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "60eab305-fcb1-533a-8a2a-51f109e57b84")
+    (property
+      "Reference"
+      "R2"
+      (at 146 194.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "100k"
+      (at 146 197 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+      (at 143 196 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 143 196 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 143 196 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "b8786d4a-3904-56b3-a014-eb0900e939e1"))
+    (pin
+      "2"
+      (uuid "ad0bebfe-3089-542c-b075-addffecdc23e"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "R2")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 160 137 180)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "bb36191d-4ce8-5aa6-8206-1a3a8107c326")
+    (property
+      "Reference"
+      "R3"
+      (at 163 135.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "150"
+      (at 163 138 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+      (at 160 137 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 160 137 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 160 137 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "327951a9-e824-57e5-9b79-10d28bb2a134"))
+    (pin
+      "2"
+      (uuid "1cf97dbd-6087-5436-bf83-2cd304830733"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "R3")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 160 217 180)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "1bef36ca-62b1-5a08-9bbe-257460b07795")
+    (property
+      "Reference"
+      "R4"
+      (at 163 215.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "150"
+      (at 163 218 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+      (at 160 217 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 160 217 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 160 217 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "9459de89-ce52-5a98-ab51-947f03071702"))
+    (pin
+      "2"
+      (uuid "648df901-629d-5252-aaa4-ba0493d6c03e"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "R4")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 100 45 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "fab2e0a9-3736-5d99-b301-8f1d2973fa30")
+    (property
+      "Reference"
+      "R5"
+      (at 103 43.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "470"
+      (at 103 46 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+      (at 100 45 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 100 45 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 100 45 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "89b2e06c-985f-58e6-88a0-15bf2ee200a3"))
+    (pin
+      "2"
+      (uuid "10b9a579-f181-5146-aa46-06c603b4d923"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "R5")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 288 114 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "23cb3780-7ac4-5df9-8d27-26e70029259a")
+    (property
+      "Reference"
+      "R6"
+      (at 291 112.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "10"
+      (at 291 115 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+      (at 288 114 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 288 114 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 288 114 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "bf98bae4-00c9-5bc4-9784-864d8d777e09"))
+    (pin
+      "2"
+      (uuid "b156ef2f-a5a0-5089-af43-f72328dec18f"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "R6")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 288 194 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "79b81e30-7eba-58f8-afe5-6b8f99be4501")
+    (property
+      "Reference"
+      "R7"
+      (at 291 192.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "10"
+      (at 291 195 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+      (at 288 194 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 288 194 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 288 194 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "7c5acce4-f69f-5a20-9e63-30746937ecf6"))
+    (pin
+      "2"
+      (uuid "d13e5658-248f-5623-ac58-1091a1d95c31"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "R7")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 343 149 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "1789a879-b5cb-5090-972c-7f9bd53a8121")
+    (property
+      "Reference"
+      "R8"
+      (at 346 147.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "1k"
+      (at 346 150 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+      (at 343 149 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 343 149 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 343 149 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "c9d9c71c-013c-5aed-96aa-d1f05408fb13"))
+    (pin
+      "2"
+      (uuid "e5428e3b-bde4-5bec-b116-643e2c93ca17"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "R8")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 343 229 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "d19f6136-b23e-5c8c-b4f0-c2e71857b0bb")
+    (property
+      "Reference"
+      "R9"
+      (at 346 227.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "1k"
+      (at 346 230 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+      (at 343 229 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 343 229 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 343 229 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "15ea3c95-327a-5d30-ac9e-c76f0f1126ee"))
+    (pin
+      "2"
+      (uuid "b9ece98e-7abb-5eb7-97c1-79e4d1554e33"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "R9")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R_Potentiometer_Dual")
+    (at 75 145 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "7f8460bc-7b56-5871-b3c4-b5328a2a72c4")
+    (property
+      "Reference"
+      "RV1"
+      (at 90 137.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "100k"
+      (at 90 140 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "12AU7-Amplifier:Alps_100KAX2"
+      (at 75 145 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 75 145 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 75 145 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "c6e83363-0df7-5f38-b8b5-10f538e4a8bd"))
+    (pin
+      "2"
+      (uuid "83ac047a-6b3b-5c59-a0de-4e9e4a6e06ac"))
+    (pin
+      "3"
+      (uuid "91864e1a-cc49-50df-9b3a-5309ce825dc5"))
+    (pin
+      "4"
+      (uuid "3362240e-2f01-5a38-919c-76a46c9cc887"))
+    (pin
+      "5"
+      (uuid "50a7b991-9459-5429-b9d7-01ea39682adb"))
+    (pin
+      "6"
+      (uuid "28334f6d-b1ea-5f4c-a9ef-f0b942650b2b"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "RV1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R_Potentiometer")
+    (at 205 100 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "4e7abfea-eb7a-585e-9ae8-4e3a09c19161")
+    (property
+      "Reference"
+      "RV2"
+      (at 199 98 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "10k"
+      (at 199 100.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "12AU7-Amplifier:CT6EP103"
+      (at 205 100 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 205 100 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 205 100 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "b8d61643-0f6e-5be1-b2ec-00ba0b0319db"))
+    (pin
+      "2"
+      (uuid "340d02ba-8466-5b2c-91f6-650f7acb432f"))
+    (pin
+      "3"
+      (uuid "e0a43ba3-9650-556e-a6e1-2df163dc4bc0"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "RV2")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R_Potentiometer")
+    (at 205 180 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "ec8766a6-56fc-58fc-86bc-969153cc4c3b")
+    (property
+      "Reference"
+      "RV3"
+      (at 199 178 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "10k"
+      (at 199 180.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "12AU7-Amplifier:CT6EP103"
+      (at 205 180 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 205 180 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 205 180 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "b7e7adad-b56e-5e4e-9a3e-f65ba3922861"))
+    (pin
+      "2"
+      (uuid "d66ca825-b712-55f6-8d1e-1e9abf32db17"))
+    (pin
+      "3"
+      (uuid "57d7cc5b-dabe-52a5-ab01-62339b55694d"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "RV3")
+          (unit 1)))))
+  (symbol
+    (lib_id "Switch:SW_SPDT")
+    (at 55 35 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "b17108e5-e2f0-5075-ab57-4277946cfcd4")
+    (property
+      "Reference"
+      "SW1"
+      (at 55 27.8 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "100SP1T2B4M7QE"
+      (at 55 43.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "12AU7-Amplifier:100SP1T2B4M7QE"
+      (at 55 35 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 55 35 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 55 35 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "ccdcd6e7-5e02-56b1-93c4-d3197611ba6a"))
+    (pin
+      "2"
+      (uuid "69ad6282-a040-569a-95f2-5b46493fcef8"))
+    (pin
+      "3"
+      (uuid "8af6e61b-bf64-530a-b7df-3317f50abc3c"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "SW1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 30 170 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "e0e5051c-25a5-5c2c-8ce9-02c96b9ec903")
+    (property
+      "Reference"
+      "TP1"
+      (at 33 168.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "TestPoint"
+      (at 33 171 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "TestPoint:TestPoint_THTPad_2.0x2.0mm_Drill1.0mm"
+      (at 30 170 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 30 170 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 30 170 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "de2e6517-3561-598d-b809-4111858135ec"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "TP1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 90 32.46 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "24d56199-88f5-5f2c-a1a7-80e45ce2d919")
+    (property
+      "Reference"
+      "TP2"
+      (at 93 30.96 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "TestPoint"
+      (at 93 33.46 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+      (at 90 32.46 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 90 32.46 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 90 32.46 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "19343c25-d15c-5dfd-95da-a0a7dc699718"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "TP2")
+          (unit 1)))))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 400 157.62 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "61f3f685-48d7-53bc-b7d2-6b34932afb47")
+    (property
+      "Reference"
+      "TP3"
+      (at 403 156.12 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "TestPoint"
+      (at 403 158.62 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "TestPoint:TestPoint_THTPad_2.0x2.0mm_Drill1.0mm"
+      (at 400 157.62 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 400 157.62 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 400 157.62 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "2a08dd4e-acfc-545f-b506-3cf6d1c7bada"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "TP3")
+          (unit 1)))))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 120 55 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "78698282-e4a5-5381-bc35-ffe6bf97472c")
+    (property
+      "Reference"
+      "TP4"
+      (at 123 53.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "TestPoint"
+      (at 123 56 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "TestPoint:TestPoint_THTPad_2.0x2.0mm_Drill1.0mm"
+      (at 120 55 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 120 55 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 120 55 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "448e4d14-aef1-5ee6-8eeb-0d42cf523511"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "TP4")
+          (unit 1)))))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 252 105.08 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "19d55a5c-1f0a-5e4f-a7ad-4bc1744a4c1d")
+    (property
+      "Reference"
+      "TP5"
+      (at 255 103.58 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "TestPoint"
+      (at 255 106.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+      (at 252 105.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 252 105.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 252 105.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "b808332c-3764-5512-b638-4ec71fe0aefe"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "TP5")
+          (unit 1)))))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 252 185.08 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "d57d44a5-aae5-5ac5-9eb8-fdf38b9d6b80")
+    (property
+      "Reference"
+      "TP6"
+      (at 255 183.58 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "TestPoint"
+      (at 255 186.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Footprint"
+      "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+      (at 252 185.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      ""
+      (at 252 185.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 252 185.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "b8c99d03-25e7-5884-a47c-e691a16d3ffe"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "TP6")
+          (unit 1)))))
+  (symbol
+    (lib_id "Valve:ECC81")
+    (at 160 100 0)
+    (unit 2)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "cb63e74e-6e7e-5056-9f17-3daa9421fb70")
+    (property
+      "Reference"
+      "U1"
+      (at 142 90 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property
+      "Value"
+      "12AU7"
+      (at 142 92.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property
+      "Footprint"
+      "Valve:Valve_Noval_P"
+      (at 160 100 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      "http://www.r-type.org/pdfs/ecc81.pdf"
+      (at 160 100 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 160 100 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "99ce5bb7-78af-52de-bb9f-41c472c1f4f8"))
+    (pin
+      "2"
+      (uuid "9530d88c-9b3d-5fa7-9300-5132c8d3afa6"))
+    (pin
+      "3"
+      (uuid "a4fa853a-3dae-5392-ba19-bac593f8f5f7"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "U1")
+          (unit 2)))))
+  (symbol
+    (lib_id "Valve:ECC81")
+    (at 160 180 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "502c3573-52d7-54d2-98e0-cf67fb767e38")
+    (property
+      "Reference"
+      "U1"
+      (at 142 170 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property
+      "Value"
+      "12AU7"
+      (at 142 172.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property
+      "Footprint"
+      "Valve:Valve_Noval_P"
+      (at 160 180 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      "http://www.r-type.org/pdfs/ecc81.pdf"
+      (at 160 180 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 160 180 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "6"
+      (uuid "5eff6b1d-ea47-5066-a073-84f602c441f1"))
+    (pin
+      "7"
+      (uuid "41488e6f-2114-5406-99d5-881987d46739"))
+    (pin
+      "8"
+      (uuid "1f49ebe8-ab64-556d-83df-9617a1e87a2f"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "U1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Valve:ECC81")
+    (at 45 235 0)
+    (unit 3)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "701fc38a-c821-5455-bfc9-78ff0f52ce1f")
+    (property
+      "Reference"
+      "U1"
+      (at 57 231 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property
+      "Value"
+      "12AU7"
+      (at 57 233.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property
+      "Footprint"
+      "Valve:Valve_Noval_P"
+      (at 45 235 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      "http://www.r-type.org/pdfs/ecc81.pdf"
+      (at 45 235 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 45 235 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "4"
+      (uuid "ba72ebf9-1791-5753-8ba2-940e2f7afc8c"))
+    (pin
+      "5"
+      (uuid "d7739eff-d16e-5847-ba07-bec3db0f565d"))
+    (pin
+      "9"
+      (uuid "5ed18bbc-28c2-5887-b22e-b931e4cd0248"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "U1")
+          (unit 3)))))
+  (symbol
+    (lib_id "Regulator_Linear:LM317_TO-220")
+    (at 270 105.08 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "94f9aa78-ce33-5b8a-b476-7e5fdf6dfb84")
+    (property
+      "Reference"
+      "U2"
+      (at 265 96.58 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property
+      "Value"
+      "LM317_TO-220"
+      (at 265 98.58 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property
+      "Footprint"
+      "Package_TO_SOT_THT:TO-220-3_Vertical"
+      (at 270 105.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      "http://www.ti.com/lit/ds/symlink/lm317.pdf"
+      (at 270 105.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 270 105.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "7a263937-d7d4-5228-9a46-5f7218666d9e"))
+    (pin
+      "2"
+      (uuid "ad5a1c9b-6f68-559e-b3c6-de744a48d8e8"))
+    (pin
+      "3"
+      (uuid "636f2e82-fca9-50e9-9a48-5ce97bf23845"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "U2")
+          (unit 1)))))
+  (symbol
+    (lib_id "Regulator_Linear:LM317_TO-220")
+    (at 270 185.08 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "7c0206d1-3469-5c36-a296-da62c485e655")
+    (property
+      "Reference"
+      "U3"
+      (at 265 176.58 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property
+      "Value"
+      "LM317_TO-220"
+      (at 265 178.58 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property
+      "Footprint"
+      "Package_TO_SOT_THT:TO-220-3_Vertical"
+      (at 270 185.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Datasheet"
+      "http://www.ti.com/lit/ds/symlink/lm317.pdf"
+      (at 270 185.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Description"
+      ""
+      (at 270 185.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin
+      "1"
+      (uuid "1159a722-6748-522a-a84a-e6a88244a6c9"))
+    (pin
+      "2"
+      (uuid "e289c05e-2d9e-5c33-a323-4ff4f439f5aa"))
+    (pin
+      "3"
+      (uuid "fed253e8-75a0-58b7-b9ac-0c0b49d4eaef"))
+    (instances
+      (project
+        "009__ryanshappell_12AU7-Amplifier"
+        (path
+          "/ae3b029f-dcb3-4fd0-a8c1-985c031434f8"
+          (reference "U3")
+          (unit 1)))))
+  (sheet_instances
+    (path
+      /
+      (page "1")))
+  (embedded_fonts no))

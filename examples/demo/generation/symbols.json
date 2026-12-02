@@ -1,0 +1,34 @@
+{
+  "R1": {
+    "file": "symbols/R1.kicad_sym",
+    "library_id": "Benchmark:Resistor",
+    "value": "1k",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R2": {
+    "file": "symbols/R2.kicad_sym",
+    "library_id": "Benchmark:Resistor",
+    "value": "2k",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  }
+}

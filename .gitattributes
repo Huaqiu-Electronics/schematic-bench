@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.kicad_sch -text
+*.kicad_sym -text
+*.png binary

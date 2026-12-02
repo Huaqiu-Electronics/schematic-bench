@@ -1,0 +1,456 @@
+{
+  "schema_version": 1,
+  "dataset": "bshada/open-schematics",
+  "groups": {
+    "generation": [
+      "glm-5.4",
+      "gpt-6.2-sol",
+      "kimi-k3.1-pro"
+    ],
+    "reconstruction": [
+      "ds-4.1-1126",
+      "gpt-6-sol-1124",
+      "kimi-3.1-1124"
+    ]
+  },
+  "cases": [
+    {
+      "id": "009",
+      "case": "009__ryanshappell_12AU7-Amplifier",
+      "source_repo": "ryanshappell/12AU7-Amplifier",
+      "source_url": "https://github.com/ryanshappell/12AU7-Amplifier",
+      "row": 8,
+      "upstream_schematic_sha256": "0ccf107b613177c81dd429dd7c3c39fc7df54ac9a66ea083d159db6a656d8534",
+      "upstream_image_sha256": "9b6bc110a5dadcdb232cbf3cab756791bdf20b67ec905961e3e4a26717961f9f",
+      "archive_image_sha256": "dc19c74156fb5e8f579ca72a820c5dcc595c555959f381df47a9c7fa213bc624",
+      "archive_schematic_sha256": "3eb7a39144e5be64fc18706a24eb8f473f650c18efac8e103b9d01f5c333e268",
+      "candidate_sha256": {
+        "generation/glm-5.4/009__ryanshappell_12AU7-Amplifier.kicad_sch": "7eefaff9962de5a3ba188dc1e7566a4f315ec0fc8048142333556e3dfc963e65",
+        "generation/gpt-6.2-sol/009__ryanshappell_12AU7-Amplifier.kicad_sch": "71edcc542e49b291b8e2a81814e873758eae754d1b7422eb3f6ff8feb141d60e",
+        "generation/kimi-k3.1-pro/009__ryanshappell_12AU7-Amplifier.kicad_sch": "e316d505886d78f67d806f480ddb528d4257fead42fe1e1e552235b83186c318",
+        "reconstruction/ds-4.1-1126/009__ryanshappell_12AU7-Amplifier.kicad_sch": "eb0a7142ee7e7849921ea0ea3716a7f59ad4c144eafa9f7aa4b2c0470c0bef01",
+        "reconstruction/gpt-6-sol-1124/009__ryanshappell_12AU7-Amplifier.kicad_sch": "7ba797602125bbfb73c265b7c822340b22fe46c1612be1ca4e2dbbd420587ff0",
+        "reconstruction/kimi-3.1-1124/009__ryanshappell_12AU7-Amplifier.kicad_sch": "6d42bc22add1fd3e09fceb9eafa05dbb5ff465dedc86affc73c32375738b0aac"
+      },
+      "preparation": {
+        "preserve_units": true
+      }
+    },
+    {
+      "id": "011",
+      "case": "011__techy-robot_JoyKey",
+      "source_repo": "techy-robot/JoyKey",
+      "source_url": "https://github.com/techy-robot/JoyKey",
+      "row": 10,
+      "upstream_schematic_sha256": "20ca867cbac7b4b251d61d4fdb791dd26169c6f6d6184e1e6b0068b92b0d5c5f",
+      "upstream_image_sha256": "e2fa7e996eb7355738d997d88df22c454ee75a6958bb03af60ef80d53c760722",
+      "archive_image_sha256": "e2fa7e996eb7355738d997d88df22c454ee75a6958bb03af60ef80d53c760722",
+      "archive_schematic_sha256": "bcab3f9a72b8ebfa84a32f9bf6be399ec5198f2ff4e9b9f063728444ce917383",
+      "candidate_sha256": {
+        "generation/glm-5.4/011__techy-robot_JoyKey.kicad_sch": "3f763801b95570c16c178f5e855719e4a6995a019277394bb43fe99b2c9e2b08",
+        "generation/gpt-6.2-sol/011__techy-robot_JoyKey.kicad_sch": "e0304dcd6d1f5d0ebe4f990c8708018f5801cff5b1250a1d7efcb9e2c6e5de4e",
+        "generation/kimi-k3.1-pro/011__techy-robot_JoyKey.kicad_sch": "c695b1b74706e2cc014a8e736c82208058089519b896e974b4887d38aabece26",
+        "reconstruction/ds-4.1-1126/011__techy-robot_JoyKey.kicad_sch": "570c2008f80a5c301c4835293f4ee8687a847ea5f6977d14d05615b5f25583f0",
+        "reconstruction/gpt-6-sol-1124/011__techy-robot_JoyKey.kicad_sch": "14f806bbb2aeca9eac304b9c5c8121fda21ea4b5d0eadd074d72cf7fec442ceb",
+        "reconstruction/kimi-3.1-1124/011__techy-robot_JoyKey.kicad_sch": "08809a3786ba4666bb0a2dcdd662105366709eb0a7ee06248c467c24afacb24a"
+      }
+    },
+    {
+      "id": "012",
+      "case": "012__amoose136_TT_motor_board",
+      "source_repo": "amoose136/TT_motor_board",
+      "source_url": "https://github.com/amoose136/TT_motor_board",
+      "row": 11,
+      "upstream_schematic_sha256": "caf412b42fe7b4dcb2e07e7f9ae4b1065c04b9e4c46412bca13e113fe2b4f983",
+      "upstream_image_sha256": "9cc4998b84f36acabb3f2afec310146907b5e1ec1887d06390176eec1a16caf0",
+      "archive_image_sha256": "9cc4998b84f36acabb3f2afec310146907b5e1ec1887d06390176eec1a16caf0",
+      "archive_schematic_sha256": "7992adb8b6cda652e6e73812bebdf08799421e6f6f99745e5274aa35404221f8",
+      "candidate_sha256": {
+        "generation/glm-5.4/012__amoose136_TT_motor_board.kicad_sch": "b863f202f86ca8dec0d2356a23c57cf061769bf8acfc99ab1838b0a2bfad30f5",
+        "generation/gpt-6.2-sol/012__amoose136_TT_motor_board.kicad_sch": "18511068baaaec54876d8e4314bcdce3ed2549e858ea48a62639dbbb82523689",
+        "generation/kimi-k3.1-pro/012__amoose136_TT_motor_board.kicad_sch": "f428524fd6bdda419d0a009afa9f987a35b496b97dff9787154bd7e96cf25f05",
+        "reconstruction/ds-4.1-1126/012__amoose136_TT_motor_board.kicad_sch": "587a3356118ba01c9f7eac9ca3a4cca8064ef0eb27987e90b4638ea2fce7d370",
+        "reconstruction/gpt-6-sol-1124/012__amoose136_TT_motor_board.kicad_sch": "41011a1536adc8cf2cf7a3c088c51bd30e9881cd3174f8e30b01e2ec7bd482f7",
+        "reconstruction/kimi-3.1-1124/012__amoose136_TT_motor_board.kicad_sch": "1a7408c5c96f4a3f67a5f998b318a85d1209ccd8f7375f34dab02b98b2478e64"
+      }
+    },
+    {
+      "id": "013",
+      "case": "013__AntarktisZ11_boes",
+      "source_repo": "AntarktisZ11/boes",
+      "source_url": "https://github.com/AntarktisZ11/boes",
+      "row": 12,
+      "upstream_schematic_sha256": "95280010109bc269bb35fcf3c6de1c0f0a6c2c76b64d447f05f164e6e21e9874",
+      "upstream_image_sha256": "74b4888c33bebd0b057fffc2efd1739d397b89ed9ff940f3c0367d353a486402",
+      "archive_image_sha256": "5b637c528d4068f275b2acd63019cfe18548b902a692b297ec6b894098029b3a",
+      "archive_schematic_sha256": "61a7fa3a4a1ffbc76c5e78f28dbea7b180a8157dacb7be07697f1332b72baf3e",
+      "candidate_sha256": {
+        "generation/glm-5.4/013__AntarktisZ11_boes.kicad_sch": "95f77591f368f9c5f28a206ccca37bdc949e24cb87bdfee929d6615f5af48c9d",
+        "generation/gpt-6.2-sol/013__AntarktisZ11_boes.kicad_sch": "03b3dcce842ea45eea25ed8b5aa3a586b3562d960ba8714e99d2780990207303",
+        "generation/kimi-k3.1-pro/013__AntarktisZ11_boes.kicad_sch": "f937d4787bfa5e3c6b0385ccc52ae61338324e2da3113ace50b723e11040c0a0",
+        "reconstruction/ds-4.1-1126/013__AntarktisZ11_boes.kicad_sch": "218a0b3eebd9d8fc3dad0bd54696a81ed7fed7ed8785020a1da5f8d52f9ad8f7",
+        "reconstruction/gpt-6-sol-1124/013__AntarktisZ11_boes.kicad_sch": "32568f98f83a870bc23379e21732113076cf75bcf9dfcc89545d363665e82b2e",
+        "reconstruction/kimi-3.1-1124/013__AntarktisZ11_boes.kicad_sch": "6934bdef1c914edc423e295456b206fe83321840947acc66d27151ba77198e97"
+      }
+    },
+    {
+      "id": "016",
+      "case": "016__Ahmed-H300_Carcotech",
+      "source_repo": "Ahmed-H300/Carcotech",
+      "source_url": "https://github.com/Ahmed-H300/Carcotech",
+      "row": 15,
+      "upstream_schematic_sha256": "c0e968f1199682be296c5a9629e5f0ded5323dee2337086c611057dddabee2a3",
+      "upstream_image_sha256": "ea89ec168015db74d4db38b047942d401ad3a31bdd675443c227d1354eb02bdd",
+      "archive_image_sha256": "d2968bd2744bc29754d5b36f15d82d16b47d3dde525a828f2f0af1facd5d9686",
+      "archive_schematic_sha256": "40eaf0332f453855a69d497f541bdc8a43d24ee6a8dbe4e3c5da4e1eaa23f716",
+      "candidate_sha256": {
+        "generation/glm-5.4/016__Ahmed-H300_Carcotech.kicad_sch": "4c276b6df2a7ec6f078f6d52776d1488e73482095f09d45c4995cc356876f0a8",
+        "generation/gpt-6.2-sol/016__Ahmed-H300_Carcotech.kicad_sch": "13c888623b56e2b22cf3dfbfe5475421ed9ad3a885535e9d71c3ca25cde9ca2c",
+        "generation/kimi-k3.1-pro/016__Ahmed-H300_Carcotech.kicad_sch": "6e95eb64c13eb0b2d3f26f63738594459b868a9dee0c27a91e3f07e98f3bf5a3",
+        "reconstruction/ds-4.1-1126/016__Ahmed-H300_Carcotech.kicad_sch": "26eca73213400cbfbf14da80079eee8056cec0b645a40c107d72d7d51f1010a3",
+        "reconstruction/gpt-6-sol-1124/016__Ahmed-H300_Carcotech.kicad_sch": "668776d5ec76d8ea1c609bf9e8a2e8253202b64e8d51368cd6ae3bcd361e58e9",
+        "reconstruction/kimi-3.1-1124/016__Ahmed-H300_Carcotech.kicad_sch": "edd9ca58fbe49526869a253f2813dd73896aad5a16eec0113195d9c3d503f441"
+      },
+      "preparation": {
+        "omit_uuid": [
+          "0808b03f-5830-43c5-a5b2-c0f8bbd28ad1"
+        ],
+        "pin_numbers": [
+          {
+            "library_id": "temp:neopixel_array",
+            "by_name": {
+              "VCC": "1",
+              "In": "2",
+              "GND": "3"
+            },
+            "by_uuid": {
+              "672e840b-202f-441d-b011-4cf7e259e0d0": "2",
+              "b9841095-56ec-49a3-86fd-1dd8a1eb6859": "1",
+              "de9f9a9b-8513-482c-8f19-a610cc8a2c95": "3"
+            }
+          },
+          {
+            "library_id": "temp:TCRT5000_module_array",
+            "by_name": {
+              "VCC": "1",
+              "GND": "2",
+              "OUT1": "3",
+              "OUT2": "4",
+              "OUT3": "5",
+              "OUT4": "6",
+              "OUT5": "7"
+            },
+            "by_uuid": {
+              "0863de13-bbcf-4487-8235-27d6b3784fa2": "7",
+              "0863de13-bbcf-4487-8235-27d6b3784fa3": "2",
+              "0863de13-bbcf-4487-8235-27d6b3784fa4": "5",
+              "0863de13-bbcf-4487-8235-27d6b3784fa5": "3",
+              "0863de13-bbcf-4487-8235-27d6b3784fa6": "4",
+              "0863de13-bbcf-4487-8235-27d6b3784fa7": "6",
+              "0863de13-bbcf-4487-8235-27d6b3784fa8": "1",
+              "cb74acce-7cc9-48b7-be4f-207077b5fd24": "5",
+              "cb74acce-7cc9-48b7-be4f-207077b5fd25": "1",
+              "cb74acce-7cc9-48b7-be4f-207077b5fd26": "7",
+              "cb74acce-7cc9-48b7-be4f-207077b5fd27": "4",
+              "cb74acce-7cc9-48b7-be4f-207077b5fd28": "6",
+              "cb74acce-7cc9-48b7-be4f-207077b5fd29": "2",
+              "cb74acce-7cc9-48b7-be4f-207077b5fd2a": "3",
+              "154af81f-a551-4c79-9167-3b0a9cc16257": "2",
+              "154af81f-a551-4c79-9167-3b0a9cc16258": "5",
+              "154af81f-a551-4c79-9167-3b0a9cc16259": "3",
+              "154af81f-a551-4c79-9167-3b0a9cc1625a": "6",
+              "154af81f-a551-4c79-9167-3b0a9cc1625b": "1",
+              "154af81f-a551-4c79-9167-3b0a9cc1625c": "7",
+              "154af81f-a551-4c79-9167-3b0a9cc1625d": "4"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "018",
+      "case": "018__jhihyulin_RP2040-Gamepad",
+      "source_repo": "jhihyulin/RP2040-Gamepad",
+      "source_url": "https://github.com/jhihyulin/RP2040-Gamepad",
+      "row": 17,
+      "upstream_schematic_sha256": "572225df47f57317fc21794e231e1f412480723d7f063e74ee826d146095d9b0",
+      "upstream_image_sha256": "42cc0c1b3a5c54a6bca9a37e92ce782b200504374b208861e7dd854c6fcdc520",
+      "archive_image_sha256": "598bff4a55d56b4913fbaa838d09af3c174e841b58f69b94ed34a66925e3897b",
+      "archive_schematic_sha256": "71570613766b241b5c1fef493a97b57e318745b106e5d960be4ddc9e1c0baa5f",
+      "candidate_sha256": {
+        "generation/glm-5.4/018__jhihyulin_RP2040-Gamepad.kicad_sch": "88f0b0bb23a232703785e2ffc4a235636ec8f7d304891414a67ddbe8da366514",
+        "generation/gpt-6.2-sol/018__jhihyulin_RP2040-Gamepad.kicad_sch": "c437887bbd7c2c96f8f58a3f28b9d9a4a503d9dc890b18703098d3d6c25793e3",
+        "generation/kimi-k3.1-pro/018__jhihyulin_RP2040-Gamepad.kicad_sch": "7eca0aed7f12b4edd6130595cab9bf4f32d27f5c246f4ecd33159d58538e122b",
+        "reconstruction/ds-4.1-1126/018__jhihyulin_RP2040-Gamepad.kicad_sch": "7e0a829e6fa254661c093b6499696bb4988cd4f8e096d8a43e8cae16d98ee7ac",
+        "reconstruction/gpt-6-sol-1124/018__jhihyulin_RP2040-Gamepad.kicad_sch": "cc9a974544a16a4488c7fcbb10c721e7c97c74055a245db1a416eebc8ff0b71a",
+        "reconstruction/kimi-3.1-1124/018__jhihyulin_RP2040-Gamepad.kicad_sch": "cf572567f1d8ce8b86b88b5411184e7b938e8f92cb79a45557fe821a1ad86279"
+      }
+    },
+    {
+      "id": "019",
+      "case": "019__plants-tech_PhloraGCC",
+      "source_repo": "plants-tech/PhloraGCC",
+      "source_url": "https://github.com/plants-tech/PhloraGCC",
+      "row": 18,
+      "upstream_schematic_sha256": "21caa28f88eb647305d5b93fb00fcaec718ba351212d244b165eabdea7ae5f27",
+      "upstream_image_sha256": "68a9b1c70694d04fd8fcf0a1740438524b149d9e6885d9d0ff008b549bd67bfd",
+      "archive_image_sha256": "214727c7b30bf53e5df1a180853e314ad99c919f555f1a5415e4169caf0c0e64",
+      "archive_schematic_sha256": "7c5c8ed18554072c8804b25768591cc8b25b8d486eb4662ddac188930007a954",
+      "candidate_sha256": {
+        "generation/glm-5.4/019__plants-tech_PhloraGCC.kicad_sch": "76af4a921fcdfa885482537af76f1def3ab04f7cb6fe721c7ace475a7d9d6bff",
+        "generation/gpt-6.2-sol/019__plants-tech_PhloraGCC.kicad_sch": "3c64e6e6be4bd17494989fbc285375fe7eaa1d4efaee0c3105c4d1e7e32d4063",
+        "generation/kimi-k3.1-pro/019__plants-tech_PhloraGCC.kicad_sch": "d75e9f255af3768f89ce31bc3070aab18b2b22f89ae91c010dc40206f2757801",
+        "reconstruction/ds-4.1-1126/019__plants-tech_PhloraGCC.kicad_sch": "5229aabf5b4211f35106f0a23b194bdcab7efd4edd362a5e9f0271785b4723e7",
+        "reconstruction/gpt-6-sol-1124/019__plants-tech_PhloraGCC.kicad_sch": "f46ace3930f4a08b8939f30baef4e1a4db71b999b4fc3ca0e2b399f45128b3ba",
+        "reconstruction/kimi-3.1-1124/019__plants-tech_PhloraGCC.kicad_sch": "0f5853845d8473b2e72ee5cd11a227ae4099d6fd5a34452645487c2d49a3fa44"
+      },
+      "preparation": {
+        "references": {
+          "68030afc-be46-4d8e-b518-29c628676ece": "R26",
+          "8f9d9be7-77c0-4e54-83a3-1e59a5a97a41": "#PWR028",
+          "94bc5aa7-80b5-40cf-9dd8-1cae22969744": "R23",
+          "d4647782-fccb-4bac-98c0-a4dd635c4455": "#PWR026",
+          "e0d9eb57-e696-4b57-8b54-0c361f9cd55d": "#PWR027"
+        }
+      }
+    },
+    {
+      "id": "033",
+      "case": "033__Farex-GH_Open-Genbu-GC",
+      "source_repo": "Farex-GH/Open-Genbu-GC",
+      "source_url": "https://github.com/Farex-GH/Open-Genbu-GC",
+      "row": 33,
+      "upstream_schematic_sha256": "4d100ee62adf8503030a3c7cc2aa5702b666d7c43112a229787f5adb80d3b360",
+      "upstream_image_sha256": "47d7724a0b85e0cebe2cc836d31b4cff0d2ea06a573c0adf2eda933a88c07119",
+      "archive_image_sha256": "f51f12296772ba4ad6a448fb0fb4e2fcd3915a9d1f08e25ddb91dedfe1365ce2",
+      "archive_schematic_sha256": "c14933fc310a9800f1d535755d582296ad50e4d51cdb725d4ccafabf3670298c",
+      "candidate_sha256": {
+        "generation/glm-5.4/033__Farex-GH_Open-Genbu-GC.kicad_sch": "65b067fab9e0a561c65f7521c039e10cd217efe9eb857ed8d5a782808ba1f66f",
+        "generation/gpt-6.2-sol/033__Farex-GH_Open-Genbu-GC.kicad_sch": "870d080b7abeaccfbd784122786d0047f1a70ec6c3a7a04be78ca320be081eb1",
+        "generation/kimi-k3.1-pro/033__Farex-GH_Open-Genbu-GC.kicad_sch": "88639a2c522dbe77fb100992fc622639b21c7229df07c1251e3925fd27dd45db",
+        "reconstruction/ds-4.1-1126/033__Farex-GH_Open-Genbu-GC.kicad_sch": "6d248c8bac9650dcc2d6b2e079f2f33ad2eb21f7a64d8ca29f11accd94ef2779",
+        "reconstruction/gpt-6-sol-1124/033__Farex-GH_Open-Genbu-GC.kicad_sch": "03e56f358131b5198cea65a5d92dd341fb682108de6b8f4a028d020282428cf3",
+        "reconstruction/kimi-3.1-1124/033__Farex-GH_Open-Genbu-GC.kicad_sch": "079c5410f8f7d8bd3e4154f8c4f91593522a9d13e009c21dee998c1f38c18f37"
+      }
+    },
+    {
+      "id": "035",
+      "case": "035__NodokaQwQ_Nixie-C",
+      "source_repo": "NodokaQwQ/Nixie-C",
+      "source_url": "https://github.com/NodokaQwQ/Nixie-C",
+      "row": 35,
+      "upstream_schematic_sha256": "3b4751bf8948e9a5468875b6c063fa15f19c3e3fb0fba4f6870e4ea3bdc9c065",
+      "upstream_image_sha256": "5f45f3d01e8cc6f1abfaf035e212400255e0554e470be27fd750fb35c8a45316",
+      "archive_image_sha256": "fa0c4215e3bb4911a1a604f6cc6f34558d2d57909e1636b0aaef0d009d46d07d",
+      "archive_schematic_sha256": "cb50c08982f08687f94372110965493352d08fa0bf24c354b905be88394ab292",
+      "candidate_sha256": {
+        "generation/glm-5.4/035__NodokaQwQ_Nixie-C.kicad_sch": "282e250c3878b40b909e8c4772e76be03ec82a359a2f03528f4f17ede89f8e45",
+        "generation/gpt-6.2-sol/035__NodokaQwQ_Nixie-C.kicad_sch": "6d2b0d1dfc099e5eed2ae6151e641297256f813aec3be6774c64467ce5fac213",
+        "generation/kimi-k3.1-pro/035__NodokaQwQ_Nixie-C.kicad_sch": "32f8309c15b109ba2c8aff155831ed505abf2b3860836d71b0fd300546ba15fc",
+        "reconstruction/ds-4.1-1126/035__NodokaQwQ_Nixie-C.kicad_sch": "43a25d58928aab72bace7a390086055300a6fd25e1f79993b6a057136042b808",
+        "reconstruction/gpt-6-sol-1124/035__NodokaQwQ_Nixie-C.kicad_sch": "74e7f362d094410a96bed17febc106b7a91cca1ccef3c23208414a7e3c58e3c1",
+        "reconstruction/kimi-3.1-1124/035__NodokaQwQ_Nixie-C.kicad_sch": "70e7e415435d59cf185e0ff7fc35c9ecbb4b19582b84c96ea633e74090f215b1"
+      }
+    },
+    {
+      "id": "042",
+      "case": "042__NikodemBartnik_Pico-Watering-System",
+      "source_repo": "NikodemBartnik/Pico-Watering-System",
+      "source_url": "https://github.com/NikodemBartnik/Pico-Watering-System",
+      "row": 42,
+      "upstream_schematic_sha256": "8d87ab81d9291bfcffbee803fe4f5694360d971a8f8f0243d70b5358f01187dc",
+      "upstream_image_sha256": "ad741bc7cb9406f760b26259afd39adf143721af53efc0f70e6808706a1d9db2",
+      "archive_image_sha256": "ce49654e853da79083e1c495ad61fab4483338ebf5d4bc2ba5ff6467c62925ed",
+      "archive_schematic_sha256": "5cd88d524b5841224859699358583296cd531e4017b914c0e4b1f0e6fcabf2d0",
+      "candidate_sha256": {
+        "generation/glm-5.4/042__NikodemBartnik_Pico-Watering-System.kicad_sch": "d0a6469ea14f8d2f4e2cb698eb145d875beb070d17062ae0edd2fd078d6c60b1",
+        "generation/gpt-6.2-sol/042__NikodemBartnik_Pico-Watering-System.kicad_sch": "f00a6c0324c2857074a4cb7be53c8293d39bc0699831473ed3bede1f401094b3",
+        "generation/kimi-k3.1-pro/042__NikodemBartnik_Pico-Watering-System.kicad_sch": "b0c843a8965e318ef7733f845623f8640b0efb633b94e0d33c97d05edad30c07",
+        "reconstruction/ds-4.1-1126/042__NikodemBartnik_Pico-Watering-System.kicad_sch": "91886dd726cda215b6466ee143852508f1b900a245fa09513203fa146ef238fe",
+        "reconstruction/gpt-6-sol-1124/042__NikodemBartnik_Pico-Watering-System.kicad_sch": "1e92f1fea3a0e973dc9b08aa0e49574a01c365cd8ea6786da7bda999d3b7ec23",
+        "reconstruction/kimi-3.1-1124/042__NikodemBartnik_Pico-Watering-System.kicad_sch": "d196d30be41a05671b2fdce34df06cedd111bd8d4f97069f2aa58fa754b607ba"
+      }
+    },
+    {
+      "id": "046",
+      "case": "046__jeffqchen_DC2VGA",
+      "source_repo": "jeffqchen/DC2VGA",
+      "source_url": "https://github.com/jeffqchen/DC2VGA",
+      "row": 47,
+      "upstream_schematic_sha256": "1db76584b040ad5fefc49884dd951c3939a775ac953f805a39ce4cf417276726",
+      "upstream_image_sha256": "f1205ca3c4b22a90cf20dc7c881938fde3d13ad28ba71f7f406b9169f186046f",
+      "archive_image_sha256": "d961e577aca4e96a781a7cb69cf9bd787c3ef46d1d2edfa0f5f1fbf5870fca41",
+      "archive_schematic_sha256": "df87adf941d98b08ccc75deaee17a701b7fea7d78dfeba8dbd752acdcc75da46",
+      "candidate_sha256": {
+        "generation/glm-5.4/046__jeffqchen_DC2VGA.kicad_sch": "98e72a11a0c44b22f84db78c235aa774d5b6ec4725f70640d09815fa0c2e0d86",
+        "generation/gpt-6.2-sol/046__jeffqchen_DC2VGA.kicad_sch": "021f00043876e8bc7c13355471ef02362b659a6cea932d0623aac41a864ebd68",
+        "generation/kimi-k3.1-pro/046__jeffqchen_DC2VGA.kicad_sch": "fe0284d736052995ea4d9cf1800e2c34a7238cd70ae392dba916dcb7f27801d9",
+        "reconstruction/ds-4.1-1126/046__jeffqchen_DC2VGA.kicad_sch": "20d9131d1e9b5a96eaf10c709982b452b6cf083401ea73ff66f73d8a0ce64afd",
+        "reconstruction/gpt-6-sol-1124/046__jeffqchen_DC2VGA.kicad_sch": "6e937de9af7dd6308104fff0043bb3c22826a4fb299294ce207367eff1c3f604",
+        "reconstruction/kimi-3.1-1124/046__jeffqchen_DC2VGA.kicad_sch": "2f1717085182dbe1050115b2fc5a6d0271adc0f676d396e26e5d1188fc312bf1"
+      }
+    },
+    {
+      "id": "064",
+      "case": "064__crnicholson_StratoSoar-MK3",
+      "source_repo": "crnicholson/StratoSoar-MK3",
+      "source_url": "https://github.com/crnicholson/StratoSoar-MK3",
+      "row": 66,
+      "upstream_schematic_sha256": "b208f1cec6c1dcbe125a76f0653aac9283739a0634f875c3b7ae5886dddc839d",
+      "upstream_image_sha256": "67dc7a0826ae9a76474d77a9d9ad2ac7025d1d5b37024ddcd9592b5efe3c7a90",
+      "archive_image_sha256": "edea1e041ca097c17488fd5dccfef16f4643d97bc8e0eef54b12fdf8c442916f",
+      "archive_schematic_sha256": "380395ee855da4b107a6c97b1a0096a133940d07dca0bdf81b3205213a41115c",
+      "candidate_sha256": {
+        "generation/glm-5.4/064__crnicholson_StratoSoar-MK3.kicad_sch": "73ccc177cf6e978bf3cd4a4dcf38880210cefb385efa2e8e152af5ba41e62399",
+        "generation/gpt-6.2-sol/064__crnicholson_StratoSoar-MK3.kicad_sch": "71735a5c8daab6b4c4dffeb321542facc0081de90829e8b4dc47ba5356010b37",
+        "generation/kimi-k3.1-pro/064__crnicholson_StratoSoar-MK3.kicad_sch": "59cc9db72cdecaf332f3a8efa34bd26b4bdca5c6f069ee4a08d007719e7082ad",
+        "reconstruction/ds-4.1-1126/064__crnicholson_StratoSoar-MK3.kicad_sch": "32c25e580f6e094cbf920a0209370a62438e3df256bc795416b34e50eb2f4fef",
+        "reconstruction/gpt-6-sol-1124/064__crnicholson_StratoSoar-MK3.kicad_sch": "fd2180dddea8bd579e0c5022abc6c70bf537cb3e664176d77c343291b22430a0",
+        "reconstruction/kimi-3.1-1124/064__crnicholson_StratoSoar-MK3.kicad_sch": "57fcca69342ea017ea854f3166f3b19ab3510830ff39b506fe9ad69f0b1b27a1"
+      }
+    },
+    {
+      "id": "070",
+      "case": "070__brbcza_balanced-receiver",
+      "source_repo": "brbcza/balanced-receiver",
+      "source_url": "https://github.com/brbcza/balanced-receiver",
+      "row": 72,
+      "upstream_schematic_sha256": "4d644b2418b953dd04fd84ac2b49ab6c8b360cb463b965ab586f8a4f556cd2ad",
+      "upstream_image_sha256": "9c72931669c4f03ec49f351bd0f353f5931ce32609da36e2b0b0f2b3062cd408",
+      "archive_image_sha256": "c4714f6699e720ec85e0a1add630f305dfdba806420c1c8c0ba622289467c980",
+      "archive_schematic_sha256": "1ce678b08be54f704847a6613fcfd9d21585d254b9d5c497cbd966864f104708",
+      "candidate_sha256": {
+        "generation/glm-5.4/070__brbcza_balanced-receiver.kicad_sch": "bce886559afd3195301e09b3c06da762f3ccb99b7b518c89c919fcebcd66bef7",
+        "generation/gpt-6.2-sol/070__brbcza_balanced-receiver.kicad_sch": "1419828baeddc68c3dd01cab5b970a64182d475d85c9334f9d3940ebec35124c",
+        "generation/kimi-k3.1-pro/070__brbcza_balanced-receiver.kicad_sch": "e7faad1782c5082d1fc133b801bff2f919211f5197f68dd459e3f18cda0425d7",
+        "reconstruction/ds-4.1-1126/070__brbcza_balanced-receiver.kicad_sch": "6a24d28776f609e88b5f5751bb29e2a9c27bac3168cb4469e745c469c31b93c1",
+        "reconstruction/gpt-6-sol-1124/070__brbcza_balanced-receiver.kicad_sch": "01df5bf0d8eabc48572f1b6b7a9413a0bdb2bdfd75b18e40b42998538d9f15f6",
+        "reconstruction/kimi-3.1-1124/070__brbcza_balanced-receiver.kicad_sch": "6bb6878994887d91bb18367df155be2d32a2b1ca623a20db0b98695d081a4ebf"
+      },
+      "preparation": {
+        "omit_uuid": [
+          "886f9ab9-1877-43b2-97df-4d6d6963e9b9",
+          "a2301bca-fb76-48bf-8387-0002b51351ca",
+          "d1b32a66-c979-4735-b7fe-0707cf4b15b3"
+        ]
+      }
+    },
+    {
+      "id": "073",
+      "case": "073__leeviekd_ESP32-audio-visualizer",
+      "source_repo": "leeviekd/ESP32-audio-visualizer",
+      "source_url": "https://github.com/leeviekd/ESP32-audio-visualizer",
+      "row": 75,
+      "upstream_schematic_sha256": "7745763ce84a60765a653a6958ee01e568249c2e7018948120ca2152748806c4",
+      "upstream_image_sha256": "c98f058dbac3aa924864bb6e319d0ece99ecd329edaa1135036035dd5dd4ce09",
+      "archive_image_sha256": "bb607c870dfb6e62077117ebded80a8f64df9b013291ebdcae67eaee83e195c4",
+      "archive_schematic_sha256": "b3982fc9ff12b47fb812c678b12a64929927e9a91f568b7b3ad10fb5043725d7",
+      "candidate_sha256": {
+        "generation/glm-5.4/073__leeviekd_ESP32-audio-visualizer.kicad_sch": "dc03341ad9ac0030aa965d0e048c15aaf7e0e082aa17e8ab076ed8ec7fbc6a52",
+        "generation/gpt-6.2-sol/073__leeviekd_ESP32-audio-visualizer.kicad_sch": "d9f06eee4c3b0641faad43aad8be24a1183990d8ab608684d53c94dc59cda359",
+        "generation/kimi-k3.1-pro/073__leeviekd_ESP32-audio-visualizer.kicad_sch": "51c3a7bfe053f314d4a75a95eb4c8e48ab51e9f1c73cfa40d4c8120a9c1e6c2e",
+        "reconstruction/ds-4.1-1126/073__leeviekd_ESP32-audio-visualizer.kicad_sch": "9d1e0f613650cf3532447e6816446052bcb4684e053f76b8d1bf350f50311399",
+        "reconstruction/gpt-6-sol-1124/073__leeviekd_ESP32-audio-visualizer.kicad_sch": "11940c06a292941091ff97d4ffe28479f2fa6ce9bf4a50dea216b531332d7ac2",
+        "reconstruction/kimi-3.1-1124/073__leeviekd_ESP32-audio-visualizer.kicad_sch": "a223a14393e87a449de1f940ed44568b57cab8e0821f4a13a3209edc24413a69"
+      }
+    },
+    {
+      "id": "076",
+      "case": "076__matt-robbins_watermon",
+      "source_repo": "matt-robbins/watermon",
+      "source_url": "https://github.com/matt-robbins/watermon",
+      "row": 78,
+      "upstream_schematic_sha256": "3deb301afbdbeabc8f7d495aedca1b131c0843c75d3279bcaa143dc9029e85b2",
+      "upstream_image_sha256": "90e39c4299e2466c2a9c6604a2e934bf59c10f752af9dea2aa6a2d8cc0d79b9c",
+      "archive_image_sha256": "90e39c4299e2466c2a9c6604a2e934bf59c10f752af9dea2aa6a2d8cc0d79b9c",
+      "archive_schematic_sha256": "fd9cff9e8d2282e06790a56602590f482344b90361fbb5a09b2f1bf4d741db17",
+      "candidate_sha256": {
+        "generation/glm-5.4/076__matt-robbins_watermon.kicad_sch": "8fd32c3896b4b385b1d87fca81b02f58daf94594a0dddaa252c3f97e7226f106",
+        "generation/gpt-6.2-sol/076__matt-robbins_watermon.kicad_sch": "ac3af049f62056adbd7b14d522269b52625b021a59fc81f7857d4ddefe094350",
+        "generation/kimi-k3.1-pro/076__matt-robbins_watermon.kicad_sch": "b1687f33862cece7754a1e169ec4bd4e2838ebdfc18fec6e55697eb9e0fa2976",
+        "reconstruction/ds-4.1-1126/076__matt-robbins_watermon.kicad_sch": "443b479b82c7ec50f0f0a173ffe7194b504d497eb9e97083e8c15dd44c83edef",
+        "reconstruction/gpt-6-sol-1124/076__matt-robbins_watermon.kicad_sch": "20dd1b6ff77ace3bffe2b9245ce0b286e40fb7063d49d959aefc8dcb096917d5",
+        "reconstruction/kimi-3.1-1124/076__matt-robbins_watermon.kicad_sch": "bfac3ac1b682eb8232c59444cf577b58f745314e9af5e43918a1cf0e2479137f"
+      }
+    },
+    {
+      "id": "081",
+      "case": "081__oscimp_amaranth_twstft",
+      "source_repo": "oscimp/amaranth_twstft",
+      "source_url": "https://github.com/oscimp/amaranth_twstft",
+      "row": 83,
+      "upstream_schematic_sha256": "276074c7895da96999328d9a68a890ef1eda3af3ec25c74280dfb66f375363c1",
+      "upstream_image_sha256": "c61ad1576721fc3029c9ef4ec3408b534634a5b23b86fa67988a2b0bea83f367",
+      "archive_image_sha256": "655aa590cc5181f09a58e8ec962be60586575f463cff13eae027f2c479b7582c",
+      "archive_schematic_sha256": "6906cac0cb5873e6c33c9c71b77b7f7742b349657b9d629625772949d6318bfe",
+      "candidate_sha256": {
+        "generation/glm-5.4/081__oscimp_amaranth_twstft.kicad_sch": "9390c6743e103678f13be26659ca71273002e56ff3f0a56b03273019955afab1",
+        "generation/gpt-6.2-sol/081__oscimp_amaranth_twstft.kicad_sch": "2faf1dd541f529cd3009046f202f35f6fdd2401033caffca0c7a6da49ab8a56c",
+        "generation/kimi-k3.1-pro/081__oscimp_amaranth_twstft.kicad_sch": "e6c5e9a53ccaa6a6887b95e963787405f7f906a1b77890083761cb31cc9296b9",
+        "reconstruction/ds-4.1-1126/081__oscimp_amaranth_twstft.kicad_sch": "742f4d30a107f91adff1f70075b0a6ff09f809ac3ea0c8c89007e83cefb7154d",
+        "reconstruction/gpt-6-sol-1124/081__oscimp_amaranth_twstft.kicad_sch": "7d097c3d41e0ba55a517faf05ce64614c0cc06a2f0c34d281e37049db9013ec5",
+        "reconstruction/kimi-3.1-1124/081__oscimp_amaranth_twstft.kicad_sch": "a9c2cc5bef052b044b9bea1d3ca8a9806d4641a5232134961044ac0441094cda"
+      }
+    },
+    {
+      "id": "089",
+      "case": "089__Zorahmella_Cantaloupe",
+      "source_repo": "Zorahmella/Cantaloupe",
+      "source_url": "https://github.com/Zorahmella/Cantaloupe",
+      "row": 92,
+      "upstream_schematic_sha256": "7930749fa0d5cf0f0eec07611db1e22405fc489704fe7a81606f16e015b02280",
+      "upstream_image_sha256": "be90c351b1e32a7f4025e282aa317ac23b43705d2986cdeb9b5bcf1e3ccedfc6",
+      "archive_image_sha256": "e402d3e4ae680f4471876b8d231081566274002b711cdab169aaad8d76e4163c",
+      "archive_schematic_sha256": "7de799ded3d647957bcf84d4a44b82127030514fe11ba211d0deea44be35d09a",
+      "candidate_sha256": {
+        "generation/glm-5.4/089__Zorahmella_Cantaloupe.kicad_sch": "9fbfced632e111b4f641eea6fa96188a1c6c8ff8315a620470b8d7393f33b195",
+        "generation/gpt-6.2-sol/089__Zorahmella_Cantaloupe.kicad_sch": "c6e35c150db2fe8200209c9fe6d514fb7e0be0e68cf6e95664c207741e4280cc",
+        "generation/kimi-k3.1-pro/089__Zorahmella_Cantaloupe.kicad_sch": "5237192b1cff59f66492700866bde9240fb200cc0daf4c7d7d208804bebd5ff0",
+        "reconstruction/ds-4.1-1126/089__Zorahmella_Cantaloupe.kicad_sch": "1c5ea8d2c009d8137bc562d55fdc0f7dda6c0ee07550c31b6256f89c9e531c13",
+        "reconstruction/gpt-6-sol-1124/089__Zorahmella_Cantaloupe.kicad_sch": "bbc908421843aa7fbfca129dfaa162b856ed5ef5aa6318f514dbb40f71936de8",
+        "reconstruction/kimi-3.1-1124/089__Zorahmella_Cantaloupe.kicad_sch": "24754614f669f953a1f7314fe9a44ef7fe4b317a77d7bcd279e8b4d20712cf05"
+      }
+    },
+    {
+      "id": "090",
+      "case": "090__evyd13_plain60-flex-edition",
+      "source_repo": "evyd13/plain60-flex-edition",
+      "source_url": "https://github.com/evyd13/plain60-flex-edition",
+      "row": 93,
+      "upstream_schematic_sha256": "54a8ec915693bf099383f4e65a274af2abe4d929093a7c5759edbaa3f45bf949",
+      "upstream_image_sha256": "7db9f13cce534c32db3c7faeed0dd6d15c104044cef67dd5e97315e8139707d7",
+      "archive_image_sha256": "070f923c98933e84e3728ed0599fcb940a4a51e6e6b1094953ab61032e01ee51",
+      "archive_schematic_sha256": "932d87860039f61bf93035f6f66e3e81e7edf290c387645d01d27ee657ed841e",
+      "candidate_sha256": {
+        "generation/glm-5.4/090__evyd13_plain60-flex-edition.kicad_sch": "02a7545e4c0ec4639618143ea7e41f8bdf8cbf373ec83833fdc513641474c5bb",
+        "generation/gpt-6.2-sol/090__evyd13_plain60-flex-edition.kicad_sch": "e614b37b2a31903c929eedb6a5793827d22e7486e1b05c736b32e56e2a3837d2",
+        "generation/kimi-k3.1-pro/090__evyd13_plain60-flex-edition.kicad_sch": "5e9fd912405e4123cd698882c942973e8dc6bac66ecc54829b92f0ac9ef727d7",
+        "reconstruction/ds-4.1-1126/090__evyd13_plain60-flex-edition.kicad_sch": "9b158661e188daee6f459719d4230104af938e0397230163a1c40582edb80476",
+        "reconstruction/gpt-6-sol-1124/090__evyd13_plain60-flex-edition.kicad_sch": "f609223a4941d804bd60fefa6096d714052038a606f94bbd8b24b80cf9a1c0f0",
+        "reconstruction/kimi-3.1-1124/090__evyd13_plain60-flex-edition.kicad_sch": "9a73dd0dd38ce04514c711e1b8234afa640a612a7ff8008c0ec33f4680e4ba3a"
+      },
+      "support_sha256": {
+        "generation/gpt-6.2-sol/matrix.kicad_sch": "020669b8d7bb2a4293c8fcf7319796cb718288c34b704583ecf6cc015dff6fd6"
+      }
+    },
+    {
+      "id": "093",
+      "case": "093__medo64_AuxFanController",
+      "source_repo": "medo64/AuxFanController",
+      "source_url": "https://github.com/medo64/AuxFanController",
+      "row": 96,
+      "upstream_schematic_sha256": "c5e82e41f2b85e05dc209985b2527edebb5d0f6965e88be5ca5297bbd56b14c9",
+      "upstream_image_sha256": "cc84f1108c97a2ba2188135f8a18f4cbce4807bb2ab84a36ddf3867102764a8b",
+      "archive_image_sha256": "3fa3fe1b8596541f279ccc8d95bc5c3a6ae0b4e2277f7db75e61a66a000a519b",
+      "archive_schematic_sha256": "34ca2f212f5074cb882e4d4113a30f3b2542c4d6c4990043db17d723c45c1f57",
+      "candidate_sha256": {
+        "generation/glm-5.4/093__medo64_AuxFanController.kicad_sch": "e2bb4cfeb1827f98fd2b61edc6bafa68c696131e9d8066b6d92a8752f88b0e58",
+        "generation/gpt-6.2-sol/093__medo64_AuxFanController.kicad_sch": "25dcbf7ebbf644d42afa24ebf62c71dc6f8404ac89cb4b9affc25de19b6d86f5",
+        "generation/kimi-k3.1-pro/093__medo64_AuxFanController.kicad_sch": "3492b1c943cc31acd76791ce1056c71ae8d4b166a9317b7aae132002d718b2b2",
+        "reconstruction/ds-4.1-1126/093__medo64_AuxFanController.kicad_sch": "69f22e033f78b29dca854f00034c9e144969e52bd80058dcfd19000f90548ca6",
+        "reconstruction/gpt-6-sol-1124/093__medo64_AuxFanController.kicad_sch": "31a8036a2e1ce474376517227d91fbfb85e6c0721c64444538c89cdd2419db4a",
+        "reconstruction/kimi-3.1-1124/093__medo64_AuxFanController.kicad_sch": "fafc188c3cf4dec29c705660c509d7a29f75033deb153fb1c8085b15b2f6f4eb"
+      }
+    }
+  ]
+}

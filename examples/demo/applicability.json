@@ -1,0 +1,16 @@
+{
+  "rubric_version": "schematic-readability-v1.0",
+  "task_id": "series-resistor-demo",
+  "criteria": {
+    "1": {"applicable": false, "reason": "The two-resistor fragment has no separate functional blocks."},
+    "2": {"applicable": false, "reason": "This passive fragment has no defined signal direction."},
+    "3": {"applicable": false, "reason": "The example is a simple series connection."},
+    "4": {"applicable": false, "reason": "The circuit has no feedback loop."},
+    "5": {"applicable": false, "reason": "Neither resistor is a peripheral part serving another device."},
+    "6": {"applicable": true, "reason": "One series connection must be represented clearly."},
+    "8": {"applicable": true, "reason": "The series connection calls for a wire between adjacent pins."},
+    "17": {"applicable": false, "reason": "There are no repeated channels or symmetric branches to compare."},
+    "18": {"applicable": true, "reason": "The task requires a readable schematic page."},
+    "19": {"applicable": true, "reason": "The two designators and resistance values must be visible."}
+  }
+}

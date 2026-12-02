@@ -1,0 +1,6851 @@
+(kicad_sch
+  (version 20251024)
+  (generator eeschema)
+  (uuid 2c59da35-c2d6-515c-891f-cf9cfd83fe9b)
+  (paper "A3")
+  (title_block
+    (title "DC2VGA")
+    (date "2026-11-26")
+    (rev "1")
+    (company "Independent electrical reconstruction")
+    (comment 1 "Reconstructed only from the supplied pin-level netlist and symbols.")
+  )
+  (lib_symbols
+    (symbol
+      "power:GND"
+      (power global)
+      (pin_names
+        (offset 0)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "#PWR01"
+        (at 0 -6.35 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Value"
+        "GND"
+        (at 0 -3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Footprint"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Datasheet"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "ki_keywords"
+        "power-flag"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol
+        "GND_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 -1.27)
+            (xy 1.27 -1.27)
+            (xy 0 -2.54)
+            (xy -1.27 -1.27)
+            (xy 0 -1.27)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol
+        "GND_1_1"
+        (pin
+          power_in
+          line
+          (at 0 0 270)
+          (length 0)
+          (hide yes)
+          (name
+            "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol
+      "power:+5V"
+      (power global)
+      (pin_names
+        (offset 0)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "#PWR03"
+        (at 0 -3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Value"
+        "+5V"
+        (at 0 3.556 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Footprint"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Datasheet"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "ki_keywords"
+        "power-flag"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol
+        "+5V_0_1"
+        (polyline
+          (pts
+            (xy -0.762 1.27)
+            (xy 0 2.54)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0.762 1.27)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 2.54)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol
+        "+5V_1_1"
+        (pin
+          power_in
+          line
+          (at 0 0 90)
+          (length 0)
+          (hide yes)
+          (name
+            "+5V"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol
+      "SMD_Cap:Cap_0603"
+      (pin_names
+        (offset 1.016)
+        (hide yes)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "C1"
+        (at 0 3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left bottom)
+        )
+      )
+      (property
+        "Value"
+        "220uF"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left bottom)
+        )
+      )
+      (property
+        "Footprint"
+        "DC2VGA:Cap_SMD_1206"
+        (at -5.08 7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left bottom)
+        )
+      )
+      (property
+        "Datasheet"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left bottom)
+        )
+      )
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol
+        "Cap_0603_0_0"
+        (rectangle
+          (start 0 -1.905)
+          (end 0.635 1.905)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (rectangle
+          (start 1.905 -1.905)
+          (end 2.54 1.905)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (pin
+          passive
+          line
+          (at -2.54 0 0)
+          (length 2.54)
+          (name
+            ""
+            (effects
+              (font
+                (size 1.016 1.016)
+              )
+            )
+          )
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.016 1.016)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name
+            ""
+            (effects
+              (font
+                (size 1.016 1.016)
+              )
+            )
+          )
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.016 1.016)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol
+      "DC2VGA:DC2VGA_Interconnect"
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "I1"
+        (at 12.7 1.27 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Value"
+        "DC2VGA_Interconnect"
+        (at 1.27 21.59 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Footprint"
+        "DC2VGA:DC_Interconnect_Vertical"
+        (at -13.97 10.16 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Datasheet"
+        ""
+        (at -13.97 10.16 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol
+        "DC2VGA_Interconnect_0_1"
+        (rectangle
+          (start -8.89 19.05)
+          (end 10.16 -19.05)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol
+        "DC2VGA_Interconnect_1_1"
+        (pin
+          bidirectional
+          line
+          (at -13.97 15.24 0)
+          (length 5)
+          (name
+            "Red_Decoupled"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at -13.97 11.43 0)
+          (length 5)
+          (name
+            "Green_Decoupled"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at -13.97 7.62 0)
+          (length 5)
+          (name
+            "Blue_Decoupled"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at -13.97 3.81 0)
+          (length 5)
+          (name
+            "VGA_HSync"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at -13.97 0 0)
+          (length 5)
+          (name
+            "VGA_VSync"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at -13.97 -3.81 0)
+          (length 5)
+          (name
+            "Audio_R"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "6"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at -13.97 -7.62 0)
+          (length 5)
+          (name
+            "Audio_L"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "7"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at -13.97 -11.43 0)
+          (length 5)
+          (name
+            "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "8"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at -13.97 -15.24 0)
+          (length 5)
+          (name
+            "+5V"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "9"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol
+      "DC2VGA:DC_Plug"
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "P1"
+        (at -13.97 1.27 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Value"
+        "DC_Plug"
+        (at -16.51 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Footprint"
+        "DC2VGA:DC_Plug"
+        (at -11.43 3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Datasheet"
+        ""
+        (at -11.43 3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol
+        "DC_Plug_0_1"
+        (polyline
+          (pts
+            (xy -11.43 -3.81)
+            (xy -11.43 8.89)
+            (xy 31.75 8.89)
+            (xy 31.75 -3.81)
+          )
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (arc
+          (start -6.35 11.43)
+          (mid -6.35 11.43)
+          (end -6.35 11.43)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (arc
+          (start -11.43 -3.81)
+          (mid 10.16 0.8824)
+          (end 31.75 -3.81)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol
+        "DC_Plug_1_1"
+        (pin
+          bidirectional
+          line
+          (at -8.89 11.43 270)
+          (length 9)
+          (name
+            "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at -6.35 -10.16 90)
+          (length 9)
+          (name
+            "Audio_R"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at -3.81 11.43 270)
+          (length 9)
+          (name
+            "Audio_L"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at -1.27 -10.16 90)
+          (length 9)
+          (name
+            "+12V"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at 1.27 11.43 270)
+          (length 9)
+          (name
+            "+5V"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at 3.81 -10.16 90)
+          (length 9)
+          (name
+            "MS_1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "6"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at 6.35 11.43 270)
+          (length 9)
+          (name
+            "MS_2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "7"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at 8.89 -10.16 90)
+          (length 9)
+          (name
+            "VSync"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "8"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at 11.43 11.43 270)
+          (length 9)
+          (name
+            "HSync"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "9"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at 13.97 -10.16 90)
+          (length 9)
+          (name
+            "CSync"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "10"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at 16.51 11.43 270)
+          (length 9)
+          (name
+            "Chroma"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "11"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at 19.05 -10.16 90)
+          (length 9)
+          (name
+            "Luma"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "12"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at 21.59 11.43 270)
+          (length 9)
+          (name
+            "CVBS"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "13"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at 24.13 -10.16 90)
+          (length 9)
+          (name
+            "Blue"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "14"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at 26.67 11.43 270)
+          (length 9)
+          (name
+            "Green"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "15"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at 29.21 -10.16 90)
+          (length 9)
+          (name
+            "Red"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "16"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol
+      "resistor:Resistor_0603"
+      (pin_numbers
+        (hide yes)
+      )
+      (pin_names
+        (offset 1.016)
+        (hide yes)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "R1"
+        (at -7.62 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left bottom)
+        )
+      )
+      (property
+        "Value"
+        "150"
+        (at -7.62 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left bottom)
+        )
+      )
+      (property
+        "Footprint"
+        "DC2VGA:R_0603_1608Metric"
+        (at -6.35 6.35 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left bottom)
+        )
+      )
+      (property
+        "Datasheet"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left bottom)
+        )
+      )
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol
+        "Resistor_0603_0_0"
+        (polyline
+          (pts
+            (xy -5.08 0)
+            (xy -4.445 1.905)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -4.445 1.905)
+            (xy -3.175 -1.905)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -3.175 -1.905)
+            (xy -1.905 1.905)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -1.905 1.905)
+            (xy -0.635 -1.905)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -0.635 -1.905)
+            (xy 0.635 1.905)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0.635 1.905)
+            (xy 1.905 -1.905)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 1.905 -1.905)
+            (xy 3.175 1.905)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 3.175 1.905)
+            (xy 4.445 -1.905)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 4.445 -1.905)
+            (xy 5.08 0)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (pin
+          passive
+          line
+          (at -10.16 0 0)
+          (length 5.08)
+          (name
+            ""
+            (effects
+              (font
+                (size 1.016 1.016)
+              )
+            )
+          )
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.016 1.016)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 10.16 0 180)
+          (length 5.08)
+          (name
+            ""
+            (effects
+              (font
+                (size 1.016 1.016)
+              )
+            )
+          )
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.016 1.016)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol
+      "DC2VGA:EG2208"
+      (pin_names
+        (offset 0)
+        (hide yes)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "SW1"
+        (at 0 8.89 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Value"
+        "EG2208"
+        (at 0 -10.16 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Footprint"
+        "DC2VGA:EG2208_DPDT_Switch"
+        (at 0 5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Datasheet"
+        ""
+        (at 0 5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "ki_keywords"
+        "switch dual-pole double-throw spdt ON-ON"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol
+        "EG2208_0_0"
+        (circle
+          (center -2.032 5.08)
+          (radius 0.508)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (circle
+          (center -2.032 -5.08)
+          (radius 0.508)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (circle
+          (center 2.032 2.54)
+          (radius 0.508)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (circle
+          (center 2.032 -7.62)
+          (radius 0.508)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol
+        "EG2208_0_1"
+        (rectangle
+          (start -2.54 8.89)
+          (end 2.54 -11.43)
+          (stroke
+            (width 0.001)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (polyline
+          (pts
+            (xy -1.524 5.334)
+            (xy 2.54 7.112)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -1.524 -4.826)
+            (xy 2.54 -3.048)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0 7.874)
+            (xy 0 6.096)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0 3.556)
+            (xy 0 4.572)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0 1.27)
+            (xy 0 2.286)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0 -1.016)
+            (xy 0 0)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0 -2.286)
+            (xy 0 -4.064)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (circle
+          (center 2.032 7.62)
+          (radius 0.508)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (circle
+          (center 2.032 -2.54)
+          (radius 0.508)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol
+        "EG2208_1_1"
+        (pin
+          passive
+          line
+          (at 5.08 7.62 180)
+          (length 2.54)
+          (name
+            "A"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -5.08 5.08 0)
+          (length 2.54)
+          (name
+            "B"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 5.08 2.54 180)
+          (length 2.54)
+          (name
+            "C"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 5.08 -2.54 180)
+          (length 2.54)
+          (name
+            "A"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at -5.08 -5.08 0)
+          (length 2.54)
+          (name
+            "B"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          passive
+          line
+          (at 5.08 -7.62 180)
+          (length 2.54)
+          (name
+            "C"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "6"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at 1.27 -16.51 90)
+          (length 5)
+          (name
+            "Shield"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "7"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin
+          bidirectional
+          line
+          (at -1.27 -16.51 90)
+          (length 5)
+          (name
+            "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number
+            "8"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol
+      "DC2VGA:MC74HC86ADTR2G"
+      (pin_names
+        (offset 0.254)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "U1"
+        (at 20.32 10.16 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.524 1.524)
+          )
+        )
+      )
+      (property
+        "Value"
+        "MC74HC86ADTR2GOSCT"
+        (at 20.32 7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.524 1.524)
+          )
+        )
+      )
+      (property
+        "Footprint"
+        "DC2VGA:MC74HC86"
+        (at 20.32 6.096 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.524 1.524)
+          )
+        )
+      )
+      (property
+        "Datasheet"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.524 1.524)
+          )
+        )
+      )
+      (property
+        "Description"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property
+        "ki_fp_filters"
+        "TSSOP14_4P50X5P10_ONS TSSOP14_4P50X5P10_ONS-M TSSOP14_4P50X5P10_ONS-L"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol
+        "MC74HC86ADTR2G_0_1"
+        (polyline
+          (pts
+            (xy 11.43 0)
+            (xy 13.97 0)
+            (xy 13.97 -2.54)
+            (xy 11.43 -2.54)
+          )
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 11.43 -7.62)
+            (xy 13.97 -7.62)
+            (xy 13.97 -10.16)
+            (xy 11.43 -10.16)
+          )
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 13.97 -1.27)
+            (xy 15.24 -1.27)
+            (xy 15.24 -5.08)
+            (xy 11.43 -5.08)
+          )
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 13.97 -8.89)
+            (xy 15.24 -8.89)
+            (xy 15.24 -12.7)
+            (xy 11.43 -12.7)
+          )
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 26.67 -3.81)
+            (xy 25.4 -3.81)
+            (xy 25.4 -7.62)
+            (xy 29.21 -7.62)
+          )
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 26.67 -11.43)
+            (xy 25.4 -11.43)
+            (xy 25.4 -15.24)
+            (xy 29.21 -15.24)
+          )
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 29.21 -2.54)
+            (xy 26.67 -2.54)
+            (xy 26.67 -5.08)
+            (xy 29.21 -5.08)
+          )
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 29.21 -10.16)
+            (xy 27.94 -10.16)
+            (xy 26.67 -10.16)
+            (xy 26.67 -12.7)
+            (xy 29.21 -12.7)
+          )
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol
+        "MC74HC86ADTR2G_1_1"
+        (rectangle
+          (start 7.62 5.08)
+          (end 33.02 -20.32)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (polyline
+          (pts
+            (xy 33.02 5.08)
+            (xy 7.62 5.08)
+          )
+          (stroke
+            (width 0.127)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (pin
+          input
+          line
+          (at 0 0 0)
+          (length 7.62)
+          (name
+            "A1"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+        )
+        (pin
+          input
+          line
+          (at 0 -2.54 0)
+          (length 7.62)
+          (name
+            "B1"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+        )
+        (pin
+          output
+          line
+          (at 0 -5.08 0)
+          (length 7.62)
+          (name
+            "Y1"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+          (number
+            "3"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+        )
+        (pin
+          input
+          line
+          (at 0 -7.62 0)
+          (length 7.62)
+          (name
+            "A2"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+          (number
+            "4"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+        )
+        (pin
+          input
+          line
+          (at 0 -10.16 0)
+          (length 7.62)
+          (name
+            "B2"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+          (number
+            "5"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+        )
+        (pin
+          output
+          line
+          (at 0 -12.7 0)
+          (length 7.62)
+          (name
+            "Y2"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+          (number
+            "6"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+        )
+        (pin
+          power_in
+          line
+          (at 0 -15.24 0)
+          (length 7.62)
+          (name
+            "GND"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+          (number
+            "7"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+        )
+        (pin
+          output
+          line
+          (at 40.64 -15.24 180)
+          (length 7.62)
+          (name
+            "Y3"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+          (number
+            "8"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+        )
+        (pin
+          input
+          line
+          (at 40.64 -12.7 180)
+          (length 7.62)
+          (name
+            "A3"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+          (number
+            "9"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+        )
+        (pin
+          input
+          line
+          (at 40.64 -10.16 180)
+          (length 7.62)
+          (name
+            "B3"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+          (number
+            "10"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+        )
+        (pin
+          output
+          line
+          (at 40.64 -7.62 180)
+          (length 7.62)
+          (name
+            "Y4"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+          (number
+            "11"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+        )
+        (pin
+          input
+          line
+          (at 40.64 -5.08 180)
+          (length 7.62)
+          (name
+            "A4"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+          (number
+            "12"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+        )
+        (pin
+          input
+          line
+          (at 40.64 -2.54 180)
+          (length 7.62)
+          (name
+            "B4"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+          (number
+            "13"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+        )
+        (pin
+          power_in
+          line
+          (at 40.64 0 180)
+          (length 7.62)
+          (name
+            "VCC"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+          (number
+            "14"
+            (effects
+              (font
+                (size 1.4986 1.4986)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+  )
+  (wire
+    (pts
+      (xy 52.16 106.35)
+      (xy 59.78 106.35)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid ef3dbc6d-6124-571b-97de-45d85959d548)
+  )
+  (global_label
+    "Audio_R"
+    (shape input)
+    (at 59.78 106.35 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid 526867e4-dffd-5ba4-a0ee-d9451787e1d2)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 59.78 106.35 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 30.57 103.81)
+      (xy 22.95 103.81)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid b14ecc34-5671-592d-ab08-e9c8903459c0)
+  )
+  (global_label
+    "Audio_L"
+    (shape input)
+    (at 22.95 103.81 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid 4cf1633a-bfb4-52c5-a951-705a1cc55679)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 22.95 103.81 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 52.16 96.19)
+      (xy 59.78 96.19)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 62afae75-328b-5004-9876-235c0ca33c9d)
+  )
+  (global_label
+    "Mode_Select_1"
+    (shape input)
+    (at 59.78 96.19 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid d70e9f99-4360-585d-9f6e-0d19a3c886cc)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 59.78 96.19 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 52.16 91.11)
+      (xy 59.78 91.11)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid e18b83bb-608c-510a-93fc-b5c3a2568318)
+  )
+  (label
+    "OG_VSync"
+    (at 59.78 91.11 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid 12de5c6a-8f4c-5e70-95fd-120435e438ec)
+  )
+  (wire
+    (pts
+      (xy 30.57 88.57)
+      (xy 22.95 88.57)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 33bc50b2-475d-5b4b-9bb7-d3694fc42f56)
+  )
+  (label
+    "OG_HSync"
+    (at 22.95 88.57 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid acfe6537-e77c-5e8b-9733-c458384b320b)
+  )
+  (wire
+    (pts
+      (xy 52.16 86.03)
+      (xy 59.78 86.03)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid c256b5c9-b3ac-5d9d-a2d1-dcbed385eaff)
+  )
+  (label
+    "OG_SD_CSync"
+    (at 59.78 86.03 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid 9944c033-c351-53f3-8631-bfba80e4a07c)
+  )
+  (wire
+    (pts
+      (xy 52.16 75.87)
+      (xy 59.78 75.87)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid edfe0034-ac3f-55be-b55a-bb4252e85c3d)
+  )
+  (global_label
+    "Blue"
+    (shape input)
+    (at 59.78 75.87 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid e4464dcc-113a-5a88-a471-cc8b0b3b22df)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 59.78 75.87 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 30.57 73.33)
+      (xy 22.95 73.33)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 7b03f051-a96e-5d5b-8f73-0cdc6575796f)
+  )
+  (global_label
+    "Green"
+    (shape input)
+    (at 22.95 73.33 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid 4b17b530-847b-579f-870e-78dd2130a354)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 22.95 73.33 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 52.16 70.79)
+      (xy 59.78 70.79)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 06c0074a-8dff-542a-a630-7eab722a5d87)
+  )
+  (global_label
+    "Red"
+    (shape input)
+    (at 59.78 70.79 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid d4425cc1-5056-5415-8df4-033b571d4e79)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 59.78 70.79 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (no_connect
+    (at 52.16 101.27)
+    (uuid 0ddf90b5-57cb-5847-9b91-9dca58bbb7b8)
+  )
+  (no_connect
+    (at 30.57 83.49)
+    (uuid 58fc6956-9a5c-554f-91ee-2058181898f1)
+  )
+  (no_connect
+    (at 52.16 80.95)
+    (uuid 1c943a32-3c44-52d5-a9ad-25859a445517)
+  )
+  (no_connect
+    (at 30.57 78.41)
+    (uuid cce555b1-c006-508b-a2f6-3fbfbe1f024b)
+  )
+  (wire
+    (pts
+      (xy 30.57 108.89)
+      (xy 22.95 108.89)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 3be99c9b-f1bb-56c7-bfe4-f8f239628829)
+  )
+  (wire
+    (pts
+      (xy 30.57 93.65)
+      (xy 22.95 93.65)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 536949ab-3ae9-50ef-89b8-f77e0edb07b7)
+  )
+  (wire
+    (pts
+      (xy 30.57 98.73)
+      (xy 22.95 98.73)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid ad2c808c-33f6-5967-925e-54d1ebb0b8b9)
+  )
+  (wire
+    (pts
+      (xy 117.46 43.18)
+      (xy 109.84 43.18)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid bc93b1df-5c2b-5ac1-bbb7-263b5cea15cc)
+  )
+  (global_label
+    "Red"
+    (shape input)
+    (at 109.84 43.18 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid e75af9a6-b531-5d6f-9acb-31f97636d101)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 109.84 43.18 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 125.08 43.18)
+      (xy 132.7 43.18)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 3d0a6c00-260f-51ce-8af0-83b30d212615)
+  )
+  (label
+    "Red_Decoupled"
+    (at 132.7 43.18 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid f433ac76-afc3-5de9-a30e-fb7096ea1ad1)
+  )
+  (wire
+    (pts
+      (xy 117.46 58.42)
+      (xy 109.84 58.42)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 75c3078e-8180-5cd3-8dee-9a46640bbaed)
+  )
+  (global_label
+    "Green"
+    (shape input)
+    (at 109.84 58.42 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid d7b3c083-9b68-5a70-852e-77f901a2b584)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 109.84 58.42 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 125.08 58.42)
+      (xy 132.7 58.42)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 2db5e5c3-a701-516c-9fc0-29b7465594d9)
+  )
+  (label
+    "Green_Decoupled"
+    (at 132.7 58.42 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid bbd48f71-b8c1-5471-9006-1f855c877ede)
+  )
+  (wire
+    (pts
+      (xy 117.46 73.66)
+      (xy 109.84 73.66)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 84980df4-7ac6-54ab-9a7e-92e1800bf3c6)
+  )
+  (global_label
+    "Blue"
+    (shape input)
+    (at 109.84 73.66 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid 0cfa3a9c-0fde-5bc4-8508-e52e4acd7736)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 109.84 73.66 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 125.08 73.66)
+      (xy 132.7 73.66)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 364099e8-2132-5b30-a04b-c9ce29ba0b05)
+  )
+  (label
+    "Blue_Decoupled"
+    (at 132.7 73.66 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid a248293e-5777-50e2-a036-f580776db2e9)
+  )
+  (wire
+    (pts
+      (xy 114.84 96)
+      (xy 107.22 96)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 4b4a7ba8-b087-572b-a0ef-5255553102fc)
+  )
+  (label
+    "OG_HSync"
+    (at 107.22 96 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid 0e2d4875-bba5-5cbb-9859-b437b73cde74)
+  )
+  (wire
+    (pts
+      (xy 114.84 140)
+      (xy 107.22 140)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 8fe8d074-3320-55e9-bd1e-7a82270c7e7d)
+  )
+  (label
+    "OG_VSync"
+    (at 107.22 140 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid 810f6389-eabd-53be-925e-401c2a4b92c4)
+  )
+  (wire
+    (pts
+      (xy 135.16 96)
+      (xy 145 96)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid f6ce6be2-8838-5a4c-adaf-94eee805a1f5)
+  )
+  (wire
+    (pts
+      (xy 135.16 112)
+      (xy 145 112)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 1fe15c6f-2a1a-565f-8438-bd9ae6043097)
+  )
+  (wire
+    (pts
+      (xy 145 96)
+      (xy 145 112)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid b61ce709-5312-589e-ad7f-66fcfb03ffe4)
+  )
+  (wire
+    (pts
+      (xy 145 104)
+      (xy 152.62 104)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 3f1386de-f7d7-5b40-8f50-898b68950f95)
+  )
+  (junction
+    (at 145 104)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 5e84ed12-3be2-59ff-8f70-8d37f7ef2133)
+  )
+  (global_label
+    "HSync"
+    (shape input)
+    (at 152.62 104 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid 6711b2b6-92da-5915-b3b3-2e1fd88a9fe5)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 152.62 104 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 135.16 140)
+      (xy 145 140)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid c7f70be2-6ad7-569c-b178-fefe65d52f28)
+  )
+  (wire
+    (pts
+      (xy 135.16 156)
+      (xy 145 156)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 22a0f741-c11d-552d-aefc-6637f464a3f3)
+  )
+  (wire
+    (pts
+      (xy 145 140)
+      (xy 145 156)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 3fe57274-c8f7-5e16-ab1e-ce8f5e7a1378)
+  )
+  (wire
+    (pts
+      (xy 145 148)
+      (xy 152.62 148)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid fb8747f4-4d62-5cec-85ac-af68c1f2d37e)
+  )
+  (junction
+    (at 145 148)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid bdd6e938-6685-5d28-bdb9-6aa5ee787850)
+  )
+  (global_label
+    "VSync"
+    (shape input)
+    (at 152.62 148 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid 599a4185-d483-5a40-a1e5-b1f91c115eff)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 152.62 148 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 105 117.46)
+      (xy 105 112)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 4a52933c-c157-5208-aca1-9c329b657003)
+  )
+  (wire
+    (pts
+      (xy 105 112)
+      (xy 114.84 112)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 65e0d8fd-83ee-5ccd-8650-5d17a5b5bb4c)
+  )
+  (label
+    "HSync_Alt"
+    (at 105 112 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid ad5ada46-71af-50aa-8724-0da7dbae978b)
+  )
+  (wire
+    (pts
+      (xy 105 157.46)
+      (xy 105 156)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 13ec531e-a4cf-5bb2-8064-838d85b28df6)
+  )
+  (wire
+    (pts
+      (xy 105 156)
+      (xy 114.84 156)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 2947930a-f2eb-5d8f-a875-cf8980d7032f)
+  )
+  (label
+    "VSync_Alt"
+    (at 105 156 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid 58738c9e-cb49-5833-a23b-ad1e721f2073)
+  )
+  (wire
+    (pts
+      (xy 180 115)
+      (xy 174.92 115)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid b1492b9f-da23-5ab7-a367-3fb20f5e909c)
+  )
+  (global_label
+    "HSync"
+    (shape input)
+    (at 174.92 115 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid 518be5ba-b8bf-5ae1-a273-8339c5f735c4)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 174.92 115 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 180 117.54)
+      (xy 174.92 117.54)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid c185ac80-627b-5c87-8d94-3d820c436517)
+  )
+  (label
+    "HSync_Alt"
+    (at 174.92 117.54 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid 0f3f7ebc-1b25-5f8d-a36a-c9cf12787c15)
+  )
+  (wire
+    (pts
+      (xy 180 120.08)
+      (xy 174.92 120.08)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 3727da7e-d81a-52d8-b8f7-3496d49b60b4)
+  )
+  (label
+    "1st_Stg_to_2nd_Stg_A"
+    (at 174.92 120.08 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid 643d80a3-1aa1-5f04-8360-c1d51e74f845)
+  )
+  (wire
+    (pts
+      (xy 180 122.62)
+      (xy 174.92 122.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid ad65b81c-8bcb-56a0-8293-86945cda09ce)
+  )
+  (global_label
+    "VSync"
+    (shape input)
+    (at 174.92 122.62 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid aeca1c71-03de-5410-8f0d-cd5d504f4ea7)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 174.92 122.62 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 180 125.16)
+      (xy 174.92 125.16)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid facd8582-92b8-500f-a44f-e006897eb889)
+  )
+  (label
+    "VSync_Alt"
+    (at 174.92 125.16 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid 949db122-28a0-556a-b2ca-a764463cf8a1)
+  )
+  (wire
+    (pts
+      (xy 180 127.7)
+      (xy 174.92 127.7)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 4c9a90a7-9a45-55a5-86a0-c2ac84afcfc8)
+  )
+  (label
+    "1st_Stg_to_2nd_Stg_B"
+    (at 174.92 127.7 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid ab2b895c-4c37-509e-9837-35adddd8623b)
+  )
+  (wire
+    (pts
+      (xy 220.64 120.08)
+      (xy 225.72 120.08)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid d7b3747b-ac85-5f90-8eb3-c4ec39ae1664)
+  )
+  (label
+    "2nd_Stg_to_3rd_Stg"
+    (at 225.72 120.08 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid 14c43e05-e617-5904-8772-09e1665d7e81)
+  )
+  (wire
+    (pts
+      (xy 220.64 122.62)
+      (xy 225.72 122.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 85f3c656-a3ae-5934-8cca-3572745ac05e)
+  )
+  (label
+    "TTL_Combined_Sync"
+    (at 225.72 122.62 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid 7b97ac3e-049b-54cd-ac68-995433fc52dc)
+  )
+  (wire
+    (pts
+      (xy 220.64 125.16)
+      (xy 225.72 125.16)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 2e3c5df3-fddc-5fef-bb98-4faa4c9c56de)
+  )
+  (label
+    "1st_Stg_to_2nd_Stg_A"
+    (at 225.72 125.16 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid be23c1f0-873c-5bda-8fee-ae736c8a73e8)
+  )
+  (wire
+    (pts
+      (xy 220.64 127.7)
+      (xy 225.72 127.7)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 4103588b-960e-5c30-a5f8-6d73296f2951)
+  )
+  (label
+    "1st_Stg_to_2nd_Stg_B"
+    (at 225.72 127.7 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid 1fec1167-4e8c-5be2-8c68-2df70e7199f8)
+  )
+  (wire
+    (pts
+      (xy 220.64 130.24)
+      (xy 225.72 130.24)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 209577c7-8d8d-54d8-b7b6-1d2b22f608b6)
+  )
+  (label
+    "2nd_Stg_to_3rd_Stg"
+    (at 225.72 130.24 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid a3e9c1fe-b332-5a81-b8aa-4948018053ed)
+  )
+  (wire
+    (pts
+      (xy 230 90)
+      (xy 230 117.54)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 151983d9-f4f1-5209-8237-b93ab3ff7c1e)
+  )
+  (wire
+    (pts
+      (xy 220.64 115)
+      (xy 230 115)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 8e16a4be-f946-5864-91d1-309118fbb527)
+  )
+  (wire
+    (pts
+      (xy 220.64 117.54)
+      (xy 230 117.54)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid db3a6535-3902-5b83-a534-6cab9288804e)
+  )
+  (junction
+    (at 230 115)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 28df4328-d3a0-5a28-85a6-1758fad3fa42)
+  )
+  (wire
+    (pts
+      (xy 265 97.46)
+      (xy 230 97.46)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid c1f62432-3b3f-5c78-99db-b4676b7cf76e)
+  )
+  (junction
+    (at 230 97.46)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid e84db075-904e-58d7-8de5-1be0be828720)
+  )
+  (wire
+    (pts
+      (xy 265 105.08)
+      (xy 265 112)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 8a6e4d46-8fc2-5f75-bdcb-5c0c8ce15a30)
+  )
+  (wire
+    (pts
+      (xy 105 125.08)
+      (xy 85 125.08)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 2a047025-d570-5606-ab91-14a7befbaa02)
+  )
+  (wire
+    (pts
+      (xy 105 165.08)
+      (xy 85 165.08)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid ec7f40c6-2f7d-5625-ac89-d14509cf60fb)
+  )
+  (wire
+    (pts
+      (xy 85 125.08)
+      (xy 85 177)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 2f9d5175-4ae3-5a00-885c-d9bfe384412a)
+  )
+  (wire
+    (pts
+      (xy 85 177)
+      (xy 85 185)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid a602344f-ce18-518e-9fa7-3d5e80e78dba)
+  )
+  (wire
+    (pts
+      (xy 180 130.24)
+      (xy 160 130.24)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 89d64c3d-abb2-564b-bdd6-c452466f9d40)
+  )
+  (wire
+    (pts
+      (xy 160 130.24)
+      (xy 160 177)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 5feb0ad2-1a66-5f12-8544-1753909cfd7b)
+  )
+  (wire
+    (pts
+      (xy 160 177)
+      (xy 85 177)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 8392d052-949a-5f4b-bdd4-98d620d7acba)
+  )
+  (junction
+    (at 85 125.08)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 203039bf-41fa-5fd8-8465-d2bce730b414)
+  )
+  (junction
+    (at 85 165.08)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 258b160b-5fc6-5659-8027-b89077d4effa)
+  )
+  (junction
+    (at 85 177)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid ce897b09-e461-53cd-b0f8-2db0ee0a7300)
+  )
+  (wire
+    (pts
+      (xy 189.84 172)
+      (xy 182.22 172)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid e529dfae-dec2-52ef-8509-b3b964659609)
+  )
+  (label
+    "OG_SD_CSync"
+    (at 182.22 172 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid dc832568-5eaf-5606-b7d8-f5e291db38cd)
+  )
+  (wire
+    (pts
+      (xy 210.16 172)
+      (xy 217.78 172)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid e64eddef-91a5-5788-bd6c-a502b6efe5ab)
+  )
+  (global_label
+    "SD_CSync"
+    (shape input)
+    (at 217.78 172 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid 412a5406-b84a-5ee7-8c6a-b60f7b81f4a9)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 217.78 172 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 189.84 184)
+      (xy 182.22 184)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid b206e6bf-63c3-51a5-91a6-dd775e493e38)
+  )
+  (label
+    "TTL_Combined_Sync"
+    (at 182.22 184 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid 4880a12a-1005-52ae-b064-02781acf7190)
+  )
+  (wire
+    (pts
+      (xy 210.16 184)
+      (xy 217.78 184)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 5e80c98e-c5f3-5d58-987f-d71da20a0f6a)
+  )
+  (global_label
+    "Combined_CSync"
+    (shape input)
+    (at 217.78 184 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid 639e2cf5-25f2-56cc-a561-9679b64257c8)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 217.78 184 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 260.08 192.38)
+      (xy 267.7 192.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid cc7745ad-cc85-510f-afde-650ab49a0856)
+  )
+  (global_label
+    "SD_CSync"
+    (shape input)
+    (at 267.7 192.38 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid 906fc50b-8f3b-5f81-83b9-3ffba0a0e034)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 267.7 192.38 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 249.92 194.92)
+      (xy 242.3 194.92)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 2308731b-8684-5850-bf00-666e195c28b9)
+  )
+  (global_label
+    "Selected_CSync"
+    (shape input)
+    (at 242.3 194.92 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid 3b0aff0c-ab32-55d4-83f7-42f18514acf7)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 242.3 194.92 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 260.08 197.46)
+      (xy 267.7 197.46)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 1cbc4fa8-3988-5840-9714-7f47e0ed6bda)
+  )
+  (global_label
+    "Combined_CSync"
+    (shape input)
+    (at 267.7 197.46 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid 2574306c-ca97-5d62-a6ac-08c2e56b4f54)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 267.7 197.46 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 249.92 205.08)
+      (xy 242.3 205.08)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 8c6f1acb-ac04-5869-b6a7-810c4e82fa8b)
+  )
+  (global_label
+    "Mode_Select_1"
+    (shape input)
+    (at 242.3 205.08 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid 1a3ecd55-77c4-5154-95ce-1e3c919e15a9)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 242.3 205.08 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 325.08 192.38)
+      (xy 332.7 192.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid f36f0159-de21-50eb-ae22-27235000fa9b)
+  )
+  (global_label
+    "Selected_CSync"
+    (shape input)
+    (at 332.7 192.38 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid 1c143d81-59ef-5da5-9014-d8611ed4d87f)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 332.7 192.38 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 314.92 194.92)
+      (xy 307.3 194.92)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 1e753e40-ff23-5975-a3f5-efdc64176e53)
+  )
+  (global_label
+    "VGA_HSync"
+    (shape input)
+    (at 307.3 194.92 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid 4d0e9b46-489a-5e50-b3a3-c2b4e53d60f3)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 307.3 194.92 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 325.08 197.46)
+      (xy 332.7 197.46)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 0475091f-b80c-53fb-9453-76620ea0d0d7)
+  )
+  (global_label
+    "HSync"
+    (shape input)
+    (at 332.7 197.46 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid 067a7f4d-59d7-5992-aa54-ca9f08b3e9a0)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 332.7 197.46 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 314.92 205.08)
+      (xy 307.3 205.08)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid d7ce602c-94c6-58af-a810-b2944548aa4d)
+  )
+  (global_label
+    "VGA_VSync"
+    (shape input)
+    (at 307.3 205.08 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid 20b5c6b0-8a1e-518f-9e52-ae7ce2aa7e2a)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 307.3 205.08 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 325.08 207.62)
+      (xy 332.7 207.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 13720d40-2f5b-52c6-b49c-ff435d79a2a8)
+  )
+  (global_label
+    "VSync"
+    (shape input)
+    (at 332.7 207.62 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid a886e592-ef2b-5b9c-9c40-e46d4e420dcd)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 332.7 207.62 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (no_connect
+    (at 260.08 202.54)
+    (uuid 1601d198-ab9d-5bd5-a44d-1523dd8fc532)
+  )
+  (no_connect
+    (at 325.08 202.54)
+    (uuid c69b4c4a-767d-5f64-8727-d16f25e45bc4)
+  )
+  (wire
+    (pts
+      (xy 260.08 207.62)
+      (xy 265.08 207.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid b4667161-c104-5ec0-9d44-b487a6531359)
+  )
+  (wire
+    (pts
+      (xy 265.08 207.62)
+      (xy 265.08 226.51)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid ef385cda-19c4-59be-abaa-9c9c81cb6049)
+  )
+  (wire
+    (pts
+      (xy 256.27 216.51)
+      (xy 256.27 226.51)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 93b384d7-317c-53fc-82aa-923ef2f38684)
+  )
+  (wire
+    (pts
+      (xy 253.73 216.51)
+      (xy 253.73 226.51)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid cb2ec040-c829-5ef4-8dab-7e861fa9f92a)
+  )
+  (wire
+    (pts
+      (xy 321.27 216.51)
+      (xy 321.27 226.51)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 636ed661-09c8-58da-9bec-7284316f4aa2)
+  )
+  (wire
+    (pts
+      (xy 318.73 216.51)
+      (xy 318.73 226.51)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid c7d4f76e-25c7-5f3a-814d-7999f1203969)
+  )
+  (wire
+    (pts
+      (xy 253.73 226.51)
+      (xy 321.27 226.51)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid d7f3e958-63be-5349-9643-819a0a834476)
+  )
+  (wire
+    (pts
+      (xy 287.5 226.51)
+      (xy 287.5 233)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid b8a1192a-277d-5529-9fe3-c0c6972b046b)
+  )
+  (junction
+    (at 256.27 226.51)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 5e12a626-6cef-5a83-aad1-55034176051b)
+  )
+  (junction
+    (at 265.08 226.51)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 9398b9c0-a34d-5b85-9a27-74669dbf68b8)
+  )
+  (junction
+    (at 287.5 226.51)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid eef2ebab-aadd-5049-a093-b6b5d646fafe)
+  )
+  (junction
+    (at 318.73 226.51)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 243c719f-f8dd-5100-97eb-0f37d690b072)
+  )
+  (wire
+    (pts
+      (xy 336.03 84.76)
+      (xy 328.41 84.76)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 82f1a845-b256-5a9b-bb66-d5f60beb9a9a)
+  )
+  (label
+    "Red_Decoupled"
+    (at 328.41 84.76 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid e8b2c8c9-5357-58ef-9962-4775c13eabd5)
+  )
+  (wire
+    (pts
+      (xy 336.03 88.57)
+      (xy 328.41 88.57)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 0ae2b719-20c9-5d32-a1bd-0f6c1b9bf1f5)
+  )
+  (label
+    "Green_Decoupled"
+    (at 328.41 88.57 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid 4fc0295a-8a22-5e0f-a28d-bff4ab3c8532)
+  )
+  (wire
+    (pts
+      (xy 336.03 92.38)
+      (xy 328.41 92.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid d3909228-f63f-5913-a22e-3f6e244f433d)
+  )
+  (label
+    "Blue_Decoupled"
+    (at 328.41 92.38 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid d5113b16-fe7f-5169-96a5-7925d97a8957)
+  )
+  (wire
+    (pts
+      (xy 336.03 96.19)
+      (xy 328.41 96.19)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid f6bea879-79f2-521a-9bd5-72720b71d7c0)
+  )
+  (global_label
+    "VGA_HSync"
+    (shape input)
+    (at 328.41 96.19 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid a00c8e3b-a32a-5dba-8e2a-35e684e4b1f2)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 328.41 96.19 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 336.03 100)
+      (xy 328.41 100)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 447402b0-6fd9-53b9-bf58-edbe0c415c69)
+  )
+  (global_label
+    "VGA_VSync"
+    (shape input)
+    (at 328.41 100 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid 662d12d4-763f-5214-9c04-db003f100a83)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 328.41 100 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 336.03 103.81)
+      (xy 328.41 103.81)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 720f0f1b-a7d3-5087-9b96-72fd9ae590c4)
+  )
+  (global_label
+    "Audio_R"
+    (shape input)
+    (at 328.41 103.81 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid dc8269d9-e669-5882-b7e9-cd7a7e18670b)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 328.41 103.81 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 336.03 107.62)
+      (xy 328.41 107.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid e3e6b18b-bd02-53f7-8f13-af54572e384f)
+  )
+  (global_label
+    "Audio_L"
+    (shape input)
+    (at 328.41 107.62 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid a211d98c-7d5b-5a52-bef4-7b80ffa6baf5)
+    (property
+      "Intersheetrefs"
+      "${INTERSHEET_REFS}"
+      (at 328.41 107.62 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 336.03 111.43)
+      (xy 323.33 111.43)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 9cea7b5e-9210-54ae-beb9-f447a535833a)
+  )
+  (wire
+    (pts
+      (xy 336.03 115.24)
+      (xy 332.22 115.24)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 0d70393a-a3ae-55e3-bb40-917615f53bdc)
+  )
+  (wire
+    (pts
+      (xy 332.22 115.24)
+      (xy 332.22 133)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid cb20cf6e-f14a-5187-82a4-00083afb2a6d)
+  )
+  (text
+    "1  DREAMCAST INPUT"
+    (at 20 55 0)
+    (effects
+      (font
+        (size 1.778 1.778)
+        bold
+      )
+      (justify left bottom)
+    )
+    (uuid 04a505b5-f530-5eec-b58f-3ac2c754592b)
+  )
+  (text
+    "2  RGB COUPLING"
+    (at 105 30 0)
+    (effects
+      (font
+        (size 1.778 1.778)
+        bold
+      )
+      (justify left bottom)
+    )
+    (uuid c12a4814-b25e-5222-a9e7-e1a3b2d57f66)
+  )
+  (text
+    "3  SYNC CONDITIONING"
+    (at 105 80 0)
+    (effects
+      (font
+        (size 1.778 1.778)
+        bold
+      )
+      (justify left bottom)
+    )
+    (uuid fe462da7-a24a-5fd4-a7fe-dfa343a7796f)
+  )
+  (text
+    "4  SYNC ROUTING & OUTPUT SELECT"
+    (at 180 155 0)
+    (effects
+      (font
+        (size 1.778 1.778)
+        bold
+      )
+      (justify left bottom)
+    )
+    (uuid 11f86237-cdd4-5d50-a02e-e331c8d12eef)
+  )
+  (text
+    "5  VGA + AUDIO OUTPUT"
+    (at 305 65 0)
+    (effects
+      (font
+        (size 1.778 1.778)
+        bold
+      )
+      (justify left bottom)
+    )
+    (uuid d77a58c7-dcc9-5f25-86a9-9915edceb10c)
+  )
+  (symbol
+    (lib_id "power:GND")
+    (at 22.95 108.89 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 6eb60643-2fc9-520a-90ba-32e7da534bba)
+    (property
+      "Reference"
+      "#PWR01"
+      (at 22.95 108.89 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "GND"
+      (at 22.95 112.7 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      ""
+      (at 22.95 108.89 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 22.95 108.89 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 22.95 108.89 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "ki_keywords"
+      "power-flag"
+      (at 22.95 108.89 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid f01ae046-e8b0-5124-987a-742da7b01c74)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "#PWR01")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "power:GND")
+    (at 22.95 93.65 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 2b1006d2-3399-59e6-ac2b-667235e44eb1)
+    (property
+      "Reference"
+      "#PWR02"
+      (at 22.95 93.65 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "GND"
+      (at 22.95 97.46 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      ""
+      (at 22.95 93.65 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 22.95 93.65 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 22.95 93.65 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "ki_keywords"
+      "power-flag"
+      (at 22.95 93.65 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid 3b14175a-6a0b-505d-8d35-4fed09ec24a6)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "#PWR02")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "power:+5V")
+    (at 22.95 98.73 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid f52fa526-65f8-550f-813b-d143ab5bc5b3)
+    (property
+      "Reference"
+      "#PWR03"
+      (at 22.95 98.73 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "+5V"
+      (at 22.95 95.174 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      ""
+      (at 22.95 98.73 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 22.95 98.73 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 22.95 98.73 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "ki_keywords"
+      "power-flag"
+      (at 22.95 98.73 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid bb7529be-f02d-56ed-8d73-e562432c13dd)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "#PWR03")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "power:+5V")
+    (at 230 90 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 0df57693-64b2-5de7-a7fc-6c50abddb2a7)
+    (property
+      "Reference"
+      "#PWR05"
+      (at 230 90 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "+5V"
+      (at 230 86.444 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      ""
+      (at 230 90 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 230 90 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 230 90 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "ki_keywords"
+      "power-flag"
+      (at 230 90 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid 8d27cf8a-770f-5e13-89b2-7c7a17e91d20)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "#PWR05")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "power:GND")
+    (at 85 185 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 5fdd217a-2c23-50c6-95c4-5c313a8b5e73)
+    (property
+      "Reference"
+      "#PWR06"
+      (at 85 185 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "GND"
+      (at 85 188.81 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      ""
+      (at 85 185 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 85 185 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 85 185 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "ki_keywords"
+      "power-flag"
+      (at 85 185 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid 415cd7bc-b0d9-5c03-a6a7-1c1545d3b335)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "#PWR06")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "power:GND")
+    (at 323.33 111.43 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 28902ad5-68a3-51ce-a67c-87a0e88fd222)
+    (property
+      "Reference"
+      "#PWR07"
+      (at 323.33 111.43 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "GND"
+      (at 323.33 115.24 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      ""
+      (at 323.33 111.43 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 323.33 111.43 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 323.33 111.43 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "ki_keywords"
+      "power-flag"
+      (at 323.33 111.43 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid cdf96c4e-1a9e-5d88-bb39-e10b7bf20fb0)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "#PWR07")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "power:GND")
+    (at 287.5 233 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid bdf5a595-7ee4-519d-9fb1-964bc15a33bf)
+    (property
+      "Reference"
+      "#PWR08"
+      (at 287.5 233 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "GND"
+      (at 287.5 236.81 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      ""
+      (at 287.5 233 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 287.5 233 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 287.5 233 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "ki_keywords"
+      "power-flag"
+      (at 287.5 233 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid f6cc429f-61f5-57d6-9e56-19c46803c877)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "#PWR08")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "power:+5V")
+    (at 332.22 133 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 9b4b9589-9846-550d-9491-8839bde9377c)
+    (property
+      "Reference"
+      "#PWR09"
+      (at 332.22 133 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "+5V"
+      (at 332.22 129.444 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      ""
+      (at 332.22 133 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 332.22 133 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 332.22 133 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "ki_keywords"
+      "power-flag"
+      (at 332.22 133 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid 3435fcb8-2e63-5482-b05d-4074a164158d)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "#PWR09")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "power:GND")
+    (at 265 112 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 0a7229a7-026d-511d-bf54-209489b7e273)
+    (property
+      "Reference"
+      "#PWR0101"
+      (at 265 112 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "GND"
+      (at 265 115.81 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      ""
+      (at 265 112 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 265 112 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 265 112 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "ki_keywords"
+      "power-flag"
+      (at 265 112 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid 5e5722f8-8c57-5dbb-8b3e-ef692c96d73b)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "#PWR0101")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "SMD_Cap:Cap_0603")
+    (at 120 43.18 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid f803f12e-e9eb-5e72-a588-f5fafe3a356f)
+    (property
+      "Reference"
+      "C1"
+      (at 120 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "220uF"
+      (at 120 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      "DC2VGA:Cap_SMD_1206"
+      (at 120 43.18 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 120 43.18 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 120 43.18 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid 7422cd9a-91ea-5302-93b5-4c9ae3cbadfd)
+    )
+    (pin
+      "2"
+      (uuid 9befd619-4b48-5757-9511-7de54b13409e)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "C1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "SMD_Cap:Cap_0603")
+    (at 120 58.42 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 02a657f1-4ba8-5418-b437-3d013018e02f)
+    (property
+      "Reference"
+      "C2"
+      (at 120 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "220uF"
+      (at 120 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      "DC2VGA:Cap_SMD_1206"
+      (at 120 58.42 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 120 58.42 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 120 58.42 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid 2bac9e57-be42-5236-935a-d8f852717ae5)
+    )
+    (pin
+      "2"
+      (uuid 59fe008d-1f3e-5c7f-8107-77f28c807f7c)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "C2")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "SMD_Cap:Cap_0603")
+    (at 120 73.66 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 8f94d97b-4b46-5e27-bfa8-4fc50b8f5a55)
+    (property
+      "Reference"
+      "C3"
+      (at 120 68.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "220uF"
+      (at 120 78.74 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      "DC2VGA:Cap_SMD_1206"
+      (at 120 73.66 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 120 73.66 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 120 73.66 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid ace91343-1de8-58e2-ac5a-cef705276752)
+    )
+    (pin
+      "2"
+      (uuid 2888997b-b9ab-56a3-9956-0790dc1d7574)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "C3")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "SMD_Cap:Cap_0603")
+    (at 265 100 270)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 6a3ffd20-e90d-5a37-a83f-aa9633e2db62)
+    (property
+      "Reference"
+      "C4"
+      (at 275 95 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "0.1uF"
+      (at 275 99 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      "DC2VGA:C_0603_1608Metric"
+      (at 265 100 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 265 100 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 265 100 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid 66fb23bb-a660-5b0f-b054-e4297118e275)
+    )
+    (pin
+      "2"
+      (uuid 87d4332d-08c2-597e-8f0f-fc10d612ee85)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "C4")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "SMD_Cap:Cap_0603")
+    (at 105 120 270)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 2378f950-662a-5951-8599-82a5a37001b3)
+    (property
+      "Reference"
+      "C5"
+      (at 113 117.5 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "1uF"
+      (at 113 121 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      "DC2VGA:C_0603_1608Metric"
+      (at 105 120 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 105 120 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 105 120 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid 37756943-f6c9-5000-a046-44ffe5e65fab)
+    )
+    (pin
+      "2"
+      (uuid 8942add4-1b96-5877-8efd-75feae65f229)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "C5")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "SMD_Cap:Cap_0603")
+    (at 105 160 270)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 6e3bbbc3-a6a6-5805-b0bc-66d62e7af2a5)
+    (property
+      "Reference"
+      "C6"
+      (at 113 159 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "1uF"
+      (at 113 162.5 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      "DC2VGA:C_0603_1608Metric"
+      (at 105 160 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 105 160 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 105 160 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid 5f132781-2806-55ea-9f75-8a5cc3bde5a9)
+    )
+    (pin
+      "2"
+      (uuid a232cc01-9e46-5459-985e-88bd9a14b48f)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "C6")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "DC2VGA:DC2VGA_Interconnect")
+    (at 350 100 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 9c5e3316-dc9d-5ca5-adb4-8eea123a609e)
+    (property
+      "Reference"
+      "I1"
+      (at 350 73 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "DC2VGA_Interconnect"
+      (at 350 77 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      "DC2VGA:DC_Interconnect_Vertical"
+      (at 350 100 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 350 100 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 350 100 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid 40efc045-ca67-58cc-a213-d6909ccc2add)
+    )
+    (pin
+      "2"
+      (uuid df1139f8-70e7-5452-b744-26a06cea9f00)
+    )
+    (pin
+      "3"
+      (uuid 9041769c-9f56-5107-be40-ab515cf18262)
+    )
+    (pin
+      "4"
+      (uuid 3279c59d-89eb-549b-9cee-19e0b5bf4493)
+    )
+    (pin
+      "5"
+      (uuid 6e3bb9ca-2b3a-5d08-b07e-c29a2d65320f)
+    )
+    (pin
+      "6"
+      (uuid 15180b12-c108-5752-94b3-9cc5e005f85e)
+    )
+    (pin
+      "7"
+      (uuid 80a28882-d7c7-5e60-975e-251477fe89dd)
+    )
+    (pin
+      "8"
+      (uuid 8e8b6f53-af69-5cde-9cec-1d7c8311e47d)
+    )
+    (pin
+      "9"
+      (uuid fd9feaf6-4768-50f3-b207-7be927f513a7)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "I1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "DC2VGA:DC_Plug")
+    (at 42 100 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 87fa7e57-6cb0-5cf7-97a9-53bb38fd1c1c)
+    (property
+      "Reference"
+      "P1"
+      (at 42 61 270)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "DC_Plug"
+      (at 42 64 270)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      "DC2VGA:DC_Plug"
+      (at 42 100 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 42 100 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 42 100 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid 77d76c6e-9bf9-57d4-8f8e-02436de53f70)
+    )
+    (pin
+      "2"
+      (uuid a5816acb-51d6-5eaf-9dce-db104a945a5b)
+    )
+    (pin
+      "3"
+      (uuid dfcb98ee-ae73-50ba-848f-e6d8d65e46ff)
+    )
+    (pin
+      "4"
+      (uuid 397e0f4c-02fe-582c-a0a8-79ade022003b)
+    )
+    (pin
+      "5"
+      (uuid 552e7138-ea68-5981-9f80-ea33ae003924)
+    )
+    (pin
+      "6"
+      (uuid 88e18f9c-d203-5703-9a22-1f013e38985b)
+    )
+    (pin
+      "7"
+      (uuid bb66f4d1-39ae-5c88-ac91-38a8a661386c)
+    )
+    (pin
+      "8"
+      (uuid 5e9090c4-227d-5ab9-9c69-fa330e7797ca)
+    )
+    (pin
+      "9"
+      (uuid 23457ca8-134f-54f4-b71b-801e4220848c)
+    )
+    (pin
+      "10"
+      (uuid c62295a8-9718-561b-bde1-b530d24ca882)
+    )
+    (pin
+      "11"
+      (uuid e0ef9996-f82a-5aa3-85f4-864e3a464ca9)
+    )
+    (pin
+      "12"
+      (uuid 6d3638e2-fc3d-55cb-85ef-8a49a7038fb6)
+    )
+    (pin
+      "13"
+      (uuid 4882eab4-65c4-5d0d-bd52-3bd7209d0117)
+    )
+    (pin
+      "14"
+      (uuid 0d09f297-9fd7-56fe-ac28-59a05005e8b2)
+    )
+    (pin
+      "15"
+      (uuid dfff67d7-26ec-5c1e-be6b-f69ebde58590)
+    )
+    (pin
+      "16"
+      (uuid 5ec061d6-e007-5642-b963-28d2ac9feaa9)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "P1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "resistor:Resistor_0603")
+    (at 125 96 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid aaf647b8-197e-5d09-82c8-2ec962db1a23)
+    (property
+      "Reference"
+      "R1"
+      (at 125 92 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "150"
+      (at 125 100 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      "DC2VGA:R_0603_1608Metric"
+      (at 125 96 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 125 96 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 125 96 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid 4efad160-3c15-5de3-86dc-fbc758fffc79)
+    )
+    (pin
+      "2"
+      (uuid 5414b4ee-324b-583a-9ad9-444ab15bf1c2)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "R1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "resistor:Resistor_0603")
+    (at 125 140 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 6927387a-595f-5846-8f56-5b55d6af66d4)
+    (property
+      "Reference"
+      "R2"
+      (at 125 136 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "150"
+      (at 125 144 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      "DC2VGA:R_0603_1608Metric"
+      (at 125 140 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 125 140 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 125 140 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid a6ce4427-6b17-573e-a24e-3c0f12153ff0)
+    )
+    (pin
+      "2"
+      (uuid 72919860-ea84-5b04-88f7-66f83fdc02aa)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "R2")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "resistor:Resistor_0603")
+    (at 125 112 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 2f6c9a66-3f12-5f06-a822-19a1bd08f3c5)
+    (property
+      "Reference"
+      "R3"
+      (at 125 108 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "10K"
+      (at 125 116 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      "DC2VGA:R_0603_1608Metric"
+      (at 125 112 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 125 112 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 125 112 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid 1e5aba1c-5b9e-5db6-bf71-157c21abb69a)
+    )
+    (pin
+      "2"
+      (uuid f9daea8f-f81d-5d13-a31b-d0ce5b50306f)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "R3")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "resistor:Resistor_0603")
+    (at 125 156 180)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 8cc01472-9553-57fa-8300-70aa94e5a943)
+    (property
+      "Reference"
+      "R4"
+      (at 125 152 180)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "10K"
+      (at 125 160 180)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      "DC2VGA:R_0603_1608Metric"
+      (at 125 156 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 125 156 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 125 156 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid ba68b319-b61d-5db9-bc8a-c966c28479db)
+    )
+    (pin
+      "2"
+      (uuid 43b723d3-80c5-577a-9937-82df913b0d67)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "R4")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "resistor:Resistor_0603")
+    (at 200 172 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 2415f74f-865e-53a3-8298-998cb81d2925)
+    (property
+      "Reference"
+      "R5"
+      (at 200 168 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "25 / 75"
+      (at 200 176 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      "DC2VGA:R_0603_1608Metric"
+      (at 200 172 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 200 172 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 200 172 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid 545eb1db-69d9-5719-b098-8f385f3affc7)
+    )
+    (pin
+      "2"
+      (uuid a97ec1d0-80dd-55a2-8af7-c73d2e245943)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "R5")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "resistor:Resistor_0603")
+    (at 200 184 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid c10521b2-7b67-5f1e-89ca-08c49435d317)
+    (property
+      "Reference"
+      "R6"
+      (at 200 180 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "680 / 1K"
+      (at 200 188 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      "DC2VGA:R_0603_1608Metric"
+      (at 200 184 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 200 184 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 200 184 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid 9e7387b4-6439-598a-b415-943f472ac6f8)
+    )
+    (pin
+      "2"
+      (uuid 96bac629-1845-51e3-83c7-d958b558e83c)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "R6")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "DC2VGA:EG2208")
+    (at 255 200 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid bb02d1dd-fae7-5ae0-af61-2db8446f7daa)
+    (property
+      "Reference"
+      "SW1"
+      (at 255 185.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "EG2208"
+      (at 255 188.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      "DC2VGA:EG2208_DPDT_Switch"
+      (at 255 200 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 255 200 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 255 200 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "ki_keywords"
+      "switch dual-pole double-throw spdt ON-ON"
+      (at 255 200 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid 1dbceeb4-279c-57a3-84d7-3f5e2fda0a20)
+    )
+    (pin
+      "2"
+      (uuid 3830a4cf-7254-5f1e-aa2c-8de4b9cc1647)
+    )
+    (pin
+      "3"
+      (uuid 1f78120d-58a2-5a3f-a49a-1c0ca6639e35)
+    )
+    (pin
+      "4"
+      (uuid 10dda167-ec9f-52f4-8710-a386852a926d)
+    )
+    (pin
+      "5"
+      (uuid 26007284-0586-5470-89b7-1430658df47b)
+    )
+    (pin
+      "6"
+      (uuid e06e242e-fe29-569a-a44f-c0aed5e13664)
+    )
+    (pin
+      "7"
+      (uuid bb42a199-d364-5458-9bb9-7cb90be2dd9e)
+    )
+    (pin
+      "8"
+      (uuid a044ae3b-a37b-5281-9c12-16137ac69f10)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "SW1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "DC2VGA:EG2208")
+    (at 320 200 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid c0ce0fc4-64c6-5a02-85c9-1276f9cf29b9)
+    (property
+      "Reference"
+      "SW2"
+      (at 320 185.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Value"
+      "EG2208"
+      (at 320 188.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      "DC2VGA:EG2208_DPDT_Switch"
+      (at 320 200 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 320 200 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 320 200 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "ki_keywords"
+      "switch dual-pole double-throw spdt ON-ON"
+      (at 320 200 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid 613d09c0-76f6-5a97-a87d-eb0ef9ab3f1e)
+    )
+    (pin
+      "2"
+      (uuid 4806dfb7-7db2-5471-ae41-1fb8f1ce1e21)
+    )
+    (pin
+      "3"
+      (uuid 5a9ac453-72e3-500e-bdd7-23e65a55c3d2)
+    )
+    (pin
+      "4"
+      (uuid b845f916-6af7-5559-8f05-0b09b6579e0a)
+    )
+    (pin
+      "5"
+      (uuid a764a569-1e9c-5723-9b6b-24b5917f77cd)
+    )
+    (pin
+      "6"
+      (uuid 560e7df9-974b-5257-aa7e-7060ecf7e662)
+    )
+    (pin
+      "7"
+      (uuid f15486b5-5b6e-562f-ac68-4decc67e9acd)
+    )
+    (pin
+      "8"
+      (uuid d9c899b1-8976-58a0-a095-d12556ee1fb9)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "SW2")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "DC2VGA:MC74HC86ADTR2G")
+    (at 180 115 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid a2d506e5-e6c4-5680-bce7-628f2874e133)
+    (property
+      "Reference"
+      "U1"
+      (at 200 103 0)
+      (effects
+        (font
+          (size 1.524 1.524)
+        )
+      )
+    )
+    (property
+      "Value"
+      "MC74HC86ADTR2GOSCT"
+      (at 200 106.5 0)
+      (effects
+        (font
+          (size 1.524 1.524)
+        )
+      )
+    )
+    (property
+      "Footprint"
+      "DC2VGA:MC74HC86"
+      (at 180 115 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Datasheet"
+      ""
+      (at 180 115 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "Description"
+      ""
+      (at 180 115 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property
+      "ki_fp_filters"
+      "TSSOP14_4P50X5P10_ONS TSSOP14_4P50X5P10_ONS-M TSSOP14_4P50X5P10_ONS-L"
+      (at 180 115 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (pin
+      "1"
+      (uuid 4fbc5350-cd43-51f8-92fa-ba0ea15b0146)
+    )
+    (pin
+      "2"
+      (uuid f51080a2-fc00-5579-8339-9221e04b6a32)
+    )
+    (pin
+      "3"
+      (uuid 9a39c9e7-4191-53e3-b731-2c3171174344)
+    )
+    (pin
+      "4"
+      (uuid e287366a-9cfa-5744-bb18-faee6e660834)
+    )
+    (pin
+      "5"
+      (uuid 58f415f8-66b0-59b5-b5f5-04eb63cb88ba)
+    )
+    (pin
+      "6"
+      (uuid 0892ef13-2a7b-5f4b-a46b-f5f24f1ef67f)
+    )
+    (pin
+      "7"
+      (uuid c324a60d-f049-5f31-bfa6-e606e0b2078f)
+    )
+    (pin
+      "8"
+      (uuid 61c96eaa-7c9c-5808-9bd3-612afceb8e33)
+    )
+    (pin
+      "9"
+      (uuid 35b90b2b-0432-5b6d-91c1-233ecbaec570)
+    )
+    (pin
+      "10"
+      (uuid 567a58a1-69bb-5160-9069-85c25b24c573)
+    )
+    (pin
+      "11"
+      (uuid 56f57de7-5664-5127-8fc7-5593a49c9c50)
+    )
+    (pin
+      "12"
+      (uuid 7d60a93e-44a4-5516-be4a-49c40832b4e0)
+    )
+    (pin
+      "13"
+      (uuid 31041e3f-b3e7-52b4-ad02-34637565dd71)
+    )
+    (pin
+      "14"
+      (uuid 9a134463-704a-5976-9bdf-8c5c935a9c38)
+    )
+    (instances
+      (project
+        "046__jeffqchen_DC2VGA"
+        (path
+          "/2c59da35-c2d6-515c-891f-cf9cfd83fe9b"
+          (reference "U1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (sheet_instances
+    (path
+      "/"
+      (page "1")
+    )
+  )
+  (embedded_fonts no)
+)

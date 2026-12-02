@@ -1,0 +1,3354 @@
+(kicad_sch
+  (version 20251024)
+  (generator "eeschema")
+  (generator_version "10.0")
+  (uuid 7f4c3053-f47d-5e94-8191-447ee8845c05)
+  (paper "A3")
+  (title_block
+    (title "Auxiliary Fan Controller")
+    (date "2026-11-26")
+    (rev "1")
+    (comment 1 "Netlist-based electrical reconstruction"))
+  (lib_symbols
+    (symbol "power:GND"
+      (power global)
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "#PWR01"
+        (at 0 -6.35 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "GND"
+        (at 0 -3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "global power"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "GND_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 -1.27)
+            (xy 1.27 -1.27)
+            (xy 0 -2.54)
+            (xy -1.27 -1.27)
+            (xy 0 -1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "GND_1_1"
+        (pin power_in line
+          (at 0 0 270)
+          (length 0)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "power:+12V"
+      (power global)
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "#PWR02"
+        (at 0 -3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "+12V"
+        (at 0 3.556 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Power symbol creates a global label with name \"+12V\""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "global power"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "+12V_0_1"
+        (polyline
+          (pts
+            (xy -0.762 1.27)
+            (xy 0 2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0.762 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "+12V_1_1"
+        (pin power_in line
+          (at 0 0 90)
+          (length 0)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "power:+5V"
+      (power global)
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "#PWR06"
+        (at 0 -3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "+5V"
+        (at 0 3.556 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Power symbol creates a global label with name \"+5V\""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "global power"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "+5V_0_1"
+        (polyline
+          (pts
+            (xy -0.762 1.27)
+            (xy 0 2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0.762 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "+5V_1_1"
+        (pin power_in line
+          (at 0 0 90)
+          (length 0)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Device:C"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0.254))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "C1"
+        (at 0.635 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "100n"
+        (at 0.635 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (at 0.9652 -3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Unpolarized capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "cap capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "C_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Connector:Conn_01x02_Socket"
+      (pin_names
+        (offset 1.016)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "J1"
+        (at 0 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" ""
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Generic connector, single row, 01x02, script generated"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_locked" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "connector"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "Connector*:*_1x??_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "Conn_01x02_Socket_1_1"
+        (polyline
+          (pts
+            (xy -1.27 0)
+            (xy -0.508 0))
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.27 -2.54)
+            (xy -0.508 -2.54))
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start 0 -0.508)
+          (mid -0.5058 0)
+          (end 0 0.508)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start 0 -3.048)
+          (mid -0.5058 -2.54)
+          (end 0 -2.032)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 3.81)
+          (name "Pin_1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 -2.54 0)
+          (length 3.81)
+          (name "Pin_2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Motor:Fan_4pin"
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "J2"
+        (at 2.54 5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" ""
+        (at 2.54 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left top)))
+      (property "Footprint" ""
+        (at 0 0.254 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" "http://www.formfactors.org/developer%5Cspecs%5Crev1_2_public.pdf"
+        (at 0 0.254 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Fan, tacho output, PWM input, 4-pin connector"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "Fan Motor tacho PWM"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "FanPinHeader*P2.54mm*Vertical* PinHeader*P2.54mm*Vertical* TerminalBlock*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "Fan_4pin_0_0"
+        (polyline
+          (pts
+            (xy -5.08 2.032)
+            (xy -5.334 2.159))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -5.08 2.032)
+            (xy -5.207 1.778))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start -4.572 1.524)
+          (mid -5.08 1.0182)
+          (end -5.588 1.524)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start -5.588 1.524)
+          (mid -5.4392 1.8832)
+          (end -5.08 2.032)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -4.064 2.54)
+            (xy -4.064 1.016)
+            (xy -3.302 1.016))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "Fan_4pin_0_1"
+        (polyline
+          (pts
+            (xy -5.334 -3.302)
+            (xy -5.08 -3.302)
+            (xy -5.08 -3.048)
+            (xy -4.826 -3.048)
+            (xy -4.826 -3.302)
+            (xy -4.318 -3.302)
+            (xy -4.318 -3.048)
+            (xy -4.064 -3.048)
+            (xy -4.064 -3.302)
+            (xy -3.556 -3.302))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -4.064 2.54)
+            (xy -5.08 2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.54 -1.016)
+            (xy -4.064 -1.016)
+            (xy -4.064 -2.54)
+            (xy -5.08 -2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start 0 3.81)
+          (mid -0.0015 0.9048)
+          (end -2.54 -0.508)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 4.572)
+            (xy 0 5.08))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 4.2672)
+            (xy 0 4.6228))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (circle
+          (center 0 1.016)
+          (radius 3.2512)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start -2.54 -0.508)
+          (mid 0 1.0618)
+          (end 2.54 -0.508)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 -2.2352)
+            (xy 0 -2.6416))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 -5.08)
+            (xy 0 -4.572))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start 2.54 -0.508)
+          (mid 0.047 0.9315)
+          (end 0 3.81)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "Fan_4pin_1_1"
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "-"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 7.62 270)
+          (length 2.54)
+          (name "+"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -7.62 2.54 0)
+          (length 2.54)
+          (name "Tacho"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -7.62 -2.54 0)
+          (length 2.54)
+          (name "PWM"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "MCU_Microchip_PIC12:PIC12F1501-xMC"
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "U1"
+        (at 1.27 13.97 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "PIC12F1501"
+        (at 1.27 11.43 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.7x1.4mm"
+        (at 1.27 -12.065 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+            (italic yes))
+          (justify left)))
+      (property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/41615A.pdf"
+        (at 1.27 -14.605 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Description" "PIC12F1501, 1024W FLASH, 64B SRAM, DFN-8"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "FLASH-Based 8-Bit CMOS Microcontroller Low Power"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "DFN*1EP*3x2mm*P0.5mm*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "PIC12F1501-xMC_0_1"
+        (rectangle
+          (start 10.16 -10.16)
+          (end -10.16 10.16)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "PIC12F1501-xMC_1_1"
+        (pin power_in line
+          (at 0 15.24 270)
+          (length 5.08)
+          (name "VDD"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 -2.54 180)
+          (length 5.08)
+          (name "RA5"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "RA4"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at 15.24 2.54 180)
+          (length 5.08)
+          (name "RA3"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -15.24 -2.54 0)
+          (length 5.08)
+          (name "RA2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "RA1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -15.24 2.54 0)
+          (length 5.08)
+          (name "RA0"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "7"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at 0 -15.24 90)
+          (length 5.08)
+          (name "VSS"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "8"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Sensor_Temperature:MCP9700Ax-ETT"
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "U2"
+        (at -6.35 6.35 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "MCP9701A"
+        (at 1.27 6.35 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+        (at 0 -10.16 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" "http://ww1.microchip.com/downloads/en/devicedoc/20001942g.pdf"
+        (at -3.81 6.35 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Low power, analog thermistor temperature sensor, ±2C accuracy, -40C to +125C, in SOT-23-3"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "temperature sensor thermistor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "SOT?23*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "MCP9700Ax-ETT_0_1"
+        (rectangle
+          (start -7.62 5.08)
+          (end 7.62 -5.08)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (polyline
+          (pts
+            (xy -5.08 3.175)
+            (xy -5.08 0))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -5.08 3.175)
+            (xy -4.445 3.175))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -5.08 2.54)
+            (xy -4.445 2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -5.08 1.905)
+            (xy -4.445 1.905))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -5.08 1.27)
+            (xy -4.445 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -5.08 0.635)
+            (xy -4.445 0.635))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start -5.08 3.175)
+          (mid -4.445 3.8073)
+          (end -3.81 3.175)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (circle
+          (center -4.445 -2.54)
+          (radius 1.27)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type outline)))
+        (polyline
+          (pts
+            (xy -3.81 3.175)
+            (xy -3.81 0))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -3.81 -1.905)
+          (end -5.08 0)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type outline))))
+      (symbol "MCP9700Ax-ETT_1_1"
+        (pin power_in line
+          (at 0 7.62 270)
+          (length 2.54)
+          (name "V_{DD}"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin output line
+          (at 10.16 0 180)
+          (length 2.54)
+          (name "V_{OUT}"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at 0 -7.62 90)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Regulator_Linear:MC78L05_SOT89"
+      (pin_names
+        (offset 0.254))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "VR1"
+        (at -3.81 3.175 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "AS78L05RTR"
+        (at -0.635 3.175 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" "Package_TO_SOT_SMD:SOT-89-3"
+        (at 0 5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+            (italic yes))))
+      (property "Datasheet" "https://www.onsemi.com/pub/Collateral/MC78L00A-D.PDF"
+        (at 0 -1.27 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Positive 100mA 30V Linear Regulator, Fixed Output 5V, SOT-89"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "Voltage Regulator 100mA Positive"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "SOT?89*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "MC78L05_SOT89_0_1"
+        (rectangle
+          (start -5.08 1.905)
+          (end 5.08 -5.08)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "MC78L05_SOT89_1_1"
+        (pin power_out line
+          (at 7.62 0 180)
+          (length 2.54)
+          (name "OUT"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at 0 -7.62 90)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -7.62 0 0)
+          (length 2.54)
+          (name "IN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no)))
+  (text "1  12 V INPUT & 5 V REGULATION"
+    (at 20 20 0)
+    (effects
+      (font
+        (size 2 2)
+        (bold yes))
+      (justify left bottom))
+    (uuid 21bafd7e-6fd9-59de-8b1b-1923021f808d))
+  (polyline
+    (pts
+      (xy 20 22)
+      (xy 140 22))
+    (stroke
+      (width 0.254)
+      (type default))
+    (uuid 70ee2612-e53a-58fc-874c-65a5fb4dff05))
+  (text "2  FAN CONTROLLER"
+    (at 155 20 0)
+    (effects
+      (font
+        (size 2 2)
+        (bold yes))
+      (justify left bottom))
+    (uuid 38fb1a6c-602c-5632-aac3-5f90e8a1e562))
+  (polyline
+    (pts
+      (xy 155 22)
+      (xy 240 22))
+    (stroke
+      (width 0.254)
+      (type default))
+    (uuid c26cc4a8-199e-5ad9-8770-01d76960f17e))
+  (text "3  PWM FAN OUTPUTS"
+    (at 265 20 0)
+    (effects
+      (font
+        (size 2 2)
+        (bold yes))
+      (justify left bottom))
+    (uuid 9f071c55-8ae0-5b7e-a3cd-e7b87c7b65e6))
+  (polyline
+    (pts
+      (xy 265 22)
+      (xy 385 22))
+    (stroke
+      (width 0.254)
+      (type default))
+    (uuid 8c87346e-4735-5077-bc7c-0a7ff231f6be))
+  (text "4  TEMPERATURE SENSE"
+    (at 20 160 0)
+    (effects
+      (font
+        (size 2 2)
+        (bold yes))
+      (justify left bottom))
+    (uuid 947fe377-108d-5a9c-9efe-d8536f8e3d23))
+  (polyline
+    (pts
+      (xy 20 162)
+      (xy 140 162))
+    (stroke
+      (width 0.254)
+      (type default))
+    (uuid 98580037-02d6-5c7a-aab6-ff2fc1a3eec5))
+  (symbol
+    (lib_id "Connector:Conn_01x02_Socket")
+    (at 45 50 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 78297e47-33a1-5fe1-8541-f63b4ce5f432)
+    (property "Reference" "J1"
+      (at 45 44 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" ""
+      (at 45 60 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 45 50 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 45 50 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Generic connector, single row, 01x02, script generated"
+      (at 45 50 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_locked" ""
+      (at 45 50 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "connector"
+      (at 45 50 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_fp_filters" "Connector*:*_1x??_*"
+      (at 45 50 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid 5a8675db-061e-52a8-a732-0fd8afb26073))
+    (pin "2"
+      (uuid e8cc7f8b-df14-5ea0-89f5-ff578b4f42b0))
+    (instances
+      (project "093__medo64_AuxFanController"
+        (path /7f4c3053-f47d-5e94-8191-447ee8845c05
+          (reference "J1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Regulator_Linear:MC78L05_SOT89")
+    (at 90 95 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 2a5d549a-fcd4-53f8-ad39-0a0e63d5bea9)
+    (property "Reference" "VR1"
+      (at 80 87 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "AS78L05RTR"
+      (at 80 89.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-89-3"
+      (at 90 89.92 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (italic yes))))
+    (property "Datasheet" "https://www.onsemi.com/pub/Collateral/MC78L00A-D.PDF"
+      (at 90 96.27 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Positive 100mA 30V Linear Regulator, Fixed Output 5V, SOT-89"
+      (at 90 95 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "Voltage Regulator 100mA Positive"
+      (at 90 95 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_fp_filters" "SOT?89*"
+      (at 90 95 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid 3a3e52df-36e7-5bcd-bf0f-d2a5b2ce7726))
+    (pin "2"
+      (uuid dc880be8-eeb8-5024-b8cc-32531895421c))
+    (pin "3"
+      (uuid e8f900aa-aab2-5adb-9e71-717d4ceb4c52))
+    (instances
+      (project "093__medo64_AuxFanController"
+        (path /7f4c3053-f47d-5e94-8191-447ee8845c05
+          (reference "VR1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 55 95 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 7ab15548-c633-586c-b53f-ae3a9c09b157)
+    (property "Reference" "C3"
+      (at 45 94 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1u"
+      (at 45 96.54 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" ""
+      (at 55.9652 98.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 55 95 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Unpolarized capacitor"
+      (at 55 95 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "cap capacitor"
+      (at 55 95 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_fp_filters" "C_*"
+      (at 55 95 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid f0f7ade5-5a7e-5a80-899c-fd57cbac6063))
+    (pin "2"
+      (uuid 7247b1eb-bae5-5be3-b15e-e23ce1e50fd0))
+    (instances
+      (project "093__medo64_AuxFanController"
+        (path /7f4c3053-f47d-5e94-8191-447ee8845c05
+          (reference "C3")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 52 57 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid e9c856f5-3a72-51b3-920d-56607808add9)
+    (property "Reference" "#PWR01"
+      (at 52 63.35 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "GND"
+      (at 52 60.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 52 57 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 52 57 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+      (at 52 57 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "global power"
+      (at 52 57 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid cff09edf-592b-5047-883e-5127defa23df))
+    (instances
+      (project "093__medo64_AuxFanController"
+        (path /7f4c3053-f47d-5e94-8191-447ee8845c05
+          (reference "#PWR01")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:+12V")
+    (at 25 40 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid cdd870e8-a77d-57f7-b89b-7ddb129bf59f)
+    (property "Reference" "#PWR02"
+      (at 25 43.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "+12V"
+      (at 25 36.444 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 25 40 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 25 40 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Power symbol creates a global label with name \"+12V\""
+      (at 25 40 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "global power"
+      (at 25 40 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid c976d0bd-efa6-50f6-a5bb-2e4d9a524a2c))
+    (instances
+      (project "093__medo64_AuxFanController"
+        (path /7f4c3053-f47d-5e94-8191-447ee8845c05
+          (reference "#PWR02")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:+12V")
+    (at 55 85.11 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 76c3acaa-b114-52d3-a58b-ef6f53cc4ce7)
+    (property "Reference" "#PWR03"
+      (at 55 88.92 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "+12V"
+      (at 55 81.554 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 55 85.11 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 55 85.11 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Power symbol creates a global label with name \"+12V\""
+      (at 55 85.11 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "global power"
+      (at 55 85.11 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid aec268ca-ff69-5a55-bad1-b5705f24d54a))
+    (instances
+      (project "093__medo64_AuxFanController"
+        (path /7f4c3053-f47d-5e94-8191-447ee8845c05
+          (reference "#PWR03")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:+5V")
+    (at 110 95 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 8365b55d-71d4-51c6-a418-3e1193490733)
+    (property "Reference" "#PWR011"
+      (at 110 98.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "+5V"
+      (at 110 91.444 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 110 95 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 110 95 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Power symbol creates a global label with name \"+5V\""
+      (at 110 95 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "global power"
+      (at 110 95 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid 958456e4-f233-564e-8bc3-12ce9390bfb7))
+    (instances
+      (project "093__medo64_AuxFanController"
+        (path /7f4c3053-f47d-5e94-8191-447ee8845c05
+          (reference "#PWR011")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 72.5 110 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 34a2eba9-4828-5105-ba9e-67c353827229)
+    (property "Reference" "#PWR012"
+      (at 72.5 116.35 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "GND"
+      (at 72.5 113.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 72.5 110 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 72.5 110 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+      (at 72.5 110 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "global power"
+      (at 72.5 110 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid 7b438e6b-df47-5c8e-beb7-648984d6d84c))
+    (instances
+      (project "093__medo64_AuxFanController"
+        (path /7f4c3053-f47d-5e94-8191-447ee8845c05
+          (reference "#PWR012")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 25 40)
+      (xy 25 52.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 45efc6ae-4b88-52b1-939f-fc7f64e83c40))
+  (wire
+    (pts
+      (xy 25 52.54)
+      (xy 39.92 52.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 53d956cd-68fb-5b6c-9c52-74d7af53c57e))
+  (wire
+    (pts
+      (xy 39.92 50)
+      (xy 52 50))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 2ece42ec-c9e1-58b4-83a4-3a157f97cc4f))
+  (wire
+    (pts
+      (xy 52 50)
+      (xy 52 57))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 9b22c364-c7a4-5e01-8046-63a42068c19c))
+  (wire
+    (pts
+      (xy 55 85.11)
+      (xy 55 91.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 44172435-978b-5e9a-82c7-f725ee10382a))
+  (wire
+    (pts
+      (xy 55 91.19)
+      (xy 82.38 91.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 5d48d8ba-b514-5388-88ed-cb78456744b4))
+  (wire
+    (pts
+      (xy 82.38 91.19)
+      (xy 82.38 95))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 9b8b6e78-0412-59d9-bca7-2d6fd82feb22))
+  (wire
+    (pts
+      (xy 55 98.81)
+      (xy 55 110))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 7a30fed1-8b29-5967-89a4-cbe4ad3e593d))
+  (wire
+    (pts
+      (xy 55 110)
+      (xy 72.5 110))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 3449265c-e9bd-5ee7-b277-1066de583e2e))
+  (wire
+    (pts
+      (xy 72.5 110)
+      (xy 90 110))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid fa426c80-cfcf-5aeb-8516-2c13acef0fa4))
+  (wire
+    (pts
+      (xy 90 102.62)
+      (xy 90 110))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 5d480ed9-5d9e-5cea-a039-d9db9fc745f5))
+  (wire
+    (pts
+      (xy 97.62 95)
+      (xy 110 95))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 68cfcb64-d003-582d-a245-387aa2817a8c))
+  (junction
+    (at 55 91.19)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid a148ff9d-d4fa-5f1a-93c6-ca820326b59c))
+  (junction
+    (at 55 110)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 61ad685a-5459-54bc-86e9-2cf75f522438))
+  (junction
+    (at 72.5 110)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid a2ba790a-b5b1-53a6-ae78-f011a943a1ba))
+  (junction
+    (at 90 110)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 092a2868-67bc-5dae-8a68-66ad3d2a670e))
+  (symbol
+    (lib_id "MCU_Microchip_PIC12:PIC12F1501-xMC")
+    (at 190 105 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 3a1435df-c17b-597c-a627-82d144771355)
+    (property "Reference" "U1"
+      (at 193.04 82.55 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "PIC12F1501"
+      (at 193.04 85.09 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.7x1.4mm"
+      (at 191.27 117.065 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (italic yes))
+        (justify left)))
+    (property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/41615A.pdf"
+      (at 191.27 119.605 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Description" "PIC12F1501, 1024W FLASH, 64B SRAM, DFN-8"
+      (at 190 105 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "FLASH-Based 8-Bit CMOS Microcontroller Low Power"
+      (at 190 105 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_fp_filters" "DFN*1EP*3x2mm*P0.5mm*"
+      (at 190 105 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid a92df326-f2b1-5718-af46-9e7f610fde9e))
+    (pin "2"
+      (uuid 200418ea-fc32-5a2d-aafe-55751064b4c5))
+    (pin "3"
+      (uuid af225e0d-82f5-5037-9c1d-2b284c92e9da))
+    (pin "4"
+      (uuid b7c7d209-6016-5420-804e-6683e255b0b1))
+    (pin "5"
+      (uuid 3afc9916-5fca-551b-b556-1f8e7578304b))
+    (pin "6"
+      (uuid 4760c009-83f2-5752-926a-97b5bf15571c))
+    (pin "7"
+      (uuid 9ca715d1-c8a4-5d20-aaab-872fb754830c))
+    (pin "8"
+      (uuid e73eec50-7fb2-56a5-9723-17df39c6f14b))
+    (instances
+      (project "093__medo64_AuxFanController"
+        (path /7f4c3053-f47d-5e94-8191-447ee8845c05
+          (reference "U1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 218 61 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 4f999c62-6703-50f5-b3d6-94c27f726c37)
+    (property "Reference" "C1"
+      (at 225 58 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n"
+      (at 225 61 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" ""
+      (at 218.9652 64.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 218 61 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Unpolarized capacitor"
+      (at 218 61 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "cap capacitor"
+      (at 218 61 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_fp_filters" "C_*"
+      (at 218 61 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid 4a3f73a1-c691-5d47-a6b7-c26880102cbe))
+    (pin "2"
+      (uuid 35c2c4c0-f21b-5371-98c6-bea88d54cad4))
+    (instances
+      (project "093__medo64_AuxFanController"
+        (path /7f4c3053-f47d-5e94-8191-447ee8845c05
+          (reference "C1")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:+5V")
+    (at 218 57.19 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid f5c1f67e-f2fe-5ee1-97a5-c0dcc350d143)
+    (property "Reference" "#PWR06"
+      (at 218 61 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "+5V"
+      (at 218 53.634 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 218 57.19 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 218 57.19 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Power symbol creates a global label with name \"+5V\""
+      (at 218 57.19 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "global power"
+      (at 218 57.19 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid a8398933-490a-583d-872c-98c2e4b2f2d2))
+    (instances
+      (project "093__medo64_AuxFanController"
+        (path /7f4c3053-f47d-5e94-8191-447ee8845c05
+          (reference "#PWR06")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 218 57.19)
+      (xy 190 57.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid dd09cc1c-4c89-5b4b-9ca3-8834c776ec50))
+  (wire
+    (pts
+      (xy 190 57.19)
+      (xy 190 89.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid b07db94e-280f-5dd7-98bb-07afad1a1448))
+  (wire
+    (pts
+      (xy 218 64.81)
+      (xy 240 64.81))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 75e2679d-0759-5248-b7f3-c19d92a6dfc1))
+  (wire
+    (pts
+      (xy 240 64.81)
+      (xy 240 150))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid c17aa7d7-45ee-5a97-887e-b64b9c198c9e))
+  (wire
+    (pts
+      (xy 240 150)
+      (xy 190 150))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 0b67b86f-c519-59db-910f-cce0fff5dac2))
+  (wire
+    (pts
+      (xy 190 120.24)
+      (xy 190 150))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 1f63be77-e709-5d16-b34b-a2a63fef0bfc))
+  (wire
+    (pts
+      (xy 190 150)
+      (xy 190 215.9))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 08227149-9faf-56ad-8da2-cad263dc6c97))
+  (junction
+    (at 218 57.19)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 5d9e1557-28b0-563b-acba-36176ed55e35))
+  (junction
+    (at 190 150)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 17d23b25-590a-56df-b612-7f9b684b0a74))
+  (wire
+    (pts
+      (xy 174.76 102.46)
+      (xy 160 102.46))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 37ed3ba3-fc6b-5f20-b57b-d5d3809d358f))
+  (label "OUT_PWM2"
+    (at 160 102.46 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 2bce274d-f54b-5d9c-a1d2-9ff1988125b9))
+  (wire
+    (pts
+      (xy 174.76 105)
+      (xy 160 105))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 10dae0e9-ccd2-58a6-b17d-82a07acbb87b))
+  (label "ADC_TEMPERATURE"
+    (at 160 105 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 6215b599-70b1-5cf6-8992-9ba4b3bc2aeb))
+  (wire
+    (pts
+      (xy 174.76 107.54)
+      (xy 160 107.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 3b4b7280-f4a6-541d-b01a-b58e8ed98a0c))
+  (label "OUT_PWM1"
+    (at 160 107.54 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid e9a265b6-f625-5a31-b999-ea1283e55cd4))
+  (wire
+    (pts
+      (xy 205.24 102.46)
+      (xy 220 102.46))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid f68fe4cc-b1a6-5af8-a10b-d7750f68b0f7))
+  (label "ICSP_VPP"
+    (at 220 102.46 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 04c46777-9873-5742-945a-1896d987b9af))
+  (wire
+    (pts
+      (xy 205.24 105)
+      (xy 220 105))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 30f47c87-143a-555f-ade4-741d10ae1350))
+  (label "OUT_PWM3"
+    (at 220 105 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 4569a805-7942-5256-8d3e-b911842ff2f0))
+  (wire
+    (pts
+      (xy 205.24 107.54)
+      (xy 220 107.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid c10c1593-404b-51a1-8ae5-3711f462a600))
+  (label "OUT_PWM4"
+    (at 220 107.54 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid f6fadad4-cf57-5386-9521-d1283b8d88f1))
+  (symbol
+    (lib_id "Motor:Fan_4pin")
+    (at 285 70 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid e31909c5-8949-5d73-b69b-02b4d2d29fcd)
+    (property "Reference" "J2"
+      (at 292.62 64 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" ""
+      (at 292.62 79 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (property "Footprint" ""
+      (at 285 69.746 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" "http://www.formfactors.org/developer%5Cspecs%5Crev1_2_public.pdf"
+      (at 285 69.746 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Fan, tacho output, PWM input, 4-pin connector"
+      (at 285 70 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "Fan Motor tacho PWM"
+      (at 285 70 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_fp_filters" "FanPinHeader*P2.54mm*Vertical* PinHeader*P2.54mm*Vertical* TerminalBlock*"
+      (at 285 70 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid 450a942c-6a33-557e-a03a-149ac06571a3))
+    (pin "2"
+      (uuid c44c7a26-2ede-5ebc-8056-88f8c5662a12))
+    (pin "3"
+      (uuid 9295625b-1338-579e-9871-7d4190d3a0a7))
+    (pin "4"
+      (uuid 1230794d-7b97-5b3b-bb34-be81f09fb333))
+    (instances
+      (project "093__medo64_AuxFanController"
+        (path /7f4c3053-f47d-5e94-8191-447ee8845c05
+          (reference "J2")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 285 75.08 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 5f35a0b3-3530-55b0-821b-825940b19b46)
+    (property "Reference" "#PWR04"
+      (at 285 81.43 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "GND"
+      (at 285 78.89 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 285 75.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 285 75.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+      (at 285 75.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "global power"
+      (at 285 75.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid b94353b7-b854-5505-9378-eb30a02016ca))
+    (instances
+      (project "093__medo64_AuxFanController"
+        (path /7f4c3053-f47d-5e94-8191-447ee8845c05
+          (reference "#PWR04")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 285 57.15)
+      (xy 285 62.38))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 15416074-f0a6-568b-9485-b1ff800ea139))
+  (wire
+    (pts
+      (xy 277.38 72.54)
+      (xy 267.38 72.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid e46eaba6-f086-5a5c-bfd4-f5db30ceb91a))
+  (label "OUT_PWM1"
+    (at 267.38 72.54 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid ec23a1be-453d-5f48-99c5-40d3ad5677ed))
+  (no_connect
+    (at 277.38 67.46)
+    (uuid 9ca983cf-6504-5cea-ba0e-ab2add0db6f1))
+  (text "FAN 1"
+    (at 292.62 82 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 7f2f6ddb-3d9f-5804-b5dd-2f1590da0a24))
+  (symbol
+    (lib_id "Motor:Fan_4pin")
+    (at 335 70 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 1a94f18c-171e-571b-9e4f-d314893dd9f6)
+    (property "Reference" "J3"
+      (at 342.62 64 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" ""
+      (at 342.62 79 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (property "Footprint" ""
+      (at 335 69.746 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" "http://www.formfactors.org/developer%5Cspecs%5Crev1_2_public.pdf"
+      (at 335 69.746 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Fan, tacho output, PWM input, 4-pin connector"
+      (at 335 70 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "Fan Motor tacho PWM"
+      (at 335 70 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_fp_filters" "FanPinHeader*P2.54mm*Vertical* PinHeader*P2.54mm*Vertical* TerminalBlock*"
+      (at 335 70 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid d3e9250e-1c8c-5d8b-89d7-dd8de77507cc))
+    (pin "2"
+      (uuid 7d424c57-af9c-5cfd-b3ed-bcfb2dd55799))
+    (pin "3"
+      (uuid 964fece8-7296-5a4a-a172-2760cff4b5f2))
+    (pin "4"
+      (uuid fe564d6e-f853-55f2-82ce-3805da29c833))
+    (instances
+      (project "093__medo64_AuxFanController"
+        (path /7f4c3053-f47d-5e94-8191-447ee8845c05
+          (reference "J3")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 335 75.08 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 27f733fa-f71d-5913-809a-37200a512046)
+    (property "Reference" "#PWR05"
+      (at 335 81.43 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "GND"
+      (at 335 78.89 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 335 75.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 335 75.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+      (at 335 75.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "global power"
+      (at 335 75.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid 46cf7970-e309-5a4c-8a43-de952f428ee1))
+    (instances
+      (project "093__medo64_AuxFanController"
+        (path /7f4c3053-f47d-5e94-8191-447ee8845c05
+          (reference "#PWR05")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 335 57.15)
+      (xy 335 62.38))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 83fa52a4-2257-514f-9083-a9a3d39e9a44))
+  (wire
+    (pts
+      (xy 327.38 72.54)
+      (xy 317.38 72.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 21872128-c4c5-5738-a4f5-b640053ef6b9))
+  (label "OUT_PWM2"
+    (at 317.38 72.54 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 76702209-f7da-5c30-b0e0-ed21ab8b4a0a))
+  (no_connect
+    (at 327.38 67.46)
+    (uuid b9b0583a-55a2-5490-8e9a-c5a58b9efffe))
+  (text "FAN 2"
+    (at 342.62 82 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 0e35d75e-f8d2-5dfa-bb5b-a8df2931f5be))
+  (symbol
+    (lib_id "Motor:Fan_4pin")
+    (at 385 70 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 073fb74a-b0be-54dc-8c82-93151eb54050)
+    (property "Reference" "J4"
+      (at 392.62 64 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" ""
+      (at 392.62 79 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (property "Footprint" ""
+      (at 385 69.746 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" "http://www.formfactors.org/developer%5Cspecs%5Crev1_2_public.pdf"
+      (at 385 69.746 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Fan, tacho output, PWM input, 4-pin connector"
+      (at 385 70 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "Fan Motor tacho PWM"
+      (at 385 70 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_fp_filters" "FanPinHeader*P2.54mm*Vertical* PinHeader*P2.54mm*Vertical* TerminalBlock*"
+      (at 385 70 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid 50d6c5fc-1c56-536c-819b-7507e4b06f48))
+    (pin "2"
+      (uuid 017d10be-90c3-5db3-9aa2-7f106bfb9685))
+    (pin "3"
+      (uuid 0afa4cd9-e689-568d-8dc6-49c0d18df293))
+    (pin "4"
+      (uuid eb61506a-7d32-58fa-a1f7-2ca7b9c9c317))
+    (instances
+      (project "093__medo64_AuxFanController"
+        (path /7f4c3053-f47d-5e94-8191-447ee8845c05
+          (reference "J4")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 385 75.08 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid b1672d49-c3a7-571f-a23f-1b0c40205ccc)
+    (property "Reference" "#PWR08"
+      (at 385 81.43 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "GND"
+      (at 385 78.89 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 385 75.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 385 75.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+      (at 385 75.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "global power"
+      (at 385 75.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid 3644af1a-1d5b-5fc0-9c10-96177de98e29))
+    (instances
+      (project "093__medo64_AuxFanController"
+        (path /7f4c3053-f47d-5e94-8191-447ee8845c05
+          (reference "#PWR08")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 385 57.15)
+      (xy 385 62.38))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 7dc095c1-6820-5cd7-9f1b-74c53ee23c71))
+  (wire
+    (pts
+      (xy 377.38 72.54)
+      (xy 367.38 72.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid fd348c9e-fd4a-5802-b3d2-4608c2245fbe))
+  (label "OUT_PWM3"
+    (at 367.38 72.54 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 23cb3a53-c672-5e32-aba4-2d8d70bc626c))
+  (no_connect
+    (at 377.38 67.46)
+    (uuid 289a6fee-5e45-5997-9d25-6b2297af3e8a))
+  (text "FAN 3"
+    (at 392.62 82 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 3c2b1983-14b8-5f59-b486-cb5e25de3d1a))
+  (wire
+    (pts
+      (xy 285 57.15)
+      (xy 335 57.15))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 7c27e4b1-93d5-5617-9d6d-6d96e9135b9c))
+  (wire
+    (pts
+      (xy 335 57.15)
+      (xy 385 57.15))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 5e7dd50b-333b-505d-b4a6-32796746432e))
+  (symbol
+    (lib_id "power:+12V")
+    (at 335 57.15 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid e406a5a3-64fe-5629-bdd1-afa8762ac82b)
+    (property "Reference" "#PWR07"
+      (at 335 60.96 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "+12V"
+      (at 335 53.594 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 335 57.15 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 335 57.15 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Power symbol creates a global label with name \"+12V\""
+      (at 335 57.15 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "global power"
+      (at 335 57.15 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid 64f015c3-d26c-5557-8411-69e56cac8f39))
+    (instances
+      (project "093__medo64_AuxFanController"
+        (path /7f4c3053-f47d-5e94-8191-447ee8845c05
+          (reference "#PWR07")
+          (unit 1)))))
+  (junction
+    (at 335 57.15)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 1dc43199-5cea-56ed-a7fc-4655ac1f0c38))
+  (symbol
+    (lib_id "Sensor_Temperature:MCP9700Ax-ETT")
+    (at 100 200 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 8349ae46-1e51-5d16-96a1-35b63df9b3cc)
+    (property "Reference" "U2"
+      (at 90 186.1 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "MCP9701A"
+      (at 90 188.64 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+      (at 100 210.16 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" "http://ww1.microchip.com/downloads/en/devicedoc/20001942g.pdf"
+      (at 96.19 193.65 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Low power, analog thermistor temperature sensor, ±2C accuracy, -40C to +125C, in SOT-23-3"
+      (at 100 200 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "temperature sensor thermistor"
+      (at 100 200 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_fp_filters" "SOT?23*"
+      (at 100 200 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid 2f55e4bd-06c9-54fa-aeac-d8f98f63bdd5))
+    (pin "2"
+      (uuid 661a61cd-2f08-547e-8558-5fcf550c5b97))
+    (pin "3"
+      (uuid c810c857-3b2f-51c9-a4e4-7f00a2cd3d38))
+    (instances
+      (project "093__medo64_AuxFanController"
+        (path /7f4c3053-f47d-5e94-8191-447ee8845c05
+          (reference "U2")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 65 195 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 6efe3569-3b84-5ec0-a01b-2c43d733a88e)
+    (property "Reference" "C2"
+      (at 54 194 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n"
+      (at 54 196.54 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" ""
+      (at 65.9652 198.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 65 195 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Unpolarized capacitor"
+      (at 65 195 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "cap capacitor"
+      (at 65 195 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_fp_filters" "C_*"
+      (at 65 195 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid 3be75945-1692-5cf5-bd93-419539513d1e))
+    (pin "2"
+      (uuid 90d1ab42-e012-5a89-a2ad-87d80bd5e05a))
+    (instances
+      (project "093__medo64_AuxFanController"
+        (path /7f4c3053-f47d-5e94-8191-447ee8845c05
+          (reference "C2")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:+5V")
+    (at 65 186.11 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 82cba002-b9b3-5abf-8d82-d585cf44b68a)
+    (property "Reference" "#PWR010"
+      (at 65 189.92 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "+5V"
+      (at 65 182.554 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 65 186.11 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 65 186.11 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Power symbol creates a global label with name \"+5V\""
+      (at 65 186.11 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "global power"
+      (at 65 186.11 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid c36b3243-75a2-5b22-bf72-f5ec64e034de))
+    (instances
+      (project "093__medo64_AuxFanController"
+        (path /7f4c3053-f47d-5e94-8191-447ee8845c05
+          (reference "#PWR010")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 145 215.9 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 0b1025b6-4780-5867-b0c6-f26b14d80950)
+    (property "Reference" "#PWR09"
+      (at 145 222.25 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "GND"
+      (at 145 219.71 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 145 215.9 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 145 215.9 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+      (at 145 215.9 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "global power"
+      (at 145 215.9 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid a86f84de-1430-54ea-960d-b717f20d1241))
+    (instances
+      (project "093__medo64_AuxFanController"
+        (path /7f4c3053-f47d-5e94-8191-447ee8845c05
+          (reference "#PWR09")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 65 186.11)
+      (xy 65 191.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid ae226eb2-e798-59ee-8d75-efd1f21fca79))
+  (wire
+    (pts
+      (xy 65 191.19)
+      (xy 100 191.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid c5da234a-5d47-50fe-84bb-edb087eb09f2))
+  (wire
+    (pts
+      (xy 100 191.19)
+      (xy 100 192.38))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 2810a232-dd92-519f-abe7-3c735160090f))
+  (wire
+    (pts
+      (xy 65 198.81)
+      (xy 65 215.9))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid cafc27bf-ad13-50ec-be03-bb083ca2ac25))
+  (wire
+    (pts
+      (xy 65 215.9)
+      (xy 100 215.9))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid f64294d6-abfe-5ea5-8a37-9b172b458bc5))
+  (wire
+    (pts
+      (xy 100 207.62)
+      (xy 100 215.9))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 4879e479-6d79-59cf-a5ef-98ce775299c3))
+  (wire
+    (pts
+      (xy 100 215.9)
+      (xy 145 215.9))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid b6a5aca9-2600-5501-b43d-5de33370172b))
+  (wire
+    (pts
+      (xy 145 215.9)
+      (xy 190 215.9))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 122e0500-12ff-5e9e-9f27-91601c1acc92))
+  (wire
+    (pts
+      (xy 110.16 200)
+      (xy 120 200))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 682e64eb-894f-53dc-a3bd-90ff0959f36b))
+  (label "ADC_TEMPERATURE"
+    (at 120 200 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid f5de7930-1df2-5be2-a457-10442990e1ca))
+  (junction
+    (at 65 191.19)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 28eb4599-690c-59fd-a2f2-8ca108626574))
+  (junction
+    (at 100 215.9)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid cc6b643d-fc11-5a76-9077-dfa59b483897))
+  (junction
+    (at 145 215.9)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 639a2cef-17eb-5efc-a29d-3c718ecc6f40))
+  (sheet_instances
+    (path /
+      (page "1")))
+  (embedded_fonts no)
+)

@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "schematic-bench"
+version = "0.1.0"
+description = "Evaluate KiCad schematic generation and image reconstruction."
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "numpy>=2,<3",
+    "opencv-python-headless>=4.10,<5",
+    "pymupdf>=1.25,<2",
+    "shapely>=2,<3",
+    "typer>=0.15,<1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3,<9"]
+anthropic = ["python-dotenv>=1,<2"]
+
+[project.scripts]
+sch-bench = "schematic_bench.cli:app"
+
+[project.urls]
+Repository = "https://github.com/Huaqiu-Electronics/schematic-bench"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/schematic_bench"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

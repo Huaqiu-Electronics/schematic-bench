@@ -1,0 +1,12 @@
+{
+  "symbol_position_tolerance_mm": 2.54,
+  "angle_tolerance_deg": 0.1,
+  "path_tolerance_mm": 2.54,
+  "render_tolerance_mm": 2.54,
+  "minimum_render_f1": 0.9,
+  "render_dpi": 200,
+  "command_timeout_seconds": 120,
+  "allow_global_registration": true,
+  "allow_visual_identifier_variants": true,
+  "ignore_pin_electrical_types": true
+}
