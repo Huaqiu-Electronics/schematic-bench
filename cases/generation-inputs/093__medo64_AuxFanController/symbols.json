@@ -1,0 +1,356 @@
+{
+  "#PWR01": {
+    "file": "symbols/#PWR01.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR02": {
+    "file": "symbols/#PWR02.kicad_sym",
+    "library_id": "power:+12V",
+    "value": "+12V",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR03": {
+    "file": "symbols/#PWR03.kicad_sym",
+    "library_id": "power:+12V",
+    "value": "+12V",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR04": {
+    "file": "symbols/#PWR04.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR05": {
+    "file": "symbols/#PWR05.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR06": {
+    "file": "symbols/#PWR06.kicad_sym",
+    "library_id": "power:+5V",
+    "value": "+5V",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR07": {
+    "file": "symbols/#PWR07.kicad_sym",
+    "library_id": "power:+12V",
+    "value": "+12V",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR08": {
+    "file": "symbols/#PWR08.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR09": {
+    "file": "symbols/#PWR09.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR010": {
+    "file": "symbols/#PWR010.kicad_sym",
+    "library_id": "power:+5V",
+    "value": "+5V",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR011": {
+    "file": "symbols/#PWR011.kicad_sym",
+    "library_id": "power:+5V",
+    "value": "+5V",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR012": {
+    "file": "symbols/#PWR012.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "C1": {
+    "file": "symbols/C1.kicad_sym",
+    "library_id": "Device:C",
+    "value": "100n",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C2": {
+    "file": "symbols/C2.kicad_sym",
+    "library_id": "Device:C",
+    "value": "100n",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C3": {
+    "file": "symbols/C3.kicad_sym",
+    "library_id": "Device:C",
+    "value": "1u",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "J1": {
+    "file": "symbols/J1.kicad_sym",
+    "library_id": "Connector:Conn_01x02_Socket",
+    "value": "",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "J2": {
+    "file": "symbols/J2.kicad_sym",
+    "library_id": "Motor:Fan_4pin",
+    "value": "",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      }
+    ]
+  },
+  "J3": {
+    "file": "symbols/J3.kicad_sym",
+    "library_id": "Motor:Fan_4pin",
+    "value": "",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      }
+    ]
+  },
+  "J4": {
+    "file": "symbols/J4.kicad_sym",
+    "library_id": "Motor:Fan_4pin",
+    "value": "",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      }
+    ]
+  },
+  "U1": {
+    "file": "symbols/U1.kicad_sym",
+    "library_id": "MCU_Microchip_PIC12:PIC12F1501-xMC",
+    "value": "PIC12F1501",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ]
+      }
+    ]
+  },
+  "U2": {
+    "file": "symbols/U2.kicad_sym",
+    "library_id": "Sensor_Temperature:MCP9700Ax-ETT",
+    "value": "MCP9701A",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ]
+  },
+  "VR1": {
+    "file": "symbols/VR1.kicad_sym",
+    "library_id": "Regulator_Linear:MC78L05_SOT89",
+    "value": "AS78L05RTR",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ]
+  }
+}

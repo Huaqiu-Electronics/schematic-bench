@@ -1,0 +1,164 @@
+[
+  {
+    "text": "A1",
+    "net": "N002",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "A2",
+    "net": "N003",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "B1",
+    "net": "N004",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "B2",
+    "net": "N005",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "B3",
+    "net": "N006",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "B4",
+    "net": "N007",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "D+",
+    "net": "N008",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "D-",
+    "net": "N009",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "DOWN",
+    "net": "N010",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "L1",
+    "net": "N013",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "L2",
+    "net": "N014",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "L3",
+    "net": "N015",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "LED-RGB",
+    "net": "N016",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "LED-TURBO",
+    "net": "N017",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "LEFT",
+    "net": "N018",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "LS",
+    "net": "N019",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "R1",
+    "net": "N022",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "R2",
+    "net": "N023",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "R3",
+    "net": "N024",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "RIGHT",
+    "net": "N025",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "RS",
+    "net": "N026",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "S1",
+    "net": "N027",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "S2",
+    "net": "N028",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "SCL",
+    "net": "N029",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "SDA",
+    "net": "N030",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "TURBO",
+    "net": "N031",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "UP",
+    "net": "N032",
+    "count": 1,
+    "shape": "input"
+  }
+]

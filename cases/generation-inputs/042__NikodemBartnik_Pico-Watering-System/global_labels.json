@@ -1,0 +1,98 @@
+[
+  {
+    "text": "BUTTON1",
+    "net": "N004",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "BUTTON2",
+    "net": "N005",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "LED_G1",
+    "net": "N007",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "LED_G2",
+    "net": "N008",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "LED_G3",
+    "net": "N009",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "LED_G4",
+    "net": "N010",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "LED_R1",
+    "net": "N011",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "LED_R2",
+    "net": "N012",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "LED_R3",
+    "net": "N013",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "LED_R4",
+    "net": "N014",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "PUMP1",
+    "net": "N027",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "PUMP2",
+    "net": "N028",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "S1",
+    "net": "N029",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "S2",
+    "net": "N030",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "WATER_LEVEL_SENSOR1",
+    "net": "N031",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "WATER_LEVEL_SENSOR2",
+    "net": "N032",
+    "count": 2,
+    "shape": "input"
+  }
+]

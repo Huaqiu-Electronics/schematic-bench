@@ -1,0 +1,158 @@
+[
+  {
+    "text": "D+",
+    "net": "N001",
+    "count": 3,
+    "shape": "input"
+  },
+  {
+    "text": "D-",
+    "net": "N002",
+    "count": 3,
+    "shape": "input"
+  },
+  {
+    "text": "MISO",
+    "net": "N004",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "MOSI",
+    "net": "N005",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "RST",
+    "net": "N083",
+    "count": 3,
+    "shape": "input"
+  },
+  {
+    "text": "SCK",
+    "net": "N084",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "col0",
+    "net": "N087",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "col1",
+    "net": "N088",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "col10",
+    "net": "N097",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "col11",
+    "net": "N098",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "col12",
+    "net": "N099",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "col13",
+    "net": "N100",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "col14",
+    "net": "N101",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "col2",
+    "net": "N089",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "col3",
+    "net": "N090",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "col4",
+    "net": "N091",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "col5",
+    "net": "N092",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "col6",
+    "net": "N093",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "col7",
+    "net": "N094",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "col8",
+    "net": "N095",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "col9",
+    "net": "N096",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "row0",
+    "net": "N102",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "row1",
+    "net": "N103",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "row2",
+    "net": "N104",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "row3",
+    "net": "N105",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "row4",
+    "net": "N106",
+    "count": 2,
+    "shape": "input"
+  }
+]

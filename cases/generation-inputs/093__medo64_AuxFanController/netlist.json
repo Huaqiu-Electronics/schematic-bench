@@ -1,0 +1,286 @@
+{
+  "nets": [
+    {
+      "id": "N001",
+      "name": "+5V",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "#PWR06",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR010",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR011",
+          "pin": "1"
+        },
+        {
+          "ref": "C1",
+          "pin": "1"
+        },
+        {
+          "ref": "C2",
+          "pin": "1"
+        },
+        {
+          "ref": "U1",
+          "pin": "1"
+        },
+        {
+          "ref": "U2",
+          "pin": "1"
+        },
+        {
+          "ref": "VR1",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "id": "N002",
+      "name": "+12V",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "#PWR02",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR03",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR07",
+          "pin": "1"
+        },
+        {
+          "ref": "C3",
+          "pin": "1"
+        },
+        {
+          "ref": "J1",
+          "pin": "2"
+        },
+        {
+          "ref": "J2",
+          "pin": "2"
+        },
+        {
+          "ref": "J3",
+          "pin": "2"
+        },
+        {
+          "ref": "J4",
+          "pin": "2"
+        },
+        {
+          "ref": "VR1",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "id": "N003",
+      "name": "/ADC_TEMPERATURE",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "U1",
+          "pin": "6"
+        },
+        {
+          "ref": "U2",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "id": "N004",
+      "name": "/ICSP_VPP",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "U1",
+          "pin": "4"
+        }
+      ]
+    },
+    {
+      "id": "N005",
+      "name": "/OUT_PWM1",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "4"
+        },
+        {
+          "ref": "U1",
+          "pin": "5"
+        }
+      ]
+    },
+    {
+      "id": "N006",
+      "name": "/OUT_PWM2",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J3",
+          "pin": "4"
+        },
+        {
+          "ref": "U1",
+          "pin": "7"
+        }
+      ]
+    },
+    {
+      "id": "N007",
+      "name": "/OUT_PWM3",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J4",
+          "pin": "4"
+        },
+        {
+          "ref": "U1",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "id": "N008",
+      "name": "/OUT_PWM4",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "U1",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "id": "N009",
+      "name": "GND",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "#PWR01",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR04",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR05",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR08",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR09",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR012",
+          "pin": "1"
+        },
+        {
+          "ref": "C1",
+          "pin": "2"
+        },
+        {
+          "ref": "C2",
+          "pin": "2"
+        },
+        {
+          "ref": "C3",
+          "pin": "2"
+        },
+        {
+          "ref": "J1",
+          "pin": "1"
+        },
+        {
+          "ref": "J2",
+          "pin": "1"
+        },
+        {
+          "ref": "J3",
+          "pin": "1"
+        },
+        {
+          "ref": "J4",
+          "pin": "1"
+        },
+        {
+          "ref": "U1",
+          "pin": "8"
+        },
+        {
+          "ref": "U2",
+          "pin": "3"
+        },
+        {
+          "ref": "VR1",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "id": "N010",
+      "name": "unconnected-(J2-Tacho-Pad3)",
+      "kind": "unconnected",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "id": "N011",
+      "name": "unconnected-(J3-Tacho-Pad3)",
+      "kind": "unconnected",
+      "pins": [
+        {
+          "ref": "J3",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "id": "N012",
+      "name": "unconnected-(J4-Tacho-Pad3)",
+      "kind": "unconnected",
+      "pins": [
+        {
+          "ref": "J4",
+          "pin": "3"
+        }
+      ]
+    }
+  ],
+  "no_connect": [
+    {
+      "ref": "J2",
+      "pin": "3"
+    },
+    {
+      "ref": "J3",
+      "pin": "3"
+    },
+    {
+      "ref": "J4",
+      "pin": "3"
+    }
+  ]
+}

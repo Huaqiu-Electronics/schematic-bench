@@ -7,6 +7,8 @@ Each of the six groups contains 19 candidate schematics. The SHA-256 and source 
 | Generation | `glm-5.4`, `gpt-6.2-sol`, `kimi-k3.1-pro` |
 | Reconstruction | `ds-4.1-1126`, `gpt-6-sol-1124`, `kimi-3.1-1124` |
 
+[`generation-inputs/`](generation-inputs/) contains the 19 original task folders used for netlist-to-schematic generation. The per-case `generation_inputs_sha256` entries in the manifest pin all task files. The [main README](../README.md#generate-a-candidate-from-the-bundled-netlist) describes the format and prompt-only generation procedure.
+
 The reference schematics and source PNGs come from **Open Schematics** by bshada, which publishes its collection under CC BY 4.0 and requests compliance with the original projects' licenses. Each case record links to its original project. The software license covers the evaluator and original demo. Rights in the upstream hardware designs remain with their respective owners.
 
 - [Open Schematics dataset card and citation](https://huggingface.co/datasets/bshada/open-schematics)

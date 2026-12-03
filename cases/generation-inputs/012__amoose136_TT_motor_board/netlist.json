@@ -1,0 +1,35 @@
+{
+  "nets": [
+    {
+      "id": "N001",
+      "name": "Net-(J1-Pin_1)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "J1",
+          "pin": "1"
+        },
+        {
+          "ref": "J3",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "id": "N002",
+      "name": "Net-(J2-Pin_1)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "1"
+        },
+        {
+          "ref": "J4",
+          "pin": "1"
+        }
+      ]
+    }
+  ],
+  "no_connect": []
+}

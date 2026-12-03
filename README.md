@@ -37,17 +37,39 @@ Use a fresh output directory for each run. Generation writes JSON and HTML repor
 
 ## Evaluate the historical cases
 
-The repository includes 19 cases across three candidate groups per track, for 114 candidate files. See [the case inventory and source attribution](cases/README.md) for the group names and reference provenance.
+The repository includes 19 cases across three candidate groups per track, for 114 candidate files. The original netlist-to-schematic inputs are bundled under [`cases/generation-inputs/`](cases/generation-inputs/). See [the case inventory and source attribution](cases/README.md) for the group names and reference provenance.
 
 ```text
-uv run sch-bench prepare-data --out data/historical --generation-inputs
+uv run sch-bench prepare-data --out data/historical
 uv run sch-bench generation batch --candidates cases/generation --references data/historical/references --out runs/generation-batch
 uv run sch-bench reconstruction batch --candidates cases/reconstruction --references data/historical/references --out runs/reconstruction-batch --workers 4
 ```
 
-The preparation command downloads the upstream CAD and PNG assets, verifies their pinned SHA-256 hashes and prepares version-compatible reference copies. `--generation-inputs` also extracts per-case symbols, pin-level netlists and labels. If you have the original benchmark reference folder with the archived SHA-256 values, use `--local-references PATH` for byte-exact replay. The preparation report records which reference pairs match the historical archive byte-for-byte. The scorers themselves preserve input bytes.
+The preparation command downloads the upstream CAD and PNG assets, verifies their pinned SHA-256 hashes and prepares version-compatible reference copies for scoring. Use `--generation-inputs` to extract task inputs from those prepared references when needed. The bundled task folders already contain the original generation inputs and are ready to use after cloning. If you have the original benchmark reference folder with the archived SHA-256 values, use `--local-references PATH` for byte-exact replay. The preparation report records which reference pairs match the historical archive byte-for-byte. The scorers preserve input bytes.
 
 Both batch commands match each candidate filename to the same filename in the reference directory. The generation batch writes JSON, CSV and HTML summaries. The reconstruction batch writes JSON and HTML summaries with per-case score breakdowns. A completed batch can return a nonzero exit code when candidates fail or references cannot be scored. Consult `summary.html` or `summary.json` for the per-case statuses.
+
+## Generate a candidate from the bundled netlist
+
+Give the model one folder from `cases/generation-inputs/<case>/`. For example, [`046__jeffqchen_DC2VGA`](cases/generation-inputs/046__jeffqchen_DC2VGA) contains everything needed to define the circuit.
+
+| File | Contents |
+| --- | --- |
+| `symbols.json` | Schematic BOM and symbol index keyed by reference designator. Each entry gives the relative symbol file, value, source library ID, and required units, body styles, and pin numbers. |
+| `symbols/<ref>.kicad_sym` | One symbol library file per designator, including power symbols and flags. A multi-unit component stores its units in one file. |
+| `netlist.json` | Fixed pin-level connectivity. Each net has a case-local `id`, optional KiCad `name`, a `kind` of `named`, `anonymous`, or `unconnected`, and a list of `{ "ref": "...", "pin": "..." }` endpoints. Reference designators and pin numbers are strings. `no_connect` lists pins that require an explicit no-connect marker. The file can also contain `hierarchical_labels`. |
+| `global_labels.json` | Present when a case uses global labels. Each record gives label `text`, `shape`, `count`, and a `net` that refers to an `id` in `netlist.json`. |
+
+The historical generation runs supplied **one plain-text prompt and one case folder**. The benchmark supplied no additional skills or predefined tools. The agent used its ordinary file and shell capabilities to create the schematic. The prompt confined design references to the supplied files and designated the installed KiCad CLI (`$KICAD_PATH`) as the only verification tool. The model chose component placement, routing, functional grouping, and any sheet boundaries. The reference schematic and scoring reports were kept out of the model's task inputs.
+
+The [bundled generation prompt](src/schematic_bench/resources/generation-prompt.txt) is an English, workspace-relative version of those instructions. To rerun case `046`, use a clean Codex setup with no added skills or tools, set `KICAD_PATH` to your KiCad CLI executable, and start a new run. In PowerShell:
+
+```powershell
+$env:KICAD_PATH = 'C:\Program Files\KiCad\10.0\bin\kicad-cli.exe'
+uv run sch-bench codex run --track generation --input cases/generation-inputs/046__jeffqchen_DC2VGA --model YOUR_CODEX_MODEL --out runs/dc2vga
+```
+
+The runner stages the case files. The model writes `runs/dc2vga/workspace/candidate.kicad_sch` and any child sheets. Score the resulting files separately once you have the matching reference. The reference and the existing candidate group outputs are outside the staged case folder.
 
 ## Readability review
 

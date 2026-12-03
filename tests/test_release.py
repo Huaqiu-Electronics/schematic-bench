@@ -33,8 +33,17 @@ def test_release_cases_are_complete_and_byte_identical():
     folder = ROOT / "cases"
     manifest = json.loads((folder / "manifest.json").read_text(encoding="utf-8"))
     observed = set()
+    inputs = folder / "generation-inputs"
     assert len(manifest["cases"]) == 19
+    assert {p.name for p in inputs.iterdir() if p.is_dir()} == {case["case"] for case in manifest["cases"]}
     for case in manifest["cases"]:
+        case_folder = inputs / case["case"]
+        expected_inputs = case["generation_inputs_sha256"]
+        assert {"symbols.json", "netlist.json"} <= expected_inputs.keys()
+        assert set(expected_inputs) == {file.relative_to(case_folder).as_posix()
+                                        for file in case_folder.rglob("*") if file.is_file()}
+        for name, expected in expected_inputs.items():
+            assert hashlib.sha256((case_folder / name).read_bytes()).hexdigest() == expected
         assert len(case["candidate_sha256"]) == 6
         for name, expected in {**case["candidate_sha256"], **case.get("support_sha256", {})}.items():
             assert name not in observed

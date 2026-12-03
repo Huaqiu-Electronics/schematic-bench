@@ -1,0 +1,625 @@
+{
+  "nets": [
+    {
+      "id": "N001",
+      "name": "+5V",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "#PWR02",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR03",
+          "pin": "1"
+        },
+        {
+          "ref": "J2",
+          "pin": "40"
+        },
+        {
+          "ref": "USB1",
+          "pin": "2"
+        },
+        {
+          "ref": "USB1",
+          "pin": "11"
+        }
+      ]
+    },
+    {
+      "id": "N002",
+      "name": "A1",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "26"
+        }
+      ]
+    },
+    {
+      "id": "N003",
+      "name": "A2",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "27"
+        }
+      ]
+    },
+    {
+      "id": "N004",
+      "name": "B1",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "9"
+        }
+      ]
+    },
+    {
+      "id": "N005",
+      "name": "B2",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "10"
+        }
+      ]
+    },
+    {
+      "id": "N006",
+      "name": "B3",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "14"
+        }
+      ]
+    },
+    {
+      "id": "N007",
+      "name": "B4",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "15"
+        }
+      ]
+    },
+    {
+      "id": "N008",
+      "name": "D+",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "TP3"
+        },
+        {
+          "ref": "USB1",
+          "pin": "6"
+        },
+        {
+          "ref": "USB1",
+          "pin": "8"
+        }
+      ]
+    },
+    {
+      "id": "N009",
+      "name": "D-",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "TP2"
+        },
+        {
+          "ref": "USB1",
+          "pin": "5"
+        },
+        {
+          "ref": "USB1",
+          "pin": "7"
+        }
+      ]
+    },
+    {
+      "id": "N010",
+      "name": "DOWN",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "5"
+        }
+      ]
+    },
+    {
+      "id": "N011",
+      "name": "GND",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "#PWR04",
+          "pin": "1"
+        },
+        {
+          "ref": "J2",
+          "pin": "3"
+        },
+        {
+          "ref": "J2",
+          "pin": "8"
+        },
+        {
+          "ref": "J2",
+          "pin": "13"
+        },
+        {
+          "ref": "J2",
+          "pin": "18"
+        },
+        {
+          "ref": "J2",
+          "pin": "23"
+        },
+        {
+          "ref": "J2",
+          "pin": "28"
+        },
+        {
+          "ref": "J2",
+          "pin": "33"
+        },
+        {
+          "ref": "J2",
+          "pin": "38"
+        },
+        {
+          "ref": "J2",
+          "pin": "D2"
+        }
+      ]
+    },
+    {
+      "id": "N012",
+      "name": "GNDPWR",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "#PWR01",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR012",
+          "pin": "1"
+        },
+        {
+          "ref": "J2",
+          "pin": "TP1"
+        },
+        {
+          "ref": "R1",
+          "pin": "2"
+        },
+        {
+          "ref": "R2",
+          "pin": "2"
+        },
+        {
+          "ref": "USB1",
+          "pin": "1"
+        },
+        {
+          "ref": "USB1",
+          "pin": "12"
+        },
+        {
+          "ref": "USB1",
+          "pin": "13"
+        }
+      ]
+    },
+    {
+      "id": "N013",
+      "name": "L1",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "17"
+        }
+      ]
+    },
+    {
+      "id": "N014",
+      "name": "L2",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "12"
+        }
+      ]
+    },
+    {
+      "id": "N015",
+      "name": "L3",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "24"
+        }
+      ]
+    },
+    {
+      "id": "N016",
+      "name": "LED-RGB",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "34"
+        }
+      ]
+    },
+    {
+      "id": "N017",
+      "name": "LED-TURBO",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "20"
+        }
+      ]
+    },
+    {
+      "id": "N018",
+      "name": "LEFT",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "7"
+        }
+      ]
+    },
+    {
+      "id": "N019",
+      "name": "LS",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "32"
+        }
+      ]
+    },
+    {
+      "id": "N020",
+      "name": "Net-(USB1-CC1)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "R2",
+          "pin": "1"
+        },
+        {
+          "ref": "USB1",
+          "pin": "4"
+        }
+      ]
+    },
+    {
+      "id": "N021",
+      "name": "Net-(USB1-CC2)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "R1",
+          "pin": "1"
+        },
+        {
+          "ref": "USB1",
+          "pin": "10"
+        }
+      ]
+    },
+    {
+      "id": "N022",
+      "name": "R1",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "16"
+        }
+      ]
+    },
+    {
+      "id": "N023",
+      "name": "R2",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "11"
+        }
+      ]
+    },
+    {
+      "id": "N024",
+      "name": "R3",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "25"
+        }
+      ]
+    },
+    {
+      "id": "N025",
+      "name": "RIGHT",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "6"
+        }
+      ]
+    },
+    {
+      "id": "N026",
+      "name": "RS",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "31"
+        }
+      ]
+    },
+    {
+      "id": "N027",
+      "name": "S1",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "21"
+        }
+      ]
+    },
+    {
+      "id": "N028",
+      "name": "S2",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "22"
+        }
+      ]
+    },
+    {
+      "id": "N029",
+      "name": "SCL",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "id": "N030",
+      "name": "SDA",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "id": "N031",
+      "name": "TURBO",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "19"
+        }
+      ]
+    },
+    {
+      "id": "N032",
+      "name": "UP",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "4"
+        }
+      ]
+    },
+    {
+      "id": "N033",
+      "name": "unconnected-(J2-3V3(OUT)-Pad36)",
+      "kind": "unconnected",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "36"
+        }
+      ]
+    },
+    {
+      "id": "N034",
+      "name": "unconnected-(J2-3V3_EN-Pad37)",
+      "kind": "unconnected",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "37"
+        }
+      ]
+    },
+    {
+      "id": "N035",
+      "name": "unconnected-(J2-ADC_VREF-Pad35)",
+      "kind": "unconnected",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "35"
+        }
+      ]
+    },
+    {
+      "id": "N036",
+      "name": "unconnected-(J2-BOOTSEL-PadTP6)",
+      "kind": "unconnected",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "TP6"
+        }
+      ]
+    },
+    {
+      "id": "N037",
+      "name": "unconnected-(J2-GP22-Pad29)",
+      "kind": "unconnected",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "29"
+        }
+      ]
+    },
+    {
+      "id": "N038",
+      "name": "unconnected-(J2-GPIO23/SMPS_PS_PIN_(DO_NOT_USE)-PadTP4)",
+      "kind": "unconnected",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "TP4"
+        }
+      ]
+    },
+    {
+      "id": "N039",
+      "name": "unconnected-(J2-GPIO25/LED_(NOT_RECOMMENDED_TO_BE_USED)-PadTP5)",
+      "kind": "unconnected",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "TP5"
+        }
+      ]
+    },
+    {
+      "id": "N040",
+      "name": "unconnected-(J2-RUN-Pad30)",
+      "kind": "unconnected",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "30"
+        }
+      ]
+    },
+    {
+      "id": "N041",
+      "name": "unconnected-(J2-SWCLK-PadD1)",
+      "kind": "unconnected",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "D1"
+        }
+      ]
+    },
+    {
+      "id": "N042",
+      "name": "unconnected-(J2-SWDIO-PadD3)",
+      "kind": "unconnected",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "D3"
+        }
+      ]
+    },
+    {
+      "id": "N043",
+      "name": "unconnected-(J2-VSYS-Pad39)",
+      "kind": "unconnected",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "39"
+        }
+      ]
+    },
+    {
+      "id": "N044",
+      "name": "unconnected-(USB1-SBU1-Pad9)",
+      "kind": "unconnected",
+      "pins": [
+        {
+          "ref": "USB1",
+          "pin": "9"
+        }
+      ]
+    },
+    {
+      "id": "N045",
+      "name": "unconnected-(USB1-SBU2-Pad3)",
+      "kind": "unconnected",
+      "pins": [
+        {
+          "ref": "USB1",
+          "pin": "3"
+        }
+      ]
+    }
+  ],
+  "no_connect": [
+    {
+      "ref": "J2",
+      "pin": "TP6"
+    },
+    {
+      "ref": "J2",
+      "pin": "TP4"
+    },
+    {
+      "ref": "J2",
+      "pin": "TP5"
+    },
+    {
+      "ref": "USB1",
+      "pin": "9"
+    },
+    {
+      "ref": "USB1",
+      "pin": "3"
+    }
+  ]
+}

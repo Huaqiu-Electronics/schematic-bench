@@ -1,0 +1,171 @@
+{
+  "#PWR01": {
+    "file": "symbols/#PWR01.kicad_sym",
+    "library_id": "power:+3.3V",
+    "value": "+3.3V",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR02": {
+    "file": "symbols/#PWR02.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "C1": {
+    "file": "symbols/C1.kicad_sym",
+    "library_id": "Device:C",
+    "value": "1nF",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "J1": {
+    "file": "symbols/J1.kicad_sym",
+    "library_id": "Connector:Screw_Terminal_01x02",
+    "value": "Screw_Terminal_01x02",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "J2": {
+    "file": "symbols/J2.kicad_sym",
+    "library_id": "Connector:Conn_01x15_Socket",
+    "value": "Conn_01x15_Socket",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15"
+        ]
+      }
+    ]
+  },
+  "J3": {
+    "file": "symbols/J3.kicad_sym",
+    "library_id": "Connector:Conn_01x15_Socket",
+    "value": "Conn_01x15_Socket",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15"
+        ]
+      }
+    ]
+  },
+  "Q1": {
+    "file": "symbols/Q1.kicad_sym",
+    "library_id": "Simulation_SPICE:NMOS",
+    "value": "NMOS",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ]
+  },
+  "R1": {
+    "file": "symbols/R1.kicad_sym",
+    "library_id": "Device:R_Small_US",
+    "value": "2k2",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R2": {
+    "file": "symbols/R2.kicad_sym",
+    "library_id": "Device:R_Small_US",
+    "value": "10M",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  }
+}

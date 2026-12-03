@@ -1,0 +1,212 @@
+[
+  {
+    "text": "BOOT0",
+    "net": "N001",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "COL0",
+    "net": "N002",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "COL1",
+    "net": "N003",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "COL2",
+    "net": "N004",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "COL3",
+    "net": "N005",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "COL4",
+    "net": "N006",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "COL5",
+    "net": "N007",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "COLROT",
+    "net": "N008",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "D+",
+    "net": "N009",
+    "count": 3,
+    "shape": "input"
+  },
+  {
+    "text": "D-",
+    "net": "N010",
+    "count": 3,
+    "shape": "input"
+  },
+  {
+    "text": "HSE_IN",
+    "net": "N012",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "HSE_OUT",
+    "net": "N013",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "LED",
+    "net": "N014",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "Link+",
+    "net": "N015",
+    "count": 3,
+    "shape": "input"
+  },
+  {
+    "text": "Link-",
+    "net": "N016",
+    "count": 3,
+    "shape": "input"
+  },
+  {
+    "text": "NRST",
+    "net": "N017",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "PLUGGED",
+    "net": "N064",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "ROT_A",
+    "net": "N065",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "ROT_B",
+    "net": "N066",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "ROW0",
+    "net": "N067",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "ROW1",
+    "net": "N068",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "ROW2",
+    "net": "N069",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "ROW3",
+    "net": "N070",
+    "count": 3,
+    "shape": "input"
+  },
+  {
+    "text": "ROW4",
+    "net": "N071",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "RX",
+    "net": "N072",
+    "count": 4,
+    "shape": "input"
+  },
+  {
+    "text": "SCL",
+    "net": "N073",
+    "count": 3,
+    "shape": "input"
+  },
+  {
+    "text": "SDA",
+    "net": "N074",
+    "count": 3,
+    "shape": "input"
+  },
+  {
+    "text": "SWCLK",
+    "net": "N075",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "SWDIO",
+    "net": "N076",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "Side",
+    "net": "N077",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "TX",
+    "net": "N078",
+    "count": 3,
+    "shape": "input"
+  },
+  {
+    "text": "VBUS",
+    "net": "N079",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "VBUS_Fused",
+    "net": "N080",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "VBUS_In",
+    "net": "N081",
+    "count": 3,
+    "shape": "input"
+  },
+  {
+    "text": "VBUS_In_Fused",
+    "net": "N082",
+    "count": 3,
+    "shape": "input"
+  }
+]

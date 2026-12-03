@@ -1,0 +1,199 @@
+{
+  "#PWR01": {
+    "file": "symbols/#PWR01.kicad_sym",
+    "library_id": "power:GNDPWR",
+    "value": "GNDPWR",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR02": {
+    "file": "symbols/#PWR02.kicad_sym",
+    "library_id": "power:+5V",
+    "value": "+5V",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR03": {
+    "file": "symbols/#PWR03.kicad_sym",
+    "library_id": "power:+5V",
+    "value": "+5V",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR04": {
+    "file": "symbols/#PWR04.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR012": {
+    "file": "symbols/#PWR012.kicad_sym",
+    "library_id": "power:GNDPWR",
+    "value": "GNDPWR",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "J2": {
+    "file": "symbols/J2.kicad_sym",
+    "library_id": "SamacSys_Parts:PICO",
+    "value": "PICO",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "30",
+          "31",
+          "32",
+          "33",
+          "34",
+          "35",
+          "36",
+          "37",
+          "38",
+          "39",
+          "40",
+          "D1",
+          "D2",
+          "D3",
+          "TP1",
+          "TP2",
+          "TP3",
+          "TP4",
+          "TP5",
+          "TP6"
+        ]
+      }
+    ]
+  },
+  "R1": {
+    "file": "symbols/R1.kicad_sym",
+    "library_id": "Device:R",
+    "value": "5.1k",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R2": {
+    "file": "symbols/R2.kicad_sym",
+    "library_id": "Device:R",
+    "value": "5.1k",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "USB1": {
+    "file": "symbols/USB1.kicad_sym",
+    "library_id": "Type-C:HRO-TYPE-C-31-M-12",
+    "value": "HRO-TYPE-C-31-M-12",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ]
+      }
+    ]
+  }
+}

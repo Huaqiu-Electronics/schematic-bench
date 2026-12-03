@@ -1,0 +1,156 @@
+{
+  "C1": {
+    "file": "symbols/C1.kicad_sym",
+    "library_id": "Device:C",
+    "value": "C",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C2": {
+    "file": "symbols/C2.kicad_sym",
+    "library_id": "Device:C",
+    "value": "C",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C3": {
+    "file": "symbols/C3.kicad_sym",
+    "library_id": "Device:C",
+    "value": "C",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C4": {
+    "file": "symbols/C4.kicad_sym",
+    "library_id": "Device:C",
+    "value": "C",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "FTC252012S1R5MBCA1": {
+    "file": "symbols/FTC252012S1R5MBCA1.kicad_sym",
+    "library_id": "Device:L",
+    "value": "1.5uH",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "J1": {
+    "file": "symbols/J1.kicad_sym",
+    "library_id": "Connector_Generic:Conn_01x03",
+    "value": "Conn_01x03",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ]
+  },
+  "R1": {
+    "file": "symbols/R1.kicad_sym",
+    "library_id": "Device:R",
+    "value": "2.8M",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R2": {
+    "file": "symbols/R2.kicad_sym",
+    "library_id": "Device:R",
+    "value": "500K",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "U1": {
+    "file": "symbols/U1.kicad_sym",
+    "library_id": "Regulator_Switching:TPS63030DSK",
+    "value": "TPS63030DSK",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ]
+      }
+    ]
+  }
+}

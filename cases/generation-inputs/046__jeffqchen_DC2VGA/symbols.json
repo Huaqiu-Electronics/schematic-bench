@@ -1,0 +1,454 @@
+{
+  "#PWR01": {
+    "file": "symbols/#PWR01.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR02": {
+    "file": "symbols/#PWR02.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR03": {
+    "file": "symbols/#PWR03.kicad_sym",
+    "library_id": "power:+5V",
+    "value": "+5V",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR05": {
+    "file": "symbols/#PWR05.kicad_sym",
+    "library_id": "power:+5V",
+    "value": "+5V",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR06": {
+    "file": "symbols/#PWR06.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR07": {
+    "file": "symbols/#PWR07.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR08": {
+    "file": "symbols/#PWR08.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR09": {
+    "file": "symbols/#PWR09.kicad_sym",
+    "library_id": "power:+5V",
+    "value": "+5V",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0101": {
+    "file": "symbols/#PWR0101.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "C1": {
+    "file": "symbols/C1.kicad_sym",
+    "library_id": "SMD_Cap:Cap_0603",
+    "value": "220uF",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C2": {
+    "file": "symbols/C2.kicad_sym",
+    "library_id": "SMD_Cap:Cap_0603",
+    "value": "220uF",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C3": {
+    "file": "symbols/C3.kicad_sym",
+    "library_id": "SMD_Cap:Cap_0603",
+    "value": "220uF",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C4": {
+    "file": "symbols/C4.kicad_sym",
+    "library_id": "SMD_Cap:Cap_0603",
+    "value": "0.1uF",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C5": {
+    "file": "symbols/C5.kicad_sym",
+    "library_id": "SMD_Cap:Cap_0603",
+    "value": "1uF",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C6": {
+    "file": "symbols/C6.kicad_sym",
+    "library_id": "SMD_Cap:Cap_0603",
+    "value": "1uF",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "I1": {
+    "file": "symbols/I1.kicad_sym",
+    "library_id": "DC2VGA:DC2VGA_Interconnect",
+    "value": "DC2VGA_Interconnect",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ]
+      }
+    ]
+  },
+  "P1": {
+    "file": "symbols/P1.kicad_sym",
+    "library_id": "DC2VGA:DC_Plug",
+    "value": "DC_Plug",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16"
+        ]
+      }
+    ]
+  },
+  "R1": {
+    "file": "symbols/R1.kicad_sym",
+    "library_id": "resistor:Resistor_0603",
+    "value": "150",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R2": {
+    "file": "symbols/R2.kicad_sym",
+    "library_id": "resistor:Resistor_0603",
+    "value": "150",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R3": {
+    "file": "symbols/R3.kicad_sym",
+    "library_id": "resistor:Resistor_0603",
+    "value": "10K",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R4": {
+    "file": "symbols/R4.kicad_sym",
+    "library_id": "resistor:Resistor_0603",
+    "value": "10K",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R5": {
+    "file": "symbols/R5.kicad_sym",
+    "library_id": "resistor:Resistor_0603",
+    "value": "25 / 75",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R6": {
+    "file": "symbols/R6.kicad_sym",
+    "library_id": "resistor:Resistor_0603",
+    "value": "680 / 1K",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "SW1": {
+    "file": "symbols/SW1.kicad_sym",
+    "library_id": "DC2VGA:EG2208",
+    "value": "EG2208",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ]
+      }
+    ]
+  },
+  "SW2": {
+    "file": "symbols/SW2.kicad_sym",
+    "library_id": "DC2VGA:EG2208",
+    "value": "EG2208",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ]
+      }
+    ]
+  },
+  "U1": {
+    "file": "symbols/U1.kicad_sym",
+    "library_id": "DC2VGA:MC74HC86ADTR2G",
+    "value": "MC74HC86ADTR2GOSCT",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14"
+        ]
+      }
+    ]
+  }
+}

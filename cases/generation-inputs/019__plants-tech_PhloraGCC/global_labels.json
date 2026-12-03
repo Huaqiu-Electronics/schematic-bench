@@ -1,0 +1,26 @@
+[
+  {
+    "text": "3V3",
+    "net": "N062",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "D+",
+    "net": "N063",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "D-",
+    "net": "N064",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "Data",
+    "net": "N065",
+    "count": 1,
+    "shape": "input"
+  }
+]

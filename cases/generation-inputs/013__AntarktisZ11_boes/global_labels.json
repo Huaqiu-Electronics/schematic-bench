@@ -1,0 +1,128 @@
+[
+  {
+    "text": "A",
+    "net": "N002",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "B",
+    "net": "N003",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "B1",
+    "net": "N004",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "B2",
+    "net": "N005",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "Buzzer",
+    "net": "N006",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "C",
+    "net": "N007",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "CLK",
+    "net": "N008",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "D",
+    "net": "N009",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "E",
+    "net": "N010",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "G1",
+    "net": "N011",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "G2",
+    "net": "N012",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "Latch",
+    "net": "N014",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "OE",
+    "net": "N029",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "Pot",
+    "net": "N030",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "R1",
+    "net": "N031",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "R2",
+    "net": "N032",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "Reset",
+    "net": "N033",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "Sens_J",
+    "net": "N034",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "Sens_P",
+    "net": "N035",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "Start",
+    "net": "N036",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "Stop",
+    "net": "N037",
+    "count": 2,
+    "shape": "input"
+  }
+]

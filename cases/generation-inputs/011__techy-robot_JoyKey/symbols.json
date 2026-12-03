@@ -1,0 +1,173 @@
+{
+  "#PWR03": {
+    "file": "symbols/#PWR03.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR08": {
+    "file": "symbols/#PWR08.kicad_sym",
+    "library_id": "power:+3V3",
+    "value": "+3V3",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR09": {
+    "file": "symbols/#PWR09.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR010": {
+    "file": "symbols/#PWR010.kicad_sym",
+    "library_id": "power:+3V3",
+    "value": "+3V3",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR011": {
+    "file": "symbols/#PWR011.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR012": {
+    "file": "symbols/#PWR012.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR031": {
+    "file": "symbols/#PWR031.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "U2": {
+    "file": "symbols/U2.kicad_sym",
+    "library_id": "custom_Interface_HID:Alps_SRBE110301",
+    "value": "Alps SRBE110301",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "dnp": true
+      }
+    ]
+  },
+  "U5": {
+    "file": "symbols/U5.kicad_sym",
+    "library_id": "custom_Interface_HID:2_axis_analog_joystick_button",
+    "value": "2_axis_analog_joystick_button",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "B1A",
+          "B1B",
+          "B2A",
+          "B2B",
+          "H1",
+          "H2",
+          "H3",
+          "MP",
+          "V1",
+          "V2",
+          "V3"
+        ]
+      }
+    ]
+  },
+  "U6": {
+    "file": "symbols/U6.kicad_sym",
+    "library_id": "custom_Interface_HID:Alps_SRBE110301",
+    "value": "Alps SRBE110301",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      }
+    ]
+  }
+}

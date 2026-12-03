@@ -1,0 +1,98 @@
+[
+  {
+    "text": "CS",
+    "net": "N003",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "DIO0",
+    "net": "N004",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "DIO1",
+    "net": "N005",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "DIO2",
+    "net": "N006",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "DIO3",
+    "net": "N007",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "DIO4",
+    "net": "N008",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "DIO5",
+    "net": "N009",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "LED",
+    "net": "N011",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "LORA_RST",
+    "net": "N012",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "MISO",
+    "net": "N013",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "MOSI",
+    "net": "N014",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "RX",
+    "net": "N017",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "SCK",
+    "net": "N018",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "SCL",
+    "net": "N019",
+    "count": 4,
+    "shape": "input"
+  },
+  {
+    "text": "SDA",
+    "net": "N020",
+    "count": 4,
+    "shape": "input"
+  },
+  {
+    "text": "TX",
+    "net": "N021",
+    "count": 2,
+    "shape": "input"
+  }
+]

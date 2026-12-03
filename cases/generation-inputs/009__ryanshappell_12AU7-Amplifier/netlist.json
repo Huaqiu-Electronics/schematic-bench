@@ -1,0 +1,641 @@
+{
+  "nets": [
+    {
+      "id": "N001",
+      "name": "+12V",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "#FLG02",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR010",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR013",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR014",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR015",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR016",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR017",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR024",
+          "pin": "1"
+        },
+        {
+          "ref": "C3",
+          "pin": "1"
+        },
+        {
+          "ref": "Q1",
+          "pin": "2"
+        },
+        {
+          "ref": "Q2",
+          "pin": "2"
+        },
+        {
+          "ref": "R5",
+          "pin": "1"
+        },
+        {
+          "ref": "RV2",
+          "pin": "1"
+        },
+        {
+          "ref": "RV3",
+          "pin": "1"
+        },
+        {
+          "ref": "SW1",
+          "pin": "1"
+        },
+        {
+          "ref": "TP2",
+          "pin": "1"
+        },
+        {
+          "ref": "U1",
+          "pin": "4"
+        },
+        {
+          "ref": "U1",
+          "pin": "5"
+        }
+      ]
+    },
+    {
+      "id": "N002",
+      "name": "GND",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "#FLG01",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR01",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR02",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR03",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR04",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR05",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR06",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR07",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR08",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR09",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR011",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR012",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR018",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR019",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR020",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR021",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR022",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR023",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR025",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR026",
+          "pin": "1"
+        },
+        {
+          "ref": "C3",
+          "pin": "2"
+        },
+        {
+          "ref": "C4",
+          "pin": "2"
+        },
+        {
+          "ref": "C5",
+          "pin": "2"
+        },
+        {
+          "ref": "C6",
+          "pin": "1"
+        },
+        {
+          "ref": "C7",
+          "pin": "2"
+        },
+        {
+          "ref": "D1",
+          "pin": "1"
+        },
+        {
+          "ref": "J1",
+          "pin": "1"
+        },
+        {
+          "ref": "J2",
+          "pin": "2"
+        },
+        {
+          "ref": "J2",
+          "pin": "3"
+        },
+        {
+          "ref": "J3",
+          "pin": "1"
+        },
+        {
+          "ref": "R1",
+          "pin": "1"
+        },
+        {
+          "ref": "R2",
+          "pin": "2"
+        },
+        {
+          "ref": "R3",
+          "pin": "1"
+        },
+        {
+          "ref": "R4",
+          "pin": "1"
+        },
+        {
+          "ref": "R6",
+          "pin": "2"
+        },
+        {
+          "ref": "R7",
+          "pin": "2"
+        },
+        {
+          "ref": "R8",
+          "pin": "2"
+        },
+        {
+          "ref": "R9",
+          "pin": "2"
+        },
+        {
+          "ref": "RV1",
+          "pin": "1"
+        },
+        {
+          "ref": "RV1",
+          "pin": "4"
+        },
+        {
+          "ref": "TP1",
+          "pin": "1"
+        },
+        {
+          "ref": "TP3",
+          "pin": "1"
+        },
+        {
+          "ref": "TP4",
+          "pin": "1"
+        },
+        {
+          "ref": "U1",
+          "pin": "9"
+        },
+        {
+          "ref": "U2",
+          "pin": "1"
+        },
+        {
+          "ref": "U3",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "id": "N003",
+      "name": "Net-(C1-Pad2)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "C1",
+          "pin": "2"
+        },
+        {
+          "ref": "RV1",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "id": "N004",
+      "name": "Net-(C2-Pad2)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "C2",
+          "pin": "2"
+        },
+        {
+          "ref": "RV1",
+          "pin": "5"
+        }
+      ]
+    },
+    {
+      "id": "N005",
+      "name": "Net-(D1-A)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "D1",
+          "pin": "2"
+        },
+        {
+          "ref": "R5",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "id": "N006",
+      "name": "Net-(J1-R)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "J1",
+          "pin": "3"
+        },
+        {
+          "ref": "RV1",
+          "pin": "6"
+        }
+      ]
+    },
+    {
+      "id": "N007",
+      "name": "Net-(J1-T)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "J1",
+          "pin": "2"
+        },
+        {
+          "ref": "RV1",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "id": "N008",
+      "name": "Net-(J3-R)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "C10",
+          "pin": "2"
+        },
+        {
+          "ref": "C11",
+          "pin": "2"
+        },
+        {
+          "ref": "J3",
+          "pin": "3"
+        },
+        {
+          "ref": "R9",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "id": "N009",
+      "name": "Net-(J3-T)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "C8",
+          "pin": "2"
+        },
+        {
+          "ref": "C9",
+          "pin": "1"
+        },
+        {
+          "ref": "J3",
+          "pin": "2"
+        },
+        {
+          "ref": "R8",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "id": "N010",
+      "name": "Net-(Q1-G)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "Q1",
+          "pin": "1"
+        },
+        {
+          "ref": "RV2",
+          "pin": "2"
+        },
+        {
+          "ref": "RV2",
+          "pin": "3"
+        },
+        {
+          "ref": "U1",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "id": "N011",
+      "name": "Net-(Q1-S)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "C8",
+          "pin": "1"
+        },
+        {
+          "ref": "C9",
+          "pin": "2"
+        },
+        {
+          "ref": "Q1",
+          "pin": "3"
+        },
+        {
+          "ref": "TP5",
+          "pin": "1"
+        },
+        {
+          "ref": "U2",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "id": "N012",
+      "name": "Net-(Q2-G)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "Q2",
+          "pin": "1"
+        },
+        {
+          "ref": "RV3",
+          "pin": "2"
+        },
+        {
+          "ref": "RV3",
+          "pin": "3"
+        },
+        {
+          "ref": "U1",
+          "pin": "6"
+        }
+      ]
+    },
+    {
+      "id": "N013",
+      "name": "Net-(Q2-S)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "C10",
+          "pin": "1"
+        },
+        {
+          "ref": "C11",
+          "pin": "1"
+        },
+        {
+          "ref": "Q2",
+          "pin": "3"
+        },
+        {
+          "ref": "TP6",
+          "pin": "1"
+        },
+        {
+          "ref": "U3",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "id": "N014",
+      "name": "Net-(SW1-B)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "J2",
+          "pin": "1"
+        },
+        {
+          "ref": "SW1",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "id": "N015",
+      "name": "Net-(U1A-G)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "C2",
+          "pin": "1"
+        },
+        {
+          "ref": "R2",
+          "pin": "1"
+        },
+        {
+          "ref": "U1",
+          "pin": "7"
+        }
+      ]
+    },
+    {
+      "id": "N016",
+      "name": "Net-(U1A-K)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "C5",
+          "pin": "1"
+        },
+        {
+          "ref": "C7",
+          "pin": "1"
+        },
+        {
+          "ref": "R4",
+          "pin": "2"
+        },
+        {
+          "ref": "U1",
+          "pin": "8"
+        }
+      ]
+    },
+    {
+      "id": "N017",
+      "name": "Net-(U1B-G)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "C1",
+          "pin": "1"
+        },
+        {
+          "ref": "R1",
+          "pin": "2"
+        },
+        {
+          "ref": "U1",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "id": "N018",
+      "name": "Net-(U1B-K)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "C4",
+          "pin": "1"
+        },
+        {
+          "ref": "C6",
+          "pin": "2"
+        },
+        {
+          "ref": "R3",
+          "pin": "2"
+        },
+        {
+          "ref": "U1",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "id": "N019",
+      "name": "Net-(U2-VO)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "R6",
+          "pin": "1"
+        },
+        {
+          "ref": "U2",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "id": "N020",
+      "name": "Net-(U3-VO)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "R7",
+          "pin": "1"
+        },
+        {
+          "ref": "U3",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "id": "N021",
+      "name": "unconnected-(SW1-C-Pad3)",
+      "kind": "unconnected",
+      "pins": [
+        {
+          "ref": "SW1",
+          "pin": "3"
+        }
+      ]
+    }
+  ],
+  "no_connect": [
+    {
+      "ref": "SW1",
+      "pin": "3"
+    }
+  ]
+}

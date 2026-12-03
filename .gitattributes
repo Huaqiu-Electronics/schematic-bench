@@ -2,3 +2,4 @@
 *.kicad_sch -text
 *.kicad_sym -text
 *.png binary
+cases/generation-inputs/** -text

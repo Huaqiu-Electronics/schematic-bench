@@ -1,0 +1,2654 @@
+{
+  "#PWR01": {
+    "file": "symbols/#PWR01.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR02": {
+    "file": "symbols/#PWR02.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR03": {
+    "file": "symbols/#PWR03.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR04": {
+    "file": "symbols/#PWR04.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR05": {
+    "file": "symbols/#PWR05.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR07": {
+    "file": "symbols/#PWR07.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR08": {
+    "file": "symbols/#PWR08.kicad_sym",
+    "library_id": "power:VBUS",
+    "value": "VBUS",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR09": {
+    "file": "symbols/#PWR09.kicad_sym",
+    "library_id": "power:VS",
+    "value": "VS",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR010": {
+    "file": "symbols/#PWR010.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR011": {
+    "file": "symbols/#PWR011.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR012": {
+    "file": "symbols/#PWR012.kicad_sym",
+    "library_id": "power:+3V3",
+    "value": "+3V3",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR013": {
+    "file": "symbols/#PWR013.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR014": {
+    "file": "symbols/#PWR014.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR015": {
+    "file": "symbols/#PWR015.kicad_sym",
+    "library_id": "power:+3V3",
+    "value": "+3V3",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR016": {
+    "file": "symbols/#PWR016.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR018": {
+    "file": "symbols/#PWR018.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR019": {
+    "file": "symbols/#PWR019.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR020": {
+    "file": "symbols/#PWR020.kicad_sym",
+    "library_id": "power:+1V1",
+    "value": "+1V1",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR021": {
+    "file": "symbols/#PWR021.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR022": {
+    "file": "symbols/#PWR022.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR023": {
+    "file": "symbols/#PWR023.kicad_sym",
+    "library_id": "power:+3V3",
+    "value": "+3V3",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR024": {
+    "file": "symbols/#PWR024.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR026": {
+    "file": "symbols/#PWR026.kicad_sym",
+    "library_id": "Model-U-GCC-V2-rescue:GND-Model_S-Model-U-GCC-rescue",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR027": {
+    "file": "symbols/#PWR027.kicad_sym",
+    "library_id": "Model-U-GCC-V2-rescue:GND-Model_S-Model-U-GCC-rescue",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR028": {
+    "file": "symbols/#PWR028.kicad_sym",
+    "library_id": "Model-U-GCC-V2-rescue:GND-Model_S-Model-U-GCC-rescue",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR029": {
+    "file": "symbols/#PWR029.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0101": {
+    "file": "symbols/#PWR0101.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0102": {
+    "file": "symbols/#PWR0102.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0103": {
+    "file": "symbols/#PWR0103.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0104": {
+    "file": "symbols/#PWR0104.kicad_sym",
+    "library_id": "power:+3V3",
+    "value": "+3V3",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0105": {
+    "file": "symbols/#PWR0105.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0106": {
+    "file": "symbols/#PWR0106.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0107": {
+    "file": "symbols/#PWR0107.kicad_sym",
+    "library_id": "GCC:+3.3V",
+    "value": "+3V3",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0108": {
+    "file": "symbols/#PWR0108.kicad_sym",
+    "library_id": "GCC:+3.3V",
+    "value": "+3V3",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0109": {
+    "file": "symbols/#PWR0109.kicad_sym",
+    "library_id": "power:VCC",
+    "value": "VCC",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0110": {
+    "file": "symbols/#PWR0110.kicad_sym",
+    "library_id": "GCC:+3.3V",
+    "value": "+3V3",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0111": {
+    "file": "symbols/#PWR0111.kicad_sym",
+    "library_id": "power:+5V",
+    "value": "+5V",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0112": {
+    "file": "symbols/#PWR0112.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0113": {
+    "file": "symbols/#PWR0113.kicad_sym",
+    "library_id": "power:+5V",
+    "value": "+5V",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0114": {
+    "file": "symbols/#PWR0114.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0115": {
+    "file": "symbols/#PWR0115.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0116": {
+    "file": "symbols/#PWR0116.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0117": {
+    "file": "symbols/#PWR0117.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0118": {
+    "file": "symbols/#PWR0118.kicad_sym",
+    "library_id": "power:VCC",
+    "value": "VCC",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0120": {
+    "file": "symbols/#PWR0120.kicad_sym",
+    "library_id": "GCC:+3.3V",
+    "value": "+3V3",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0123": {
+    "file": "symbols/#PWR0123.kicad_sym",
+    "library_id": "power:VCC",
+    "value": "VCC",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0124": {
+    "file": "symbols/#PWR0124.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0125": {
+    "file": "symbols/#PWR0125.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0126": {
+    "file": "symbols/#PWR0126.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0127": {
+    "file": "symbols/#PWR0127.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0128": {
+    "file": "symbols/#PWR0128.kicad_sym",
+    "library_id": "power:+3V3",
+    "value": "+3V3",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0130": {
+    "file": "symbols/#PWR0130.kicad_sym",
+    "library_id": "power:VCC",
+    "value": "VCC",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0131": {
+    "file": "symbols/#PWR0131.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0132": {
+    "file": "symbols/#PWR0132.kicad_sym",
+    "library_id": "GCC:+3.3V",
+    "value": "+3V3",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "#PWR0133": {
+    "file": "symbols/#PWR0133.kicad_sym",
+    "library_id": "power:GND",
+    "value": "GND",
+    "power_symbol": true,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "C3": {
+    "file": "symbols/C3.kicad_sym",
+    "library_id": "Device:C",
+    "value": "0.047u",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C4": {
+    "file": "symbols/C4.kicad_sym",
+    "library_id": "Device:C",
+    "value": "0.047u",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C5": {
+    "file": "symbols/C5.kicad_sym",
+    "library_id": "Device:C",
+    "value": "0.047u",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C6": {
+    "file": "symbols/C6.kicad_sym",
+    "library_id": "Device:C",
+    "value": "0.047u",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C7": {
+    "file": "symbols/C7.kicad_sym",
+    "library_id": "Device:C",
+    "value": "0.047u",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C8": {
+    "file": "symbols/C8.kicad_sym",
+    "library_id": "Device:C",
+    "value": "0.047u",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C14": {
+    "file": "symbols/C14.kicad_sym",
+    "library_id": "Device:C",
+    "value": "27p",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C15": {
+    "file": "symbols/C15.kicad_sym",
+    "library_id": "Device:C",
+    "value": "27p",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C16": {
+    "file": "symbols/C16.kicad_sym",
+    "library_id": "Device:C",
+    "value": "10u",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C17": {
+    "file": "symbols/C17.kicad_sym",
+    "library_id": "Device:C",
+    "value": "100n",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C18": {
+    "file": "symbols/C18.kicad_sym",
+    "library_id": "Device:C",
+    "value": "10u",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C19": {
+    "file": "symbols/C19.kicad_sym",
+    "library_id": "Device:C",
+    "value": "100n",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C20": {
+    "file": "symbols/C20.kicad_sym",
+    "library_id": "Device:C",
+    "value": "100n",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C21": {
+    "file": "symbols/C21.kicad_sym",
+    "library_id": "Device:C",
+    "value": "1u",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C22": {
+    "file": "symbols/C22.kicad_sym",
+    "library_id": "Device:C",
+    "value": "100n",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C23": {
+    "file": "symbols/C23.kicad_sym",
+    "library_id": "Device:C",
+    "value": "1u",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C24": {
+    "file": "symbols/C24.kicad_sym",
+    "library_id": "Device:C",
+    "value": "100n",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C25": {
+    "file": "symbols/C25.kicad_sym",
+    "library_id": "Device:C",
+    "value": "100n",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C26": {
+    "file": "symbols/C26.kicad_sym",
+    "library_id": "Device:C",
+    "value": "100n",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C27": {
+    "file": "symbols/C27.kicad_sym",
+    "library_id": "Device:C",
+    "value": "100n",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C28": {
+    "file": "symbols/C28.kicad_sym",
+    "library_id": "Device:C",
+    "value": "100n",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C29": {
+    "file": "symbols/C29.kicad_sym",
+    "library_id": "Device:C",
+    "value": "100n",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C30": {
+    "file": "symbols/C30.kicad_sym",
+    "library_id": "Device:C",
+    "value": "100n",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C31": {
+    "file": "symbols/C31.kicad_sym",
+    "library_id": "Device:C",
+    "value": "100n",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "C32": {
+    "file": "symbols/C32.kicad_sym",
+    "library_id": "Device:C",
+    "value": "100n",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "D1": {
+    "file": "symbols/D1.kicad_sym",
+    "library_id": "Diode:MBR0520",
+    "value": "MBR0520",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "D2": {
+    "file": "symbols/D2.kicad_sym",
+    "library_id": "Device:D_Schottky",
+    "value": "M7C",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "F1": {
+    "file": "symbols/F1.kicad_sym",
+    "library_id": "Device:Fuse",
+    "value": "Fuse",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "H1": {
+    "file": "symbols/H1.kicad_sym",
+    "library_id": "Mechanical:MountingHole",
+    "value": "5.2mm",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": []
+      }
+    ]
+  },
+  "H2": {
+    "file": "symbols/H2.kicad_sym",
+    "library_id": "Mechanical:MountingHole",
+    "value": "Slot",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": []
+      }
+    ]
+  },
+  "H3": {
+    "file": "symbols/H3.kicad_sym",
+    "library_id": "Mechanical:MountingHole",
+    "value": "2mm",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": []
+      }
+    ]
+  },
+  "H4": {
+    "file": "symbols/H4.kicad_sym",
+    "library_id": "Mechanical:MountingHole",
+    "value": "2mm",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": []
+      }
+    ]
+  },
+  "H5": {
+    "file": "symbols/H5.kicad_sym",
+    "library_id": "Mechanical:MountingHole",
+    "value": "1.8mm",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": []
+      }
+    ]
+  },
+  "H6": {
+    "file": "symbols/H6.kicad_sym",
+    "library_id": "Mechanical:MountingHole",
+    "value": "1.8mm",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": []
+      }
+    ]
+  },
+  "H7": {
+    "file": "symbols/H7.kicad_sym",
+    "library_id": "Mechanical:MountingHole",
+    "value": "2.4mm",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": []
+      }
+    ]
+  },
+  "H8": {
+    "file": "symbols/H8.kicad_sym",
+    "library_id": "Mechanical:MountingHole",
+    "value": "2.2mm",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": []
+      }
+    ]
+  },
+  "H9": {
+    "file": "symbols/H9.kicad_sym",
+    "library_id": "Mechanical:MountingHole",
+    "value": "2.2mm",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": []
+      }
+    ]
+  },
+  "H10": {
+    "file": "symbols/H10.kicad_sym",
+    "library_id": "Mechanical:MountingHole",
+    "value": "MountingHole",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": []
+      }
+    ]
+  },
+  "H11": {
+    "file": "symbols/H11.kicad_sym",
+    "library_id": "Mechanical:MountingHole",
+    "value": "MountingHole",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": []
+      }
+    ]
+  },
+  "H12": {
+    "file": "symbols/H12.kicad_sym",
+    "library_id": "Mechanical:MountingHole",
+    "value": "MountingHole",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": []
+      }
+    ]
+  },
+  "H13": {
+    "file": "symbols/H13.kicad_sym",
+    "library_id": "Mechanical:MountingHole",
+    "value": "MountingHole",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": []
+      }
+    ]
+  },
+  "H14": {
+    "file": "symbols/H14.kicad_sym",
+    "library_id": "Mechanical:MountingHole",
+    "value": "MouseBite",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": []
+      }
+    ]
+  },
+  "H15": {
+    "file": "symbols/H15.kicad_sym",
+    "library_id": "Mechanical:MountingHole",
+    "value": "MouseBite",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": []
+      }
+    ]
+  },
+  "J1": {
+    "file": "symbols/J1.kicad_sym",
+    "library_id": "Connector:Conn_01x06_Female",
+    "value": "Conn_01x06_Female",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      }
+    ]
+  },
+  "J2": {
+    "file": "symbols/J2.kicad_sym",
+    "library_id": "Connector_Generic:Conn_01x02",
+    "value": "Conn_01x02",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "J3": {
+    "file": "symbols/J3.kicad_sym",
+    "library_id": "Connector_Generic:Conn_01x02",
+    "value": "Conn_01x02",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "J4": {
+    "file": "symbols/J4.kicad_sym",
+    "library_id": "Connector_Generic:Conn_01x01",
+    "value": "Conn_01x01",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "J5": {
+    "file": "symbols/J5.kicad_sym",
+    "library_id": "Connector:Conn_01x02_Male",
+    "value": "Rumble",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "J6": {
+    "file": "symbols/J6.kicad_sym",
+    "library_id": "Connector_Generic:Conn_01x06",
+    "value": "Conn_01x06",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      }
+    ]
+  },
+  "J8": {
+    "file": "symbols/J8.kicad_sym",
+    "library_id": "Connector:USB_B_Micro",
+    "value": "USB_B_Micro",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      }
+    ]
+  },
+  "J9": {
+    "file": "symbols/J9.kicad_sym",
+    "library_id": "UJ31-CH-G1-SMT-TR:UJ31-CH-G1-SMT-TR",
+    "value": "USB-C",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6",
+          "A7",
+          "A8",
+          "A9",
+          "A10",
+          "A11",
+          "A12",
+          "B1",
+          "B2",
+          "B3",
+          "B4",
+          "B5",
+          "B6",
+          "B7",
+          "B8",
+          "B9",
+          "B10",
+          "B11",
+          "B12",
+          "SH1",
+          "SH2",
+          "SH3",
+          "SH4",
+          "SH5",
+          "SH6"
+        ]
+      }
+    ]
+  },
+  "J11": {
+    "file": "symbols/J11.kicad_sym",
+    "library_id": "Connector_Generic:Conn_01x02",
+    "value": "Conn_01x02",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "J14": {
+    "file": "symbols/J14.kicad_sym",
+    "library_id": "Connector_Generic:Conn_01x06",
+    "value": "Conn_01x06",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      }
+    ]
+  },
+  "J15": {
+    "file": "symbols/J15.kicad_sym",
+    "library_id": "Connector_Generic:Conn_01x06",
+    "value": "Conn_01x06",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      }
+    ]
+  },
+  "Q1": {
+    "file": "symbols/Q1.kicad_sym",
+    "library_id": "Device:Q_NMOS_GSD",
+    "value": "Q_NMOS_GSD",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ]
+  },
+  "Q2": {
+    "file": "symbols/Q2.kicad_sym",
+    "library_id": "Device:Q_PMOS_GSD",
+    "value": "Q_PMOS_GDS",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ]
+  },
+  "Q3": {
+    "file": "symbols/Q3.kicad_sym",
+    "library_id": "Device:Q_NMOS_GSD",
+    "value": "Q_NMOS_GSD",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ]
+  },
+  "R1": {
+    "file": "symbols/R1.kicad_sym",
+    "library_id": "Device:R",
+    "value": "180",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R2": {
+    "file": "symbols/R2.kicad_sym",
+    "library_id": "Device:R",
+    "value": "180",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R3": {
+    "file": "symbols/R3.kicad_sym",
+    "library_id": "Device:R",
+    "value": "2k",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R4": {
+    "file": "symbols/R4.kicad_sym",
+    "library_id": "Device:R",
+    "value": "2k",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R5": {
+    "file": "symbols/R5.kicad_sym",
+    "library_id": "Device:R",
+    "value": "2k",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R6": {
+    "file": "symbols/R6.kicad_sym",
+    "library_id": "Device:R",
+    "value": "2k",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R7": {
+    "file": "symbols/R7.kicad_sym",
+    "library_id": "Device:R",
+    "value": "180",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R8": {
+    "file": "symbols/R8.kicad_sym",
+    "library_id": "Device:R",
+    "value": "180",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R9": {
+    "file": "symbols/R9.kicad_sym",
+    "library_id": "Device:R",
+    "value": "180",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R10": {
+    "file": "symbols/R10.kicad_sym",
+    "library_id": "Device:R",
+    "value": "316",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R11": {
+    "file": "symbols/R11.kicad_sym",
+    "library_id": "Device:R",
+    "value": "100R",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R12": {
+    "file": "symbols/R12.kicad_sym",
+    "library_id": "Device:R",
+    "value": "100R",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R13": {
+    "file": "symbols/R13.kicad_sym",
+    "library_id": "Device:R",
+    "value": "10k",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R14": {
+    "file": "symbols/R14.kicad_sym",
+    "library_id": "Device:R",
+    "value": "10k",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R15": {
+    "file": "symbols/R15.kicad_sym",
+    "library_id": "Device:R",
+    "value": "10k",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R16": {
+    "file": "symbols/R16.kicad_sym",
+    "library_id": "Device:R",
+    "value": "1k",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R18": {
+    "file": "symbols/R18.kicad_sym",
+    "library_id": "Device:R",
+    "value": "1k",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R19": {
+    "file": "symbols/R19.kicad_sym",
+    "library_id": "Device:R",
+    "value": "316",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R20": {
+    "file": "symbols/R20.kicad_sym",
+    "library_id": "Device:R",
+    "value": "27",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R21": {
+    "file": "symbols/R21.kicad_sym",
+    "library_id": "Device:R",
+    "value": "27",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R23": {
+    "file": "symbols/R23.kicad_sym",
+    "library_id": "Device:R",
+    "value": "5.1k",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R24": {
+    "file": "symbols/R24.kicad_sym",
+    "library_id": "Device:R",
+    "value": "316",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R25": {
+    "file": "symbols/R25.kicad_sym",
+    "library_id": "Device:R",
+    "value": "316",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "R26": {
+    "file": "symbols/R26.kicad_sym",
+    "library_id": "Device:R",
+    "value": "5.1k",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "RV1": {
+    "file": "symbols/RV1.kicad_sym",
+    "library_id": "GCC:Gamecube-MB-rescue_Slider_GCC-Gamecube_MB",
+    "value": "R_POT_MountingPin",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ]
+  },
+  "RV2": {
+    "file": "symbols/RV2.kicad_sym",
+    "library_id": "GCC:Gamecube-MB-rescue_Slider_GCC-Gamecube_MB",
+    "value": "R_POT_MountingPin",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ]
+  },
+  "S1": {
+    "file": "symbols/S1.kicad_sym",
+    "library_id": "TS-1187A-B-A-B:TS-1187A-B-A-B",
+    "value": "BOOTSEL",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      }
+    ]
+  },
+  "SW1": {
+    "file": "symbols/SW1.kicad_sym",
+    "library_id": "Switch:SW_Push",
+    "value": "A",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "SW2": {
+    "file": "symbols/SW2.kicad_sym",
+    "library_id": "Switch:SW_Push",
+    "value": "B",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "SW3": {
+    "file": "symbols/SW3.kicad_sym",
+    "library_id": "Switch:SW_Push",
+    "value": "X",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "SW4": {
+    "file": "symbols/SW4.kicad_sym",
+    "library_id": "Switch:SW_Push",
+    "value": "Y",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "SW5": {
+    "file": "symbols/SW5.kicad_sym",
+    "library_id": "Switch:SW_Push",
+    "value": "Start",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "SW6": {
+    "file": "symbols/SW6.kicad_sym",
+    "library_id": "Switch:SW_Push",
+    "value": "L",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "SW7": {
+    "file": "symbols/SW7.kicad_sym",
+    "library_id": "Switch:SW_Push",
+    "value": "R",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "SW8": {
+    "file": "symbols/SW8.kicad_sym",
+    "library_id": "PhobGCC_Symbol_Library:SW_DIP_x01",
+    "value": "Z",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      }
+    ]
+  },
+  "SW9": {
+    "file": "symbols/SW9.kicad_sym",
+    "library_id": "Switch:SW_Push",
+    "value": "Dleft",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "SW10": {
+    "file": "symbols/SW10.kicad_sym",
+    "library_id": "Switch:SW_Push",
+    "value": "Dup",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "SW11": {
+    "file": "symbols/SW11.kicad_sym",
+    "library_id": "Switch:SW_Push",
+    "value": "Dright",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "SW12": {
+    "file": "symbols/SW12.kicad_sym",
+    "library_id": "Switch:SW_Push",
+    "value": "Ddown",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  "U1": {
+    "file": "symbols/U1.kicad_sym",
+    "library_id": "Analog_ADC:MCP3002",
+    "value": "MCP3002",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ]
+      }
+    ]
+  },
+  "U2": {
+    "file": "symbols/U2.kicad_sym",
+    "library_id": "GCC:Gamecube-MB-rescue_Stickbox_Assembly-Gamecube_MB",
+    "value": "Stickbox_Assembly_Main",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      }
+    ]
+  },
+  "U3": {
+    "file": "symbols/U3.kicad_sym",
+    "library_id": "Analog_ADC:MCP3002",
+    "value": "MCP3002",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ]
+      }
+    ]
+  },
+  "U4": {
+    "file": "symbols/U4.kicad_sym",
+    "library_id": "Sensor_Magnetic:DRV5055A2xDBZxQ1",
+    "value": "DRV5055A2xDBZxQ1",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ]
+  },
+  "U5": {
+    "file": "symbols/U5.kicad_sym",
+    "library_id": "Gamecube MB:Stickbox_Assembly_Hall_Only",
+    "value": "Stickbox_Assembly_CStick",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      }
+    ]
+  },
+  "U6": {
+    "file": "symbols/U6.kicad_sym",
+    "library_id": "Regulator_Linear:AMS1117-3.3",
+    "value": "AMS1117-3.3",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ]
+  },
+  "U7": {
+    "file": "symbols/U7.kicad_sym",
+    "library_id": "Memory_Flash:W25Q128JVS",
+    "value": "W25Q128JVS",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ]
+      }
+    ]
+  },
+  "U8": {
+    "file": "symbols/U8.kicad_sym",
+    "library_id": "MCU_RaspberryPi_RP2040:RP2040",
+    "value": "RP2040",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "30",
+          "31",
+          "32",
+          "33",
+          "34",
+          "35",
+          "36",
+          "37",
+          "38",
+          "39",
+          "40",
+          "41",
+          "42",
+          "43",
+          "44",
+          "45",
+          "46",
+          "47",
+          "48",
+          "49",
+          "50",
+          "51",
+          "52",
+          "53",
+          "54",
+          "55",
+          "56",
+          "57"
+        ]
+      }
+    ]
+  },
+  "U9": {
+    "file": "symbols/U9.kicad_sym",
+    "library_id": "Sensor_Magnetic:DRV5055A2xDBZxQ1",
+    "value": "DRV5055A2xDBZxQ1",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ]
+  },
+  "U10": {
+    "file": "symbols/U10.kicad_sym",
+    "library_id": "Sensor_Magnetic:DRV5055A2xDBZxQ1",
+    "value": "DRV5055A2xDBZxQ1",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ]
+  },
+  "U11": {
+    "file": "symbols/U11.kicad_sym",
+    "library_id": "Sensor_Magnetic:DRV5055A2xDBZxQ1",
+    "value": "DRV5055A2xDBZxQ1",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ]
+  },
+  "Y1": {
+    "file": "symbols/Y1.kicad_sym",
+    "library_id": "Device:Crystal_GND24",
+    "value": "Crystal_GND24",
+    "power_symbol": false,
+    "units": [
+      {
+        "unit": 1,
+        "body_style": 1,
+        "pins": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      }
+    ]
+  }
+}

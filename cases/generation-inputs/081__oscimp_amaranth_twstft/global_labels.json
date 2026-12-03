@@ -1,0 +1,98 @@
+[
+  {
+    "text": "3V3",
+    "net": "N001",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "3V3",
+    "net": "N001",
+    "count": 1,
+    "shape": "output"
+  },
+  {
+    "text": "PPS_out",
+    "net": "N017",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "PPS_out",
+    "net": "N017",
+    "count": 1,
+    "shape": "output"
+  },
+  {
+    "text": "PPS_out2",
+    "net": "N018",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "PPS_out2",
+    "net": "N018",
+    "count": 1,
+    "shape": "output"
+  },
+  {
+    "text": "clean_carrier",
+    "net": "N020",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "clk_out",
+    "net": "N021",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "clk_out",
+    "net": "N021",
+    "count": 1,
+    "shape": "output"
+  },
+  {
+    "text": "inv_prn",
+    "net": "N022",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "inv_prn",
+    "net": "N022",
+    "count": 1,
+    "shape": "output"
+  },
+  {
+    "text": "mixer",
+    "net": "N023",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "mixer",
+    "net": "N023",
+    "count": 1,
+    "shape": "output"
+  },
+  {
+    "text": "mixer2",
+    "net": "N024",
+    "count": 1,
+    "shape": "input"
+  },
+  {
+    "text": "mixer2",
+    "net": "N024",
+    "count": 1,
+    "shape": "output"
+  },
+  {
+    "text": "switchMode",
+    "net": "N025",
+    "count": 2,
+    "shape": "input"
+  }
+]

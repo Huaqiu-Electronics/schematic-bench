@@ -1,0 +1,80 @@
+[
+  {
+    "text": "Audio_L",
+    "net": "N014",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "Audio_R",
+    "net": "N015",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "Blue",
+    "net": "N016",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "Combined_CSync",
+    "net": "N017",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "Green",
+    "net": "N019",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "HSync",
+    "net": "N020",
+    "count": 3,
+    "shape": "input"
+  },
+  {
+    "text": "Mode_Select_1",
+    "net": "N021",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "Red",
+    "net": "N022",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "SD_CSync",
+    "net": "N023",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "Selected_CSync",
+    "net": "N024",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "VGA_HSync",
+    "net": "N025",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "VGA_VSync",
+    "net": "N026",
+    "count": 2,
+    "shape": "input"
+  },
+  {
+    "text": "VSync",
+    "net": "N027",
+    "count": 3,
+    "shape": "input"
+  }
+]

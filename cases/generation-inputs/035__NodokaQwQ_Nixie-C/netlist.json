@@ -1,0 +1,173 @@
+{
+  "nets": [
+    {
+      "id": "N001",
+      "name": "Net-(C3-Pad2)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "C3",
+          "pin": "2"
+        },
+        {
+          "ref": "C4",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "id": "N002",
+      "name": "Net-(J1-Pin_1)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "C3",
+          "pin": "1"
+        },
+        {
+          "ref": "J1",
+          "pin": "1"
+        },
+        {
+          "ref": "R1",
+          "pin": "1"
+        },
+        {
+          "ref": "U1",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "id": "N003",
+      "name": "Net-(J1-Pin_2)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "C1",
+          "pin": "1"
+        },
+        {
+          "ref": "J1",
+          "pin": "2"
+        },
+        {
+          "ref": "U1",
+          "pin": "5"
+        }
+      ]
+    },
+    {
+      "id": "N004",
+      "name": "Net-(J1-Pin_3)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "C1",
+          "pin": "2"
+        },
+        {
+          "ref": "C2",
+          "pin": "2"
+        },
+        {
+          "ref": "C4",
+          "pin": "2"
+        },
+        {
+          "ref": "J1",
+          "pin": "3"
+        },
+        {
+          "ref": "R2",
+          "pin": "2"
+        },
+        {
+          "ref": "U1",
+          "pin": "3"
+        },
+        {
+          "ref": "U1",
+          "pin": "9"
+        },
+        {
+          "ref": "U1",
+          "pin": "11"
+        }
+      ]
+    },
+    {
+      "id": "N005",
+      "name": "Net-(U1-EN)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "C2",
+          "pin": "1"
+        },
+        {
+          "ref": "U1",
+          "pin": "6"
+        },
+        {
+          "ref": "U1",
+          "pin": "7"
+        },
+        {
+          "ref": "U1",
+          "pin": "8"
+        }
+      ]
+    },
+    {
+      "id": "N006",
+      "name": "Net-(U1-FB)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "R1",
+          "pin": "2"
+        },
+        {
+          "ref": "R2",
+          "pin": "1"
+        },
+        {
+          "ref": "U1",
+          "pin": "10"
+        }
+      ]
+    },
+    {
+      "id": "N007",
+      "name": "Net-(U1-L1)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "FTC252012S1R5MBCA1",
+          "pin": "1"
+        },
+        {
+          "ref": "U1",
+          "pin": "4"
+        }
+      ]
+    },
+    {
+      "id": "N008",
+      "name": "Net-(U1-L2)",
+      "kind": "anonymous",
+      "pins": [
+        {
+          "ref": "FTC252012S1R5MBCA1",
+          "pin": "2"
+        },
+        {
+          "ref": "U1",
+          "pin": "2"
+        }
+      ]
+    }
+  ],
+  "no_connect": []
+}

@@ -1,0 +1,268 @@
+{
+  "nets": [
+    {
+      "id": "N001",
+      "name": "+3V3",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "#PWR08",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR010",
+          "pin": "1"
+        },
+        {
+          "ref": "U5",
+          "pin": "H1"
+        },
+        {
+          "ref": "U5",
+          "pin": "V3"
+        }
+      ]
+    },
+    {
+      "id": "N002",
+      "name": "/EC11A",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "U2",
+          "pin": "1"
+        },
+        {
+          "ref": "U6",
+          "pin": "4"
+        }
+      ]
+    },
+    {
+      "id": "N003",
+      "name": "/EC11B",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "U2",
+          "pin": "4"
+        },
+        {
+          "ref": "U6",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "id": "N004",
+      "name": "/EC11Common",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "U2",
+          "pin": "2"
+        },
+        {
+          "ref": "U6",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "id": "N005",
+      "name": "/EC11SW",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "U2",
+          "pin": "3"
+        },
+        {
+          "ref": "U6",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "id": "N006",
+      "name": "/JoystickX",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "U5",
+          "pin": "H2"
+        }
+      ]
+    },
+    {
+      "id": "N007",
+      "name": "/JoystickY",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "U5",
+          "pin": "V2"
+        }
+      ]
+    },
+    {
+      "id": "N008",
+      "name": "/StickButtonA",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "U5",
+          "pin": "B2A"
+        }
+      ]
+    },
+    {
+      "id": "N009",
+      "name": "/StickButtonB",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "U5",
+          "pin": "B1A"
+        }
+      ]
+    },
+    {
+      "id": "N010",
+      "name": "GND",
+      "kind": "named",
+      "pins": [
+        {
+          "ref": "#PWR03",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR09",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR011",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR012",
+          "pin": "1"
+        },
+        {
+          "ref": "#PWR031",
+          "pin": "1"
+        },
+        {
+          "ref": "U2",
+          "pin": "5"
+        },
+        {
+          "ref": "U2",
+          "pin": "6"
+        },
+        {
+          "ref": "U5",
+          "pin": "H3"
+        },
+        {
+          "ref": "U5",
+          "pin": "MP"
+        },
+        {
+          "ref": "U5",
+          "pin": "V1"
+        },
+        {
+          "ref": "U6",
+          "pin": "5"
+        },
+        {
+          "ref": "U6",
+          "pin": "6"
+        }
+      ]
+    },
+    {
+      "id": "N011",
+      "name": "unconnected-(U5-PadB1B)",
+      "kind": "unconnected",
+      "pins": [
+        {
+          "ref": "U5",
+          "pin": "B1B"
+        }
+      ]
+    },
+    {
+      "id": "N012",
+      "name": "unconnected-(U5-PadB2B)",
+      "kind": "unconnected",
+      "pins": [
+        {
+          "ref": "U5",
+          "pin": "B2B"
+        }
+      ]
+    }
+  ],
+  "no_connect": [
+    {
+      "ref": "U5",
+      "pin": "B1B"
+    },
+    {
+      "ref": "U5",
+      "pin": "B2B"
+    }
+  ],
+  "hierarchical_labels": [
+    {
+      "text": "EC11A",
+      "net": "N002",
+      "count": 2,
+      "shape": "output"
+    },
+    {
+      "text": "EC11B",
+      "net": "N003",
+      "count": 2,
+      "shape": "output"
+    },
+    {
+      "text": "EC11Common",
+      "net": "N004",
+      "count": 2,
+      "shape": "output"
+    },
+    {
+      "text": "EC11SW",
+      "net": "N005",
+      "count": 2,
+      "shape": "output"
+    },
+    {
+      "text": "JoystickX",
+      "net": "N006",
+      "count": 1,
+      "shape": "output"
+    },
+    {
+      "text": "JoystickY",
+      "net": "N007",
+      "count": 1,
+      "shape": "output"
+    },
+    {
+      "text": "StickButtonA",
+      "net": "N008",
+      "count": 1,
+      "shape": "output"
+    },
+    {
+      "text": "StickButtonB",
+      "net": "N009",
+      "count": 1,
+      "shape": "output"
+    }
+  ]
+}
